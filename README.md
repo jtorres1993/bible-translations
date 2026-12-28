@@ -1,6 +1,6 @@
 # AI Bible drafts
 
-Draft Bibles in ten languages, made with AI so that native speakers and translators have something to correct and build on.
+Draft Bibles in twenty languages, made with AI so that native speakers and translators have something to correct and build on.
 
 **No native speaker has checked any of this text.** It contains mistakes, some of which change the meaning. Please don't print it, teach from it or present it as a finished translation until people who speak the language have reviewed it.
 
@@ -17,11 +17,21 @@ Every draft has all 66 books (31,102 verses, King James numbering).
 | `arq` | Algerian Arabic | Same as Levantine | Fair in the six books, weak in the rest |
 | `aec` | Sa'idi Arabic | Same as Levantine | Fair in the six books, weak in the rest |
 | `ayn` | Sanaani Arabic | Same as Levantine | Fair in the six books, weak in the rest |
+| `acq` | Ta'izzi-Adeni Arabic (Yemen) | Same as Levantine | Fair in the six books, weak in the rest |
+| `acw` | Hijazi Arabic (Saudi Arabia) | Same as Levantine | Fair in the six books, weak in the rest |
+| `ayh` | Hadrami Arabic (Yemen) | Same as Levantine | Fair in the six books, weak in the rest |
+| `acx` | Omani Arabic | Same as Levantine | Fair in the six books, weak in the rest |
+| `abv` | Baharna Arabic (Bahrain) | Same as Levantine | Fair in the six books, weak in the rest |
+| `ext` | Extremaduran (Spain) | Converted from the Reina-Valera of 1909 | Good in the passages sampled |
+| `jax` | Jambi Malay (Indonesia) | Converted from the old Malay Bible | Fair, some old Malay wording remains |
+| `kxd` | Brunei Malay | Converted from the old Malay Bible | Fair, some old Malay wording remains |
+| `aiq` | Aimaq (Afghanistan) | Converted from the Persian Bible of 1895 | Weak: everyday grammar, but many bookish Persian words |
+| `luz` | Southern Luri (Iran) | Converted from the Persian Bible of 1895 | Weak: many Persian words, and the spelling and verb forms need a speaker |
 | `ctg` | Chittagonian | Converted from the Bengali IRV | Weakest: much of it is still standard Bengali |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
-"Converted" means that word lists and grammar rules turned an open Bible in a related language into this one. The same mistake can therefore repeat across many books, and one fix in a word list can correct many verses. In the weak Arabic books, classical Arabic is still mixed in and some verb forms are wrong. The four Arabic dialects after Sudanese share one base, so they share its mistakes.
+"Converted" means that word lists and grammar rules turned an open Bible in a related language into this one. The same mistake can therefore repeat across many books, and one fix in a word list can correct many verses. In the weak Arabic books, classical Arabic is still mixed in and some verb forms are wrong. The nine other Arabic dialects share one base with the Sudanese, so they share its mistakes. Omani, Hadrami and Baharna are still very close to one another.
 
 ## What is here
 
@@ -52,6 +62,9 @@ Everything here is under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) 
 - **Hindi IRV** (`bho`): © 2017-2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Punjabi IRV** (`pnb`, `skr`): © 2017, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Bengali IRV** (`ctg`): © 2018, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
-- **Van Dyck Arabic Bible**, 1865 (`apd`, `apc`, `arq`, `aec`, `ayn`): public domain
+- **Van Dyck Arabic Bible**, 1865 (`apd`, `apc`, `arq`, `aec`, `ayn`, `acq`, `acw`, `ayh`, `acx`, `abv`): public domain
+- **Reina-Valera**, 1909 (`ext`): public domain
+- **Malay Bible**, Klinkert 1879 and Bode 1938 (`jax`, `kxd`): public domain
+- **Persian Old Version**, 1895 (`aiq`, `luz`): public domain
 
 These texts were changed by converting them into other languages. Bridge Connectivity Solutions and eBible.org have not reviewed or endorsed the drafts.
