@@ -133,7 +133,7 @@ These were published by others and were not made by this project. Each keeps its
 
 ## Unchanged copies ({count['Unchanged']})
 
-Their licence, CC BY-ND 4.0, lets anyone share them but not share a changed version. They are here exactly as the [Free Use Bible API](https://bible.helloao.org) gives them, in its format, with their own verse numbers, headings and notes.
+Their licence, CC BY-ND, lets anyone share them but not share a changed version. They are here exactly as the [Free Use Bible API](https://bible.helloao.org) gives them, in its format, with their own verse numbers, headings and notes. Two of them, Tausug and Central Sama, come from [CrossWire](https://crosswire.org) instead, with each verse exactly as in its module.
 
 {lines('Unchanged')}
 """
