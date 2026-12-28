@@ -11,6 +11,7 @@
 "credit": "Mashi Bible © BUKAVU Archdiocese of Bukavu, 2024 · open.bible · CC BY 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes, 66 books",
 "numbering": "King James",
+"source": "https://github.com/gracious-tech/fetch_collection",
 "joined": [],
 "books": {
 "Genesis": [

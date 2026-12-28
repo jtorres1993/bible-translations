@@ -11,6 +11,7 @@
 "credit": "© 2017–2023 Ron Smith · eBible.org · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"source": "Put together from https://github.com/BibleNLP/ebible and https://github.com/Beblia/Holy-Bible-XML-Format",
 "joined": [],
 "books": {
 "Genesis": [

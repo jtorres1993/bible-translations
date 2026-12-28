@@ -11,6 +11,7 @@
 "credit": "© Pioneer Bible Translators · open.bible · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"source": "https://github.com/gracious-tech/fetch_collection",
 "joined": [
 [
 "Matthew",

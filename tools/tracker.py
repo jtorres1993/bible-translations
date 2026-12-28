@@ -1,5 +1,5 @@
-"""Write the tracker of what is missing: the part of README.md between the tracker marks, tracker.csv, BIBLES.md and
-the progress bars in bars/.
+"""Write the tracker of what is missing: the parts of README.md between the tracker marks and the sources marks,
+tracker.csv, BIBLES.md and the progress bars in bars/.
 
 Everything comes from catalog.csv. A book counts as present when at least one Bible in the language has it.
 
@@ -13,6 +13,20 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START, END = "<!-- TRACKER START: written by tools/tracker.py -->", "<!-- TRACKER END -->"
+S_START, S_END = "<!-- SOURCES START: written by tools/tracker.py -->", "<!-- SOURCES END -->"
+# the collections named in the `source` column of catalog.csv
+SOURCES = {
+    "Free Use Bible API": ("https://bible.helloao.org", "By AO Lab ([source code](https://github.com/HelloAOLab/bible-api)). Its own sources are listed below."),
+    "Door43": ("https://git.door43.org", "Where unfoldingWord, Wycliffe Associates, Yayasan BahtraKu, Door43 World Missions Community and others publish their translations"),
+    "CrossWire": ("https://crosswire.org", "The CrossWire Bible Society's SWORD modules, taken from an [open mirror](https://github.com/andresmessina-SDG/scriptura-sword-mirror)"),
+    "fetch(bible)": ("https://github.com/gracious-tech/fetch_collection", "By Gracious Tech, with the publishers' own files, many of them from [open.bible](https://open.bible)"),
+    "eBible corpus": ("https://github.com/BibleNLP/ebible", "By BibleNLP, made from the Bibles on [eBible.org](https://ebible.org)"),
+    "Holy Bible XML": ("https://github.com/Beblia/Holy-Bible-XML-Format", "By Beblia"),
+    "Bible Databases": ("https://github.com/scrollmapper/bible_databases", "By scrollmapper"),
+    "GitHub project": ("", ""),
+}
+HOSTS = {"ebible.org": "eBible.org", "app.library.bible": "Digital Bible Library", "www.wordproject.org": "Word Project",
+         "ibtrussia.org": "Institute for Bible Translation, Russia", "berean.bible": "Berean Bible", "bible.helloao.org": "AO Lab"}
 IDS = ("GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM "
        "EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP "
        "COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV").split()
@@ -114,18 +128,55 @@ def grid(rows):
     return out.getvalue()
 
 
+def host(link):
+    name = link.split("/")[2]
+    return HOSTS.get(name, name.removeprefix("www."))
+
+
+def source(r):
+    """where one Bible came from, as links; one from the Free Use Bible API links to its page at the first publisher"""
+    if r["source"] == "Free Use Bible API":
+        return f"[{host(r['source_link'])}]({r['source_link']}), through the Free Use Bible API"
+    if r["source"] == "GitHub project":
+        return f"[{r['source_link'].split('github.com/')[1]}]({r['source_link']})"
+    if r["source"] == "Door43":
+        return f"[Door43]({r['source_link']})"
+    return " and ".join(f"[{s}]({SOURCES[s][0]})" for s in r["source"].split("; "))
+
+
+def sources(rows):
+    """the collections with how many Bibles each gave; one put together from two copies counts in both"""
+    rows = [r for r in rows if r["type"] != "AI-made"]
+    out = [S_START, "| Collection | Bibles | About it |", "|:--|--:|:--|"]
+    count = {s: sum(s in r["source"].split("; ") for r in rows) for s in SOURCES}
+    for s in sorted(SOURCES, key=lambda s: -count[s]):
+        link, about = SOURCES[s]
+        if link:
+            out.append(f"| **[{s}]({link})** | {count[s]} | {about} |")
+        else:
+            links = sorted({r["source_link"] for r in rows if r["source"] == s}, key=str.lower)
+            out.append(f"| **Single projects on GitHub** | {count[s]} | " + ", ".join(f"[{u.split('github.com/')[1]}]({u})" for u in links) + " |")
+    first = {}
+    for r in rows:
+        if r["source"] == "Free Use Bible API":
+            first[host(r["source_link"])] = first.get(host(r["source_link"]), 0) + 1
+    out += ["", "The Free Use Bible API gathers its Bibles from other publishers too. The ones here came to it from "
+            + ", ".join(f"{h} ({n})" for h, n in sorted(first.items(), key=lambda x: (-x[1], x[0]))) + ".", S_END]
+    return "\n".join(out)
+
+
 def bibles(rows):
     def lines(kind):
-        out = ["| Language | Code | Bible | Year | Books | Licence |", "|---|---|---|---|---|---|"]
+        out = ["| Language | Code | Bible | Year | Books | Licence | Where it came from |", "|---|---|---|---|---|---|---|"]
         for r in rows:
             if r["type"] == kind:
                 name = r["name"].replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
-                out.append(f"| {r['language']} | `{r['code']}` | [{name}]({r['file']}) | {r['year']} | {r['books']} | {r['license']} |")
+                out.append(f"| {r['language']} | `{r['code']}` | [{name}]({r['file']}) | {r['year']} | {r['books']} | {r['license']} | {source(r)} |")
         return "\n".join(out)
     count = {k: sum(r["type"] == k for r in rows) for k in ("Existing", "Unchanged")}
     return f"""# Existing Bibles
 
-These were published by others and were not made by this project. Each keeps its own licence, so check the last column before you reuse one. The full credit is in [`catalog.csv`](catalog.csv). This list is written by `tools/tracker.py`.
+These were published by others and were not made by this project. Each keeps its own licence, so check it before you reuse one. The last column says where each one was taken from. The full credit is in [`catalog.csv`](catalog.csv). This list is written by `tools/tracker.py`.
 
 ## In this repo's format ({count['Existing']})
 
@@ -144,7 +195,9 @@ def files():
     with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
         readme = f.read()
     a, b = readme.index(START), readme.index(END) + len(END)
-    return {"README.md": readme[:a] + tracker(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars()}
+    readme = readme[:a] + tracker(rows) + readme[b:]
+    a, b = readme.index(S_START), readme.index(S_END) + len(S_END)
+    return {"README.md": readme[:a] + sources(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars()}
 
 
 def stale():

@@ -11,6 +11,7 @@
 "credit": "Public domain",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"source": "https://github.com/Beblia/Holy-Bible-XML-Format",
 "joined": [],
 "books": {
 "Genesis": [

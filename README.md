@@ -2,7 +2,7 @@
 
 A [tracker](#tracker-what-is-missing) of all the Bibles that are currently free to use and share, language by language, with the Bibles themselves. It covers 571 languages so far and shows which books each one still lacks.
 
-**Thank you to the [Free Use Bible API](https://bible.helloao.org) by [AO Lab](https://github.com/HelloAOLab/bible-api).** Most of the Bibles here came through their free, open collection. They have not reviewed or endorsed this project.
+**Thank you to the [Free Use Bible API](https://bible.helloao.org) by [AO Lab](https://github.com/HelloAOLab/bible-api).** Most of the Bibles here came through their free, open collection. They have not reviewed or endorsed this project. **[See every source](#where-the-bibles-came-from).**
 
 Every Bible here is marked as made by AI or already published:
 
@@ -14,7 +14,7 @@ Every Bible here is marked as made by AI or already published:
 
 [`catalog.csv`](catalog.csv) lists every Bible with its kind, licence and credit, and [`BIBLES.md`](BIBLES.md) is the same list of existing Bibles for reading.
 
-**Further down:** [AI-made drafts](#ai-made-drafts) · [Existing Bibles](#existing-bibles) · [What is in the files](#what-is-in-the-files) · [How to help](#how-to-help) · [Licence and credits](#licence-and-credits)
+**Further down:** [AI-made drafts](#ai-made-drafts) · [Existing Bibles](#existing-bibles) · [Where the Bibles came from](#where-the-bibles-came-from) · [What is in the files](#what-is-in-the-files) · [How to help](#how-to-help) · [Licence and credits](#licence-and-credits)
 
 ## Tracker: what is missing
 
@@ -642,7 +642,7 @@ The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings com
 
 ## Existing Bibles
 
-These were published by others and were not made by this project. Each keeps its own licence, so check it before you reuse one. **[See the full list](BIBLES.md)**, with the licence of each.
+These were published by others and were not made by this project. Each keeps its own licence, so check it before you reuse one. **[See the full list](BIBLES.md)**, with the licence and source of each.
 
 "Public domain" follows what the publisher or source collection says, or the age of the text. The law differs between countries, so check your own if it matters to you.
 
@@ -650,14 +650,35 @@ Most of those in `existing/` were put into King James verse numbering, without h
 
 The four Septuagint Bibles (one Greek, three English) keep their own chapter and verse numbers, and Greek Ezra 11 to 23 stands under Nehemiah.
 
-Most were collected through the [Free Use Bible API](https://bible.helloao.org) and [eBible.org](https://ebible.org). Others came from [Door43](https://git.door43.org), the [CrossWire Bible Society](https://crosswire.org) and projects on GitHub. The `source` field in those files says where each one came from.
-
 Texts marked "Edisi Percobaan" are trial editions by their publisher. The publisher of the Korean PLAY X Bible does not say whether AI helped with it.
 
 ### Left out
 
 - **Rights not clear enough:** ten texts, among them the Sinhala Bible, the Croatian Bible of Ivan Šarić and a Japanese edition of 1965, and also the Korean Revised Version (개역한글) of 1961.
 - **Books that are only partly there:** a book with less than nine tenths of its verses counts as missing. The `books_left_out` field in each file names them.
+
+## Where the Bibles came from
+
+Thank you to the translators and publishers, and to everyone who keeps these collections open. The rights to each text stay with its publisher or translator, who is named in the `credit` column of [`catalog.csv`](catalog.csv).
+
+<!-- SOURCES START: written by tools/tracker.py -->
+| Collection | Bibles | About it |
+|:--|--:|:--|
+| **[Free Use Bible API](https://bible.helloao.org)** | 575 | By AO Lab ([source code](https://github.com/HelloAOLab/bible-api)). Its own sources are listed below. |
+| **[Door43](https://git.door43.org)** | 91 | Where unfoldingWord, Wycliffe Associates, Yayasan BahtraKu, Door43 World Missions Community and others publish their translations |
+| **[CrossWire](https://crosswire.org)** | 80 | The CrossWire Bible Society's SWORD modules, taken from an [open mirror](https://github.com/andresmessina-SDG/scriptura-sword-mirror) |
+| **[fetch(bible)](https://github.com/gracious-tech/fetch_collection)** | 43 | By Gracious Tech, with the publishers' own files, many of them from [open.bible](https://open.bible) |
+| **[Holy Bible XML](https://github.com/Beblia/Holy-Bible-XML-Format)** | 40 | By Beblia |
+| **[eBible corpus](https://github.com/BibleNLP/ebible)** | 35 | By BibleNLP, made from the Bibles on [eBible.org](https://ebible.org) |
+| **[Bible Databases](https://github.com/scrollmapper/bible_databases)** | 27 | By scrollmapper |
+| **Single projects on GitHub** | 8 | [BibleCorps/FRA-B-LSG1910-PD-UBS](https://github.com/BibleCorps/FRA-B-LSG1910-PD-UBS), [dario-nop/osjecka_biblija](https://github.com/dario-nop/osjecka_biblija), [jonbitgood/Transcription-Kele-John](https://github.com/jonbitgood/Transcription-Kele-John), [kesaranb/luther1912](https://github.com/kesaranb/luther1912), [PLAYX1/playx-bible](https://github.com/PLAYX1/playx-bible), [revinsoftware/biblia-figueiredo](https://github.com/revinsoftware/biblia-figueiredo), [seesmof/Open-Bible-API](https://github.com/seesmof/Open-Bible-API), [TehShrike/world-english-bible](https://github.com/TehShrike/world-english-bible) |
+
+The Free Use Bible API gathers its Bibles from other publishers too. The ones here came to it from eBible.org (378), Digital Bible Library (192), github.com (3), fetch.bible (1), helloao.org (1).
+<!-- SOURCES END -->
+
+A Bible put together from two copies, so that one fills the gaps of the other, counts in both rows. [`BIBLES.md`](BIBLES.md) and the `source` columns of `catalog.csv` say where each one came from.
+
+The AI-made drafts have [their own list of source texts](#licence-and-credits).
 
 ## What is in the files
 
@@ -688,7 +709,7 @@ The scripts in `sources/` are published as they were used. They expect a working
 
 **The existing Bibles** each have their own licence, shown in [`BIBLES.md`](BIBLES.md) and `catalog.csv`. The licence below does not apply to them.
 
-**Where they came from:** most of the existing Bibles were collected through the [Free Use Bible API](https://bible.helloao.org) by AO Lab ([source code](https://github.com/HelloAOLab/bible-api)) and through [eBible.org](https://ebible.org). About 175 more came from [Door43](https://git.door43.org), where unfoldingWord, Wycliffe Associates, Yayasan BahtraKu and others publish their work, from the [CrossWire Bible Society](https://crosswire.org), and from GitHub projects such as [Osječka Biblija](https://github.com/dario-nop/osjecka_biblija), [PLAY X Bible](https://github.com/PLAYX1/playx-bible) and [Bíblia Figueiredo](https://github.com/revinsoftware/biblia-figueiredo). The rights to each text stay with its publisher or translator.
+**Where they came from:** see [the list of sources](#where-the-bibles-came-from).
 
 **Everything else**, including the AI-made drafts, word lists and scripts, is under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). You may use, change and share it, also commercially, if you credit the sources, say what you changed, and share your version under the same licence.
 
