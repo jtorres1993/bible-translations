@@ -1,0 +1,981 @@
+\id PRO Sicilian, AI-made draft, not checked by a native speaker
+\usfm 3.0
+\h Proverbs
+\mt1 Proverbs
+\c 1
+\p
+\v 1 Pruverbi di Salomone, figghiu di Davide, re d’Israele;
+\v 2 pirchì l’omu canusci la sapienza e l’istruzzioni, e senti li ditti sinsati;
+\v 3 pirchì ricevi istruzzioni circa l’assinnatizza, la giustizzia, l’iquità, la dirittura;
+\v 4 pi dari accurgimentu a li semplici, e canuscenza e riflissioni a lu picciottu.
+\v 5 Lu saggiu ascutirà, e accriscirà lu so sapiri; l’omu ntilligenti nni ritranirà boni dirizzioni
+\v 6 pi capiri li pruverbi e l’alligori, li palori di li saggi e li so inigmi.
+\v 7 Lu timuri di l’Eternu è lu principiu di la scenza; li babbi disprezzanu la sapienza e l’istruzzioni.
+\v 8 Ascuta, figghiu me, l’istruzzioni di to patri e nun ricusari lu nsignamentu di to matri;
+\v 9 pirchì sarannu na curona di grazzia supra lu to capu, e munili a lu to coddu.
+\v 10 Figghiu me, si li piccaturi ti vonnu siduciri, nun dari a iddi retta.
+\v 11 Si dìcinu: “Veni cu nuàutri; mittemunni ’n agguatu pi ammazzari; tinnemu nsidi senza mutivu a lu nnucenti;
+\v 12 nghiuttiamuli vivi, comu lu sughiornu di li morti, e tuttu nteri comu chiddi ca scinninu nta la fossa;
+\v 13 nuàutri truviremu ogni sorta di beni priziusi, jinchiremu li nostri casi di buttinu;
+\v 14 tu tirirai a sorti la to parti cu nuàutri, nun ci sarà ntra nuàutri tutti ca na borsa sula”
+\v 15 figghiu me, nun ti ncamminari cu iddi; tratteni lu to pedi luntanu di lu so violu;
+\v 16 pirchì li so pedi currinu a lu mali e iddi si spiccianu a spanniri lu sangu.
+\v 17 Si tenni nvanu la reti davanti a ogni sorta d’aceddi;
+\v 18 ma chisti mettinu agguati a lu so propriu sangu, e tenninu nsidi a la stissa so vita.
+\v 19 Tali è la sorti di cu è gghiè ca è avidu di guadagnu; iddu leva la vita a cu lu pussedi.
+\v 20 La sapienza grida pi li vii, fa sintiri la so vuci pi li chiazzi;
+\v 21 nta li crucicchi affullati idda chiama, a lu ngressu di li porti, ’n cità, prununzia li so discorsi:
+\v 22 “Finu a quannu, o scempi, amiriti la scimpiaggini? finu a quannu li schirnituri pigghirannu gustu a schirniri e li babbi avrannu ’n odiu la scenza?
+\v 23 Vutativi a sintiri la me riprinsioni; eccu, iu farrò sgurgari supra vuàutri lu spìritu me, vi farrò canusciri li me palori…
+\v 24 Ma pirchì, quannu haiu chiamatu aviti rifiutatu d’ascutari, quannu haiu stinnutu la manu nuddu vi ha badatu,
+\v 25 anzi aviti ributtatu ogni me cunsigghiu e di la me currizzioni nun nni aviti vulutu sapiri,
+\v 26 macari iu mi ridirò di li vostri svinturi, mi farrò beffi quannu lu scantu vi chiummirà di ncoddu;
+\v 27 quannu lu scantu vi chiummirà di ncoddu comu na timpesta quannu la svintura vi nvistirà comu un uraganu, e vi cadirannu di ncoddu la distretta l’angoscia.
+\v 28 Tannu mi chiamirannu, ma iu nun rispunnirò; mi circhirannu cu primura ma nun mi truvirannu.
+\v 29 Pirchì hannu udiatu la scenza e nun hannu sciutu lu timuri di l’Eternu
+\v 30 e nun hannu vulutu sapiri di li me cunsigghi e hannu disdignatu ogni me riprinsioni,
+\v 31 si pasculirannu di lu fruttu di la so purtata, e sarannu saziati di li so propri cunsigghi.
+\v 32 Pirchì lu pirvirtimentu di li scempi l’ammazza, e lu sviarisi di li babbi li fa piriri;
+\v 33 ma cu mi ascuta si nni starà a lu sicuru, sarà tranquiddu, senza paura di nuddu mali”.
+\c 2
+\p
+\v 1 Figghiu me, si ricevi li me palori e sirbi cu cura li me cumannamenti,
+\v 2 pristannu oricchiu a la sapienza e nclinannu lu cori a la ntilligenza;
+\v 3 sì, si chiami lu discirnimentu e voti la to vuci a la ntilligenza,
+\v 4 si la cerchi comu l’argentu e ti dài a scavarila comu un tisoru,
+\v 5 Tannu sintirai lu timuri di l’Eternu, e truvirai la canuscenza di Diu.
+\v 6 Pirchì l’Eternu duna la sapienza; di la so vucca prucedinu la scenza e la ntilligenza.
+\v 7 Iddu teni ’n sirbu pi l’omini retti un aiutu putenti, un scudu pi chiddi ca caminanu ntigramenti,
+\v 8 affini di prutiggiri li viola di l’iquità e di custudiri la via di li so fidili.
+\v 9 Tannu sintirai la giustizzia, l’iquità, la rittitudini, tutti li vii di lu beni.
+\v 10 Pirchì la sapienza ti trasirà nta lu cori, e la scenza sarà gradevuli a l’arma to;
+\v 11 la riflissioni vigghirà supra tia, e la ntilligenza ti prutiggirà;
+\v 12 ti scampirà accussì di la via malvaggia, di la genti ca parra di cosi pirversi,
+\v 13 di chiddi ca lassanu li viola di la rittitudini pi caminari nta la via di li tènibbri,
+\v 14 ca godinu a fari lu mali e si cumpiaccionu di li pirvirsità di lu malvaggiu,
+\v 15 ca seguinu viola storti e culpiscinu vii turtusi.
+\v 16 Ti scampirà di la fìmmina adultira, di la nfideli ca usa palori milati,
+\v 17 ca ha abbannunatu lu cumpagnu di la so giuvinizza e ha scurdatu lu pattu di lu so Diu.
+\v 18 Pirchì la so casa penni versu la morti, e li so viola portanu a li difunti.
+\v 19 Nuddu di chiddi ca vannu d’idda nni torna, nuddu riprenni li viola di la vita.
+\v 20 Accussì caminirai pi la via di li boni, e ristirai nta li viola di li giusti.
+\v 21 Pirchì l’omini retti abbitirannu la terra, e chiddi ca sunnu ntegri vi ristirannu;
+\v 22 ma ci jinchi sarannu stirminati di supra la terra e li sliali nni sarannu divelti.
+\c 3
+\p
+\v 1 Figghiu me, nun scurdari lu me nsignamentu, e lu to cori usservi li me cumannamenti,
+\v 2 pirchì ti prucurirannu longhi jorna, anni di vita e di pruspirità.
+\v 3 Buntà e virità nun ti abbannunanu; lègateli a lu coddu, scrivili supra la tàvula di lu to cori;
+\v 4 truvirai accussì grazzia e bon sennu a l’occhi di Diu e di l’omini.
+\v 5 Cunfidati nta l’Eternu cu tuttu lu cori, e nun t’appuggiari supra lu to discirnimentu.
+\v 6 Ricanuscilu ’n tutti li to vii, e iddu appianirà li to viola.
+\v 7 Nun ti stimari saggiu di tia stissu; temi l’Eternu e ritirati di lu mali;
+\v 8 chistu sarà la saluti di lu to corpu, e un rifrigeriu a li to ossa.
+\v 9 Unora l’Eternu cu li to beni e cu li primizi d’ogni to rinnita;
+\v 10 li to granai sarannu ripieni d’abbunnanza e li to tini trabucchirannu di mostu.
+\v 11 Figghiu me, nun disdignari la currizzioni di l’Eternu, e nun ti ripugni la so riprinsioni;
+\v 12 pirchì l’Eternu riprenni chiddu ca iddu ama, comu un patri lu figghiu ca gradisci.
+\v 13 Biatu l’omu ca ha truvatu la sapienza, e l’omu ca utteni la ntilligenza!
+\v 14 Pirchì lu guadagnu ca idda prucura è prifiribbili a chiddu di l’argentu, e lu prufittu ca si nni tira vali cchiù di l’oru finu.
+\v 15 Idda è cchiù prigevuli di li perli, e quantu hai di cchiù priziusu nun l’iquivali.
+\v 16 Lunghizza di vita è nta la so dritta; ricchizza e gloria nta la so manca.
+\v 17 Li so vii sunnu vii dilittevuli, e tutti li so viola sunnu paci.
+\v 18 Idda è un àrvulu di vita pi chiddi ca l’affirranu, e chiddi ca la ritingonu firmamenti sunnu biati.
+\v 19 Cu la sapienza l’Eternu funnau la terra, e cu la ntilligenza rinnìu stabbili li celi.
+\v 20 Pi la so scenza l’abissi foru aperti, e li nubi distillanu la rugiada.
+\v 21 Figghiu me, chisti cosi nun si dipartinu mai di l’occhi to! Ritieni la savizza e la riflissioni!
+\v 22 Iddi sarannu la vita di l’arma to e un urnamentu a lu to coddu.
+\v 23 Tannu caminirai sicuru pi la to via, e lu to pedi nun nciampirà.
+\v 24 Quannu ti mittirai a curcari nun avrai paura; curchirai, e lu sonnu to sarà duci.
+\v 25 Nun avrai di timiri li sùbiti scanti, né la ruina di l’empi, quannu succidirà;
+\v 26 pirchì l’Eternu sarà la to sicurizza, e prisirvirà lu to pedi d’ogni nsidia.
+\v 27 Nun rifiutari un binifizziu a cu vi havi drittu, quannu è ’n to putiri di farilu.
+\v 28 Nun diri a lu to prossimu: “Va e torna” e “ti lu darò dumani”, quannu hai di ca dari.
+\v 29 Nun macchinari lu mali contra lu to prossimu, mentri iddu abbita fiduciusu cu tia.
+\v 30 Nun ntintari causa a nuddu senza mutivu, allurché nun t’ha fattu nuddu tortu.
+\v 31 Nun purtari nvidia a l’omu viulintu, e nun scigghiri nudda di li so vii;
+\v 32 pirchì l’Eternu havi ’n abuminiu l’omu pirversu, ma l’amicizzia so è pi l’omini retti.
+\v 33 La malidizzioni di l’Eternu è nta la casa di l’empiu, ma iddu binidici l’abbita di li giusti.
+\v 34 Si schirnisci li schirnituri, fa grazzia a l’umili.
+\v 35 Li saggi iridirannu la gloria, ma l’ignuminia è la parti di li babbi.
+\c 4
+\p
+\v 1 Figghi, ascutati l’istruzzioni d’un patri, e stati attinti a mparari lu discirnimentu;
+\v 2 pirchì iu vi dugnu na bona duttrina; nun abbannunati lu me nsignamentu.
+\v 3 Quannu era ancora picciriddu vicinu me patri, teniru e ùnicu vicinu me matri,
+\v 4 iddu mi ammaistrava e mi dicìa: “Lu to cori ritenga li me palori; usserva li me cumannamenti, e campirai.
+\v 5 Acquista sapienza, acquista ntilligenza; nun scurdari li palori di la me vucca, e nun ti nni sviari;
+\v 6 nun abbannunari la sapienza, e idda ti custudirà; amala, e idda ti prutiggirà.
+\v 7 Lu principiu di la sapienza è: Acquista la sapienza. Sì, a custu di quantu pussedi, acquista la ntilligenza.
+\v 8 Isaltala, e idda ti ausirà; idda ti cuprirà di gloria, quannu l’avrai abbracciata.
+\v 9 Idda ti mittirà supra lu capu na curona di grazzia, ti farrà donu d’un magnificu diadema”.
+\v 10 Ascuta, figghiu me, ricevi li me palori, e anni di vita ti sarannu multiplicati.
+\v 11 Iu ti mustru la via di la sapienza, t’avviu pi li viola di la rittitudini.
+\v 12 Si camini, li to passi nun sarannu raccurciati; e si curri, nun nciampirai.
+\v 13 Affirra saldamenti l’istruzzioni, nun la lassari jiri; sirbala, pirchì idda è la to vita.
+\v 14 Nun trasiri nta lu violu di l’empi, e nun ti inultrari pi la via di li malvaggi;
+\v 15 schivala, nun passari pi idda; alluntanatinni, e va ortri.
+\v 16 Pirchì iddi nun ponnu durmiri si nun hannu fattu di lu mali, e lu sonnu è lu so livatu si nun hannu fattu cadiri quarcunu.
+\v 17 Iddi mancianu lu pani di l’empietà, e vivinu lu vinu di la viulenza;
+\v 18 ma lu violu di li giusti è comu la luci ca spunta e va vii cchiù risplinnennu, finu a quannu sia jornu pirfettu.
+\v 19 La via di l’empi è comu lu scuru; iddi nun scorginu chistu ca li farrà cadiri.
+\v 20 Figghiu me, sta’ attintu a li me palori, nclina l’oricchiu a li me ditti;
+\v 21 nun si dipartinu mai di li to occhi, sirbali nta lu funnu di lu cori;
+\v 22 pirchì sunnu vita pi chiddi ca li trovanu, e saluti pi tuttu lu so corpu.
+\v 23 Custudisci lu to cori cchiù d’ogni àutra cosa, pirchì d’iddu prucedinu li surgenti di la vita.
+\v 24 Rimovi di tia la pirvirsità di la vucca, e alluntana di tia la falsità di li labbra.
+\v 25 L’occhi to taliàssiru beni ’n facci, e li to parpebri si dirigìssiru drittu davanti a tia.
+\v 26 Appiana lu violu di li to pedi, e tutti li to vii sianu beni priparati.
+\v 27 Nun chigari né a dritta né a manca, ritira lu to pedi di lu mali.
+\c 5
+\p
+\v 1 Figghiu me, sta’ attintu a la me sapienza, nclina l’oricchiu a la me ntilligenza,
+\v 2 acciocchì tu cunsirvi l’accurgimentu, e li to labbra ritinganu la scenza.
+\v 3 Pirchì li labbra di l’adultira stillanu meli, e la so vucca è cchiù morbida di l’ogghiu;
+\v 4 ma la fini cui porta è amara comu l’assenziu, è acuta comu na spata a dui tagghi.
+\v 5 Li so pedi scinninu a la morti, li so passi fannu capu a lu sughiornu di li difunti.
+\v 6 Luntanu di lu pigghiari lu violu di la vita, li so vii sunnu irranti, e nun sapi unni va.
+\v 7 Ora dunca, figghi, ascutatimi, e nun vi dipartiti di li palori di la me vucca.
+\v 8 Teni luntana d’idda la to via, e nun ti accustari a la porta di la so casa,
+\v 9 pi nun dari a àutri lu ciuri di la to giuvintù, e li to anni a lu tirannu crudeli;
+\v 10 pirchì di li furasteri nun si sazianu di li to beni, e li to fatichi nun vannu ’n casa d’àutri;
+\v 11 pirchì tu nun havi a gimiri quannu vinirà la to fini, quannu la to carni e lu to corpu sarannu cunsumati,
+\v 12 e tu nun dici: “Comu haiu fattu a udiari la currizzioni, comu ha pututu lu cori me disprizzari la riprinsioni?
+\v 13 comu haiu fattu a nun ascutari la vuci di cu mi ammaistrava, e a nun purgiri l’oricchiu a cu mi nsignava?
+\v 14 picca mancau ca nun mi truvassi mmersu ’n ogni mali, ’m menzu a lu pòpulu e a l’assimmlea”.
+\v 15 Vivi l’acqua di la to cisterna, l’acqua viva di lu to puzzu
+\v 16 Li to fonti hannu a iddi spannirisi a lu di fora? e li to rivi hannu a scurriri pi li strati?
+\v 17 Sianu pi tia sulu, e nun pi di li furasteri cu tia.
+\v 18 Sia biniditta la to fonti, e vivi lietu cu la zita di la to giuvintù.
+\v 19 Cerva d’amuri, cavriula di grazzia, li so carizzi ti inibriàssiru ’n ogni tempu, e sii di lu cuntinu raputu nta l’affettu so.
+\v 20 E pirchì, figghiu me, ti nvaghiresti di na stranea, e abbracciassi lu senu di la fìmmina altrui?
+\v 21 Pirchì li vii di l’omu stannu davanti a l’occhi di l’Eternu, lu quali usserva tutti li viola d’iddu.
+\v 22 L’empiu sarà pigghiatu nta li propri iniquità, e tinutu strettu di li funi di lu so piccatu.
+\v 23 Iddu murirà pi mancanza di currizzioni, jirà vacillannu pi la grannizza di la so follia.
+\c 6
+\p
+\v 1 Figghiu me, si ti si rinnutu garanti pi lu to prossimu, si ti si mpignatu pi un straneu,
+\v 2 sei còltu nta lu lacciu di li palori di la to vucca, sei pigghiatu di li palori di la to vucca.
+\v 3 Fa chistu, figghiu me; disimpignati, pirchì si cadutu ’m manu di lu to prossimu. Va, jittati a li so pedi, nsisti,
+\v 4 nun dari sonnu a li to occhi né supuri a li to parpebri;
+\v 5 disimpignati comu lu cavriulu di manu di lu cacciaturi, comu l’aceddu di manu di l’uccillaturi.
+\v 6 Va, pigru, a la formica; cunsidira lu so fari, e addiventa saggiu!
+\v 7 Idda nun havi né capu, né survigghianti, né patruni;
+\v 8 pripara lu so manciari nta lu stati, e junta lu so manciari duranti la ricugghiuta.
+\v 9 Finu a quannu, o pigru, curchirai? quannu ti risbigghirai di lu to sonnu?
+\v 10 Durmiri un picca, sunnicchiari un picca, ncruciari un picca li manu pi ripusari…
+\v 11 e la to puvirtà vinirà comu un ladru, e la to nnigenza, comu un omu armatu.
+\v 12 L’omu di nenti, l’omu iniqu camina cu la falsità supra li labbra;
+\v 13 ammicca cu l’occhi, parra cu li pedi, fa segni cu li jidita;
+\v 14 havi la pirvirsità nta lu cori, macchina di lu mali ’n ogni tempu, simina discordi;
+\v 15 pi chistu la so ruina vinirà subbitu, ’n un attimu sarà distruttu, senza rimediu.
+\v 16 Sei cosi odia l’Eternu, anzi setti ci sugnu ’n abuminiu:
+\v 17 l’occhi altiri, la lingua bugiarda, li manu ca spanninu sangu nnucenti,
+\v 18 lu cori ca midita disegni iniqui, li pedi ca currinu frittulusi a lu mali,
+\v 19 lu farsu tistimuniu ca prufirisci minzogni, e cu simina discordi ntra frati.
+\v 20 Figghiu me, usserva li pricetti di to patri, e nun trascurari li nsignamenti di to matri;
+\v 21 tenitili di lu cuntinu ligati supra lu cori e attaccati a lu coddu.
+\v 22 Quannu caminirai, ti guidirannu; quannu curchirai, vigghirannu supra tia; quannu ti risbigghirai, ragiunirannu cu tia.
+\v 23 Pirchì lu pricettu è na lampada e lu nsignamentu na luci, e li currizzioni di la disciplina sugnu la via di la vita,
+\v 24 pi taliariti di la fìmmina malvaggia di li palori lusinghevuli di la furastera.
+\v 25 Nun disiddirari ’n cori to la so biddizza, e nun ti lassari pigghiari di li so parpebri;
+\v 26 pirchì pi na fìmmina currotta unu si riduci a un pezzu di pani, e la fìmmina adultira sta ’n agguatu contra n’arma priziusa.
+\v 27 Unu si mittirà forsi di lu focu ’n senu senza ca li so àbbiti si abbrucianu?
+\v 28 caminirà forsi supra li carbuni addumai senza scuttarsi li pedi?
+\v 29 Accussì è di cu va di la mugghieri di lu prossimu; cu la tocca nun ristirà mpunitu.
+\v 30 Nun si disprezza lu ladru ca arrobba pi saziarisi quannu havi fami;
+\v 31 s’è còltu, turnirà macari lu sittuplu, darà tutti li beni di la so casa.
+\v 32 Ma cu cummetti un adulteriu è privu di sennu; cu fa chistu vul ruvinari se stissu.
+\v 33 Truvirà firiti e ignuminia, e l’ubbrobriu so nun sarà mai cancillatu;
+\v 34 pirchì la gilosia renni furiusu lu maritu, lu quali sarà senza pietà nta lu jorna di la vinnetta;
+\v 35 nun avrà riguardu a riscattu di sorta, e macari si tu multiplichi li rigali, nun sarà suddisfattu.
+\c 7
+\p
+\v 1 Figghiu me, ritieni li me palori, e fa tisoru di li me cumannamenti.
+\v 2 Usserva li me cumannamenti e campirai; custudisci lu me nsignamentu comu la pupidda di l’occhi.
+\v 3 Legatili a li jidita, scrivili supra la tàvula di lu to cori.
+\v 4 Di’ a la sapienza: “Tu si me soru”, e chiama la ntilligenza amica to,
+\v 5 acciocchì ti prisirvanu di la fìmmina altrui, di la stranea ca usa palori milati.
+\v 6 Era a la finestra di la me casa, e darreri a la me persiana stava taliannu,
+\v 7 quannu vitti, ntra li sciocchi, scurgivi, ntra li picciotti, un picciottu privu di sennu,
+\v 8 ca passava pi la strata, vicinu a l’angulu unni idda abbitava, e si dirigìa versu la casa d’idda,
+\v 9 a lu cripusculu, supra lu diclinari di lu jornu, allurché la notti si facìa nìura, uscura.
+\v 10 E eccu fargghisi ncontru na fìmmina ’n àbbitu di miritrici e astuta di cori,
+\v 11 turbulenta e pruterva, ca nun tinìa pedi ’n casa:
+\v 12 ora ’n strata, ora pi li chiazzi, e ’n agguatu vicinu ogni cantu.
+\v 13 Idda lu pigghiati, lu vasau, e sfacciatamenti ci dissi:
+\v 14 “Avìa a fari un sacrifizziu d’azzioni di grazzi; oj haiu sciotu li me vuti;
+\v 15 pi chistu ti sugnu vinuta ncontru pi circariti, e t’haiu truvatu.
+\v 16 Haiu guarnitu lu me lettu di morbidi tappeti, di cuperti ricamati cu filu d’Egitto;
+\v 17 l’haiu prufumatu di mirra, d’aloi e di cinnamomu.
+\v 18 Veni inibriamoci d’amuri finu a lu matinu, sullazziamoci ’n amurusi chiaciri;
+\v 19 pirchì lu me maritu nun è a casa; è annatu ’n viaggiu luntanu;
+\v 20 ha pigghiatu cu iddu un sacchettu di dinaru, nun turnirà a casa ca a lu pliniluniu”.
+\v 21 Idda lu siducìu cu li so tanti lusinghi, lu trascinau cu la durcizza di li so labbra.
+\v 22 Iddu li jìu darreri subbitu, comu un bovi va a lu maceddu, comu un babbu è purtatu a li ceppi ca lu castighirannu,
+\v 23 comu un aceddu si spiccia a lu lacciu, senza sapiri ca è tesu contra la so vita, finu a quannu na freccia ci trapassi lu figatu.
+\v 24 Ora dunca, figghi, ascutatimi, e stati attinti a li palori di la me vucca.
+\v 25 Lu to cori nun si lassi trascinari nta li vii di na tali fìmmina; nun ti sviari pi li so viola;
+\v 26 pirchì tanti nni ha fatti cadiri firiti a morti, e granni è la murtitùdini di chiddi ca ha ammazzati.
+\v 27 La so casa è la via di lu sughiornu di li difunti, la strata ca scinni a li pinitrali di la morti.
+\c 8
+\p
+\v 1 La sapienza nun grida? e la ntilligenza nun fa sintiri la so vuci?
+\v 2 Idda sta ’m pedi a lu sommu di li loca ausati, supra la strata, a li crucicchi;
+\v 3 grida vicinu li porti, a lu ngressu di la cità, nta li viali ca portanu a li porti:
+\v 4 “Chiamu vuàutri, o omini principali, e la me vuci si vota a li figghi di lu pòpulu.
+\v 5 Mparati, o semplici, l’accurgimentu, e vuàutri, babbi, addivintati ntilligenti di cori!
+\v 6 Ascutati, pirchì dirrò cosi iccillenti, e li me labbra si grapirannu a nsignari cosi retti.
+\v 7 Pirchì la me vucca sprimi lu veru, e li me labbra abuminanu l’empietà.
+\v 8 Tutti li palori di la me vucca sunnu cunfurmi a giustizzia, nun c’è nenti di tortu o di pirversu ’n iddi.
+\v 9 Sunnu tutti chiani pi l’omu ntilligenti, e retti pi chiddi ca hannu truvatu la scenza.
+\v 10 Riciviti la me istruzzioni anziché l’argentu, e la scenza anziché l’oru sciutu;
+\v 11 pirchì la sapienza vali cchiù di li perli, e tutti l’uggetti priziusi nun l’iquivargonu.
+\v 12 Iu, la sapienza, staiu cu l’accurgimentu, e trovu la scenza di la riflissioni.
+\v 13 Lu timuri di l’Eternu è udiari lu mali; iu odiu la superbia, l’arruganza, la via di lu mali e la vucca pirversa.
+\v 14 A mia appartieni lu cunsigghiu e lu bon successu; iu sugnu la ntilligenza, a mia appartieni la forza.
+\v 15 Pi me menzu regnanu li re, e li prìncipi dicritanu chistu ca è giustu.
+\v 16 Pi me menzu guvernanu li capi, li nobbili, tutti li giùdici di la terra.
+\v 17 Iu amu chiddi ca mi amanu, e chiddi ca mi cercanu mi trovanu.
+\v 18 Cu mia sunnu ricchizzi e gloria, li beni pirmanenti e la giustizzia.
+\v 19 Lu me fruttu e migghiori di l’oru finu, e lu me prudottu vali cchiù ca argentu sciutu.
+\v 20 Iu caminu pi la via di la giustizzia, pi li viola di l’iquità,
+\v 21 pi fari iridi di beni riali chiddi ca mi amanu, e pi jinchiri li so tisuri.
+\v 22 L’Eternu mi furmau a lu principiu di li so atti, prima di fari quarchi di l’òpiri so, ab anticu.
+\v 23 Fui stabbiluta ab eternu, di lu principiu, prima ca la terra fossi.
+\v 24 Fui ginirata quannu nun c’eranu ancora abissi, quannu ancora nun c’eranu surgenti rigurgitanti d’acqua.
+\v 25 Fui ginirata prima ca li munti fùssiru funnati, prima ca isistessiru li cullini,
+\v 26 quannu iddu ancora nun avìa fattu né la terra né li campi né li primi zoddi di la terra cultivabbili.
+\v 27 Quannu iddu dispunìa li celi iu era ddà; quannu tracciava un circulu supra la supirfici di l’abissu,
+\v 28 quannu cunninsava li nùvuli ’n autu, quannu raffurzava li fonti di l’abissu,
+\v 29 quannu assignava a lu mari lu so limiti pirchì l’acqui nun ultripassàssiru lu so cennu, quannu mittìa li funnamenti di la terra,
+\v 30 iu era vicinu d’iddu comu un artifici, era di lu cuntinu isubiranti di gioia, mi ralligrava ’n ogni tempu nta lu so cuspettu;
+\v 31 mi ralligrava nta la parti abitabbili di la so terra, e truvava la me gioia ntra li figghi di l’omini.
+\v 32 E ora, figghi, ascutatimi; biati chiddi ca usservanu li me vii!
+\v 33 Ascutati l’istruzzioni, siati saggi, e nun la ributtati!
+\v 34 Biatu l’omu ca mi ascuta, ca vigghia ogni jornu a li me porti, ca vigila a la sogghia di la me casa!
+\v 35 Pirchì cu mi trova trova la vita, e utteni favuri di l’Eternu.
+\v 36 Ma cu pecca contra di mia, fa tortu a l’arma so; tutti chiddi ca mi odianu, amanu la morti”.
+\c 9
+\p
+\v 1 La sapienza ha frabbicatu la so casa, ha travagghiatu li so culonni, ’n nùmmiru di setti;
+\v 2 ha ammazzatu li so armali, ha drugatu lu so vinu, e ha macari priparatu la so mensa.
+\v 3 Ha mannatu fora li so anceddi, di l’autu di li loca ausati di la cità idda grida:
+\v 4 “Cu è scioccu veni ccà!” A chiddi ca sunnu privi di sennu dici:
+\v 5 “Viniti, manciati di lu me pani e viviti di lu vinu ca haiu drugatu!
+\v 6 Lassati, o sciocchi, la stultizza e campiriti, e caminati pi la via di la ntilligenza!”
+\v 7 Cu curreggi lu biffardu si attira vituperiu, e cu riprenni l’empiu ricevi affruntu.
+\v 8 Nun riprinniri lu biffardu, pi temi ca ti senti; riprenni lu saggiu, e ti amirà.
+\v 9 Istruisci lu saggiu e addivintirai cchiù saggiu ca mai; ammaistra lu giustu e accriscirà lu so sapiri.
+\v 10 Lu principiu di la sapienza è lu timuri di l’Eternu, e canusciri lu Santu è la ntilligenza.
+\v 11 Pirchì pi me menzu ti sarannu multiplicati li jorna, e ti sarannu aumintati anni di vita.
+\v 12 Si si saggiu, sei saggiu pi tia stissu; si si biffardu, tu sulu nni purtirai la pena.
+\v 13 La follia è na fìmmina turbulenta, sciocca, ca nun sapi nenti, nenti.
+\v 14 Assetta a la porta di casa, supra na sedia, nta li loca ausati di la cità,
+\v 15 pi gridari a chiddi ca passanu pi la via, ca vannu diritti pi la so strata:
+\v 16 “Cu è scioccu veni ccà!” E a cu è privu di sennu dici:
+\v 17 “L’acqui arrubbati sunnu duci, e lu pani manciatu d’ammucciatu è suavi”.
+\v 18 Ma iddu nun sapi ca ddà sunnu li difunti, ca li so cunvitati sugnu nta lu funnu di lu sughiornu di li morti.
+\c 10
+\p
+\v 1 Pruverbi di Salomone. Un figghiu saggiu rallegra so patri, ma un figghiu babbu è lu curdogghiu di so matri.
+\v 2 Li tisuri d’empietà nun giuvanu, ma la giustizzia libira di la morti.
+\v 3 L’Eternu nun pirmetti ca lu giustu patisci la fami, ma ributta nsuddisfatta l’avidità di l’empi.
+\v 4 Cu travagghia cu manu pigra mpuvirisci, ma la manu di li diligenti fa arricchiri.
+\v 5 Cu ricogghi nta la stati è un figghiu prudenti, ma cu dormi duranti la ricugghiuta è un figghiu ca fa virgugna.
+\v 6 Binidizzioni vènunu supra lu capu di li giusti, ma la viulenza copri la vucca di l’empi.
+\v 7 La mimoria di lu giustu e ’m binidizzioni, ma lu nomu di l’empi marcisci.
+\v 8 Lu saggiu di cori accitta li pricetti, ma lu babbu di labbra va ’m pricipizziu.
+\v 9 Cu camina nta la ntigrità camina sicuru, ma cu va pi vii turtusi sarà scupertu.
+\v 10 Cu ammicca cu l’occhiu cagiuna duluri, e lu babbu di labbra va ’m pricipizziu.
+\v 11 La vucca di lu giustu è na fonti di vita, ma la vucca di l’empi ammuccia viulenza.
+\v 12 L’odiu pruvuca liti, ma l’amuri copri ogni falu.
+\v 13 Supra li labbra di l’omu ntilligenti si trova la sapienza, ma lu vastuni è pi lu dossu di cu è privu di sennu.
+\v 14 Li saggi tènunu ’n sirbu la scenza, ma la vucca di lu babbu e na ruvina mminenti.
+\v 15 Li beni di lu riccu sugnu la so cità forti; la ruvina di li poviri è la so puvirtà.
+\v 16 Lu travagghiu di lu giustu servi a la vita, li trasiti di l’empiu servinu a lu piccatu.
+\v 17 Cu teni cuntu di la currizzioni, segui lu camminu di la vita; ma cu nun fa casu di la riprinsioni si smarrisci.
+\v 18 Cu dissimula l’odiu havi labbra bugiardi, e cu spanni la calunnia è un babbu.
+\v 19 Nta la murtitùdini di li palori nun manca la corpa, ma cu frina li so labbra è prudenti.
+\v 20 La lingua di lu giustu è argentu sciutu; lu cori di l’empi vali picca.
+\v 21 Li labbra di lu giustu pàsculanu tanti, ma li babbi morinu pi mancanza di sennu.
+\v 22 Chiddu ca fa ricchi è la binidizzioni di l’Eternu e lu turmentu ca unu si duna nun l’agghiunci nenti.
+\v 23 Cummittiri un dilittu, pi lu babbu, è comu un spassu; tali è la sapienza pi l’omu accortu.
+\v 24 A l’empiu succedi chiddu ca temi, ma a li giusti è cuncessu chiddu ca disìddiranu.
+\v 25 Comu prucedda ca passa, l’empiu nun è cchiù, ma lu giustu havi un funnamentu eternu.
+\v 26 Comu l’acetu a li denti e lu fumu a l’occhi, accussì è lu pigru pi cu lu manna.
+\v 27 Lu timuri di l’Eternu accresci li jorna ma l’anni di l’empi sarannu accurciati.
+\v 28 L’aspittazzioni di li giusti è litizzia, ma la spiranza di l’empi pirirà.
+\v 29 La via di l’Eternu è na furtizza pi l’omu ntegru, ma na ruvina pi l’upiraturi d’iniquità.
+\v 30 Lu giustu nun sarà mai smossu, ma ci jinchi nun abbitirannu la terra.
+\v 31 La vucca di lu giustu sgurga sapienza, ma la lingua pirversa sarà suppressa.
+\v 32 Li labbra di lu giustu canuscinu chistu ca è gratu, ma la vucca di l’empi e china di pirvirsità.
+\c 11
+\p
+\v 1 La bilancia farsa è un abuminiu pi l’Eternu, ma lu pesu giustu c’è gratu.
+\v 2 Vinuta la superbia, veni macari l’ignuminia; ma la sapienza è cu ci umili.
+\v 3 La ntigrità di l’omini retti li guida, ma la pirvirsità di li perfidi è la so ruvina.
+\v 4 Li ricchizzi nun servinu a nenti nta lu jornu di l’ira, ma la giustizzia sarva di morti.
+\v 5 La giustizzia di l’omu ntegru l’appiana la via, ma l’empiu cadi pi la so empietà.
+\v 6 La giustizzia di l’omini retti li libira, ma li perfidi restanu pigghiati nta la so propria malizzia.
+\v 7 Quannu un empiu mori, la so spiranza pirisci, e l’aspittazzioni di l’iniqui e annintata.
+\v 8 Lu giustu è tiratu fora di la distretta, e l’empiu nni pigghia lu misu.
+\v 9 Cu la so vucca l’ipucrita ruvina lu so prossimu, ma li giusti sunnu libbirati di la so pirspicacia.
+\v 10 Quannu li giusti pruspiranu, la cità giuisci; ma quannu piriscinu ci jinchi sunnu gridi d’esultu.
+\v 11 Pi la binidizzioni di l’omini retti la cità è isaltata, ma è suvvirtuta di la vucca di l’empi.
+\v 12 Cu disprezza lu prossimu è privu di sennu, ma l’omu accortu taci.
+\v 13 Cu va sparlannu svila li sigreti, ma cu havi lu spìritu ausali teni cilata la cosa.
+\v 14 Quannu manca na saggia dirizzioni lu pòpulu cadi; nta lu granni nùmmiru di li cunsigghiri sta la sarvizza.
+\v 15 Cu si fa mallivaduri d’un àutru nni patisci dannu, ma cu odia la mallivadoria è sicuru.
+\v 16 La fìmmina graziusa utteni la gloria, e l’omini forti uttengun la ricchizza.
+\v 17 L’omu binignu fa di lu beni a se stissu, ma lu crudeli turtura la so propria carni.
+\v 18 L’empiu fa n’òpira fallaci, ma cu simina giustizzia havi na ricumpensa sicura.
+\v 19 Accussì la giustizzia porta a la vita, ma cu va darreri a lu mali si ncammina a la morti.
+\v 20 Li pirversi di cori sugnu un abuminiu pi l’Eternu, ma li ntegri nta la so purtata ci sunnu graduti.
+\v 21 No, certu, lu malvaggiu nun ristirà mpunitu, ma la discinnenza di li giusti scampirà.
+\v 22 Na fìmmina bedda, ma senza giudizziu, è un aneddu d’oru nta lu grifu d’un porcu.
+\v 23 Lu disideriu di li giusti è lu beni sulu, ma la pruspittiva di l’empi e l’ira.
+\v 24 C’è cu spanni libirarmenti e addiventa cchiù riccu, e c’è cu risparmia cchiù di l’aviri a e nun fa ca mpuviriri.
+\v 25 L’arma binefica sarà nta l’abbunnanza, e cu annaffia sarà iddu puru annaffiatu.
+\v 26 Cu ditieni lu furmentu è malidittu di lu pòpulu, ma la binidizzioni è supra lu capu di cu lu vinni.
+\v 27 Cu prucaccia lu beni si attira binivulenza, ma cu cerca lu mali, mali li ncugghirà.
+\v 28 Cu cunfida nta li so ricchizzi cadirà, ma li giusti rinvirdirannu a guisa di fronni.
+\v 29 Cu jetta lu scumpigghiu ’n casa so iriditirà ventu, e lu babbu sarà lu scavu di cu havi lu cori saggiu.
+\v 30 Lu fruttu di lu giustu è un àrvulu di vita, e lu saggiu fa cunquista d’armi.
+\v 31 Eccu, lu giustu ricevi la so ritribuzzioni supra la terra, quantu cchiù l’empiu e lu piccaturi!
+\c 12
+\p
+\v 1 Cu ama la currizzioni ama la scenza, ma cu odia la riprinsioni è un stupidu.
+\v 2 L’omu bonu utteni lu favuri di l’Eternu, ma l’Eternu cunnanna l’omu chinu di malizzia.
+\v 3 L’omu nun addiventa stabbili cu l’empietà, ma la radici di li giusti nun sarà mai smossa.
+\v 4 La fìmmina virtusa è la curona di lu maritu, ma chidda ca fa virgugna c’è un tarlu nta l’ossa.
+\v 5 Li pensiri di li giusti sunnu iquità, ma li disegni di l’empi sunnu frodi.
+\v 6 Li palori di l’empi nsidianu la vita, ma la vucca di l’omini retti prucura libirazzioni.
+\v 7 Ci jinchi, na vota ruvisciati, nun sugnu cchiù, ma la casa di li giusti resta ’m pedi.
+\v 8 L’omu è ludatu ’m prupurzzioni di lu so sennu, ma cu havi lu cori pirvirtutu sarà disprizzatu.
+\v 9 È megghiu essiri ’n umili statu e aviri un servu, ca fari lu buriusu e mancari di pani.
+\v 10 Lu giustu havi cura di la vita di lu so bistiami, ma li visciri di l’empi sunnu crudeli.
+\v 11 Cu cultiva la so terra avrà pani di saziarisi, ma cu va darreri a li fannulluni e privu di sennu.
+\v 12 L’empiu agogna la prida di li malvaggi, ma la radici di li giusti porta lu so fruttu.
+\v 13 Nta lu piccatu di li labbra sta na nsidia funesta, ma lu giustu niscirà di la distretta.
+\v 14 Pi lu fruttu di la so vucca l’omu è saziatu di beni, e a ognunu è rinnutu secunnu l’òpira di li so manu.
+\v 15 La via di lu babbu è diritta a l’occhi so, ma cu ascuta li cunsigghi è saggiu.
+\v 16 Lu babbu lassa scurgiri subbitu lu so crucciu, ma cu dissimula un affrontu è omu accortu.
+\v 17 Cu dici la virità pruclama chistu ca è giustu, ma lu farsu tistimuniu parra cu ngannu.
+\v 18 C’è cu, parrannu ncunsultamenti trafiggi comu spata, ma la lingua di li saggi porta guarigioni.
+\v 19 Lu labbru viridicu è stabbili ’m pirpetu, ma la lingua bugiarda nun dura ca un istanti.
+\v 20 Lu ngannu è nta lu cori di cu macchina lu mali, ma pi cu nutri prupusiti di paci c’è gioia.
+\v 21 Nuddu mali ncogghi a lu giustu, ma ci jinchi sunnu chini di guai.
+\v 22 Li labbra bugiardi sugnu un abuminiu pi l’Eternu, ma chiddi ca agisconu cu sincirità ci sunnu graduti.
+\v 23 L’omu accortu ammuccia chiddu ca sapi, ma lu cori di li babbi pruclama la so follia.
+\v 24 La manu di li diligenti duminirà, ma la pigra sarà tributaria.
+\v 25 Lu curdogghiu ca è nta lu cori di l’omu l’abbatti, ma la palora bona lu rallegra.
+\v 26 Lu giustu nnica la strata a lu so cumpagnu, ma la via di l’empi li fa smarriri.
+\v 27 Lu pigru nun arrustisci la so caccia, ma la sulerzzia è pi l’omu un tisoru priziusu.
+\v 28 Nta lu violu di la giustizzia sta la vita, e nta la via ca idda traccia nun c’è morti.
+\c 13
+\p
+\v 1 Lu figghiu saggiu ascuta l’istruzzioni di so patri, ma lu biffardu nun ascuta rimpròviri.
+\v 2 Pi lu fruttu di li so labbra unu godi di lu beni, ma lu disideriu di li perfidi è la viulenza.
+\v 3 Cu custudisci la so vucca prisirva la propria vita; cu grapi troppu li labbra va ncontru a la ruvina.
+\v 4 L’arma di lu pigru disidira, e nun havi nenti, ma l’arma di li diligenti sarà suddisfatta appienu.
+\v 5 Lu giustu odia la minzugnissi, ma l’empiu jetta supra l’àutri vituperiu e onta.
+\v 6 La giustizzia pruteggi l’omu ca camina nta la ntigrità, ma l’empietà attirra lu piccaturi.
+\v 7 C’è cu fa lu riccu e nun havi nenti; c’è cu fa lu poviru e havi di granni beni.
+\v 8 La ricchizza d’un omu servi comu riscattu di la so vita, ma lu poviru nun senti mai minacci.
+\v 9 La luci di li giusti è gaia, ma la lampada di l’empi si astuta.
+\v 10 Di l’urgogghiu nun veni ca cuntesa, ma la sapienza è cu cu duna retta a li cunsigghi.
+\v 11 La ricchizza mali acquistata va scimannu, ma cu accumula a picca a picca l’auminta.
+\v 12 La spiranza diffirita fa languiri lu cori, ma lu disideriu adimputu è un àrvulu di vita.
+\v 13 Cu disprezza la palora si custituisci, di frunti a idda, dibituri, ma cu rispetta lu cumannamentu sarà ricumpinsatu.
+\v 14 Lu nsignamentu di lu saggiu è na fonti di vita pi schivari li nsidi di la morti.
+\v 15 Bon sennu prucura favuri, ma lu prucidiri di li perfidi è duru.
+\v 16 Ogni omu accortu agisci cu canuscenza, ma lu nsinsatu fa sfoggiu di follia.
+\v 17 Lu misu malvaggiu cadi ’n sciaguri, ma l’ammasciaturi fidili porta guarigioni.
+\v 18 Miseria e virgugna a cu ributta la currizzioni, ma cu duna retta a la riprinsioni è unuratu.
+\v 19 Lu disideriu adimputu è duci a l’arma, ma a li nsinsati fa urruri l’ivitari lu mali.
+\v 20 Cu va cu li saggi addiventa saggiu, ma lu cumpagnu di li nsinsati addiventa cattivu.
+\v 21 Lu mali pirsiguita li piccaturi ma lu giustu è ricumpinsatu cu lu beni.
+\v 22 L’omu bonu lassa n’eredità a li figghi di li so figghi, ma la ricchizza di lu piccaturi è risirbata a lu giustu.
+\v 23 Lu campu travagghiatu di lu poviru duna manciari ’n abbunnanza, ma c’è cu pirisci pi mancanza d’iquità.
+\v 24 Cu risparmia la virga odia lu so figghiu, ma cu l’ama, lu curreggi pi tempu.
+\v 25 Lu giustu havi di ca manciari a sazità, ma lu ventri di l’empi manca di manciari.
+\c 14
+\p
+\v 1 La fìmmina saggia fràbbica la so casa, ma la stolta l’abbatti cu li propri manu.
+\v 2 Cu camina nta la rittitudini temi l’Eternu, ma cu è pirvirtutu nta li so vii lu disprezza.
+\v 3 Nta la vucca di lu babbu girmugghia la superbia, ma li labbra di li saggi sugnu la so custodia.
+\v 4 Unni mancanu li voi è vacanti lu granaiu, ma l’abbunnanza di la ricugghiuta sta nta la forza di lu bovi.
+\v 5 Lu tistimoniu fidili nun mintisci, ma lu tistimoniu farsu spaccia minzogni.
+\v 6 Lu biffardu cerca la sapienza e nun la trova, ma pi l’omu ntilligenti la scenza è cosa facili.
+\v 7 Vattinni luntanu di lu babbu; supra li so labbra certu nun hai truvatu scenza.
+\v 8 La sapienza di l’omu accortu sta nta lu discirniri la propria strata, ma la follia di li babbi nun è ca ngannu.
+\v 9 Li nsinsati si burlanu di li corpi cummittuti, ma lu favuri di l’Eternu sta ntra l’omini retti.
+\v 10 Lu cori canusci la so propria amarizza, e a la so gioia nun pò pigghiari parti un straneu.
+\v 11 La casa di l’empi sarà distrutta, ma la tenna di l’omini retti ciurirà.
+\v 12 C’è tali via ca a l’omu pari diritta, ma finisci cu lu purtari a la morti.
+\v 13 Macari ridennu, lu cori pò essiri tristi; e l’allirizza pò finiri ’n duluri.
+\v 14 Lu sviatu di cori avrà la ricumpensa di lu so modu di campari, e l’omu dabbeni, chidda di l’òpiri so.
+\v 15 Lu scemu cridi tuttu chiddu ca si dici, ma l’omu prudenti bada a li so passi.
+\v 16 Lu saggiu temi, e ivita lu mali; ma lu babbu è arruganti e prisuntusu.
+\v 17 Cu è prontu a l’ira cummetti folli, e l’omu chinu di malizzia addiventa udiusu.
+\v 18 Ci scemi iriditanu stultizza, ma li prudenti si ncurunanu di scenza.
+\v 19 Li malvaggi si calanu davanti a li boni, e ci jinchi a li porti di li giusti.
+\v 20 Lu poviru è udiatu macari di lu so cumpagnu, ma l’amici di lu riccu sunnu tanti.
+\v 21 Cu disprezza lu prossimu pecca, ma biatu cu havi pietà di li misiri!
+\v 22 Chiddi ca miditanu lu mali nun sunnu forsi traviati? ma chiddi ca miditanu lu beni trovanu grazzia e fidiltà.
+\v 23 ’N ogni fatica c’è prufittu, ma lu chiacchirari porta a la nnigenza.
+\v 24 La curona di li saggi è la so ricchizza, ma la follia di li babbi nun è ca follia.
+\v 25 Lu tistimoniu viraci sarva di li viti, ma cu spaccia bugi nun fa ca ngannari.
+\v 26 C’è na granni sicurizza nta lu timuri di l’Eternu; Iddu sarà un rifugiu pi li figghi di cu lu temi.
+\v 27 Lu timuri di l’Eternu è fonti di vita e fa schivari li nsidi di la morti.
+\v 28 La murtitùdini di lu pòpulu è la gloria di lu re, ma la scarsizza di li sudditi è la ruvina di lu prìncipi.
+\v 29 Cu è lentu a l’ira havi un granni bon sensu, ma cu è prontu a jiri ’n collira mustra la so follia.
+\v 30 Un cori carmu è la vita di lu corpu, ma la nvidia è la cari di l’ossa.
+\v 31 Cu upprimi lu poviru ultraggia Chiddu ca l’ha fattu, ma cu havi pietà di lu bisugnusu, l’unora.
+\v 32 L’empiu è travoltu di la so svintura, ma lu giustu spera macari nta la morti.
+\v 33 La sapienza riposa nta lu cori di l’omu ntilligenti, ma ’m menzu a li babbi si fa subbitu canusciri.
+\v 34 La giustizzia ausa na nazzioni, ma lu piccatu è la virgugna di li pòpuli.
+\v 35 Lu favuri di lu re è pi lu servu prudenti, ma la so ira è pi cu ci fa onta.
+\c 15
+\p
+\v 1 La risposta duci carma lu fururi, ma la palora dura iccita l’ira.
+\v 2 La lingua di li saggi è ricca di scenza, ma la vucca di li babbi sgurga follia.
+\v 3 L’occhi di l’Eternu sunnu ’n ogni locu, ussirvannu li cattivi e li boni.
+\v 4 La lingua ca carma, è un àrvulu di vita, ma la lingua pirversa strazzia lu spìritu.
+\v 5 Lu nsinsatu disdigna l’istruzzioni di so patri, ma cu teni cuntu di la riprinsioni addiventa accortu.
+\v 6 Nta la casa di lu giustu c’è granni abbunnanza, ma nta lu trasiti di l’empiu c’è turbulenza.
+\v 7 Li labbra di li saggi spanninu scenza, ma nun accussì lu cori di li babbi.
+\v 8 Lu sacrifizziu di l’empi è ’n abuminiu a l’Eternu, ma la prijera di l’omini retti c’è grata.
+\v 9 La via di l’empiu è ’n abuminiu a l’Eternu, ma iddu ama cu segui la giustizzia.
+\v 10 Na dura currizzioni aspetta cu lassa la diritta via; cu odia la riprinsioni murirà.
+\v 11 Lu sughiornu di li morti e l’abissu stannu davanti a l’Eternu; quantu cchiù li cora di li figghi di l’omini!
+\v 12 Lu biffardu nun ama ca àutri lu riprenni; iddu nun va di li saggi.
+\v 13 Lu cori allegru renni ilari lu vutatu, ma quannu lu cori è tristi, lu spìritu è abbattutu.
+\v 14 Lu cori di l’omu ntilligenti cerca la scenza, ma la vucca di li babbi si pàscula di follia.
+\v 15 Tuttu li jorna di l’affrittu sunnu cattivi, ma lu cori cuntentu è un cummitu pirenni.
+\v 16 Megghiu picca cu lu timuri di l’Eternu, ca granni tisoru cu turbulenza.
+\v 17 Megghiu un chiattu d’erbi, unni è l’amuri, ca un bovi ngrassatu, unni è l’odiu.
+\v 18 L’omu iraconnu fa nasciri cuntesi, ma cu è lentu a l’ira acquita li liti.
+\v 19 La via di lu pigru è comu na siepi di spini, ma lu violu di l’omini retti è chianu.
+\v 20 Lu figghiu saggiu rallegra lu patri, ma l’omu babbu disprezza so matri.
+\v 21 La follia è na gioia pi cu è privu di sennu, ma l’omu prudenti camina rettu pi la so via.
+\v 22 Li disegni falliscinu, unni mancanu li cunsigghi; ma riuscinu, unni sunnu tanti li cunsigghiri.
+\v 23 Unu prova allirizza quannu rispunni beni; e comu è bona na palora ditta a tempu!
+\v 24 Pi l’omu sagaci la via di la vita porta ’n autu e ci fa ivitari lu sughiornu di li morti, ’n vasciu.
+\v 25 L’Eternu spianta la casa di li superbi, ma renni stabbili li cunfini di la vìdua.
+\v 26 Li pensiri malvaggi sugnu ’n abuminiu a l’Eternu, ma li palori binevuli sunnu puru a l’occhi so.
+\v 27 Cu è avidu di lucru cunturba la so casa, ma cu odia li rigali campirà.
+\v 28 Lu cori di lu giustu midita la so risposta, ma la vucca di l’empi sgurga cosi malvaggi.
+\v 29 L’Eternu è luntanu di l’empi, ma ascuta la prijera di li giusti.
+\v 30 Un sguardu lucenti rallegra lu cori; na bona nutizzia mpingua l’ossa.
+\v 31 L’oricchiu attintu a la riprinsioni ca porta a vita, abbitirà ntra li saggi.
+\v 32 Cu ributta l’istruzzioni disprezza l’arma so, ma cu duna retta a la riprinsioni acquista sennu.
+\v 33 Lu timuri di l’Eternu è scola di sapienza; e l’umiltà pricedi la gloria.
+\c 16
+\p
+\v 1 A l’omu, li disegni di lu cori; ma la risposta di la lingua veni di l’Eternu.
+\v 2 Tutti li vii di l’omu a iddu semmran puru, ma l’Eternu pisa li spìriti.
+\v 3 Rimetti li cosi to nta l’Eternu, e li to disegni avran bona riuscuta.
+\v 4 L’Eternu ha fattu ogni cosa pi un scopu; macari l’empiu, pi lu jorna di la svintura.
+\v 5 Cu è altiru d’ànimu è ’n abuminiu a l’Eternu; certu è ca nun ristirà mpunitu.
+\v 6 Cu la buntà e cu la fidiltà l’iniquità si spia, e cu lu timuri di l’Eternu si ivita lu mali.
+\v 7 Quannu l’Eternu gradisci li vii d’un omu, ricuncilia cu iddu macari li nnimici.
+\v 8 Megghiu picca cu giustizzia, ca granni trasiti senza iquità.
+\v 9 Lu cori di l’omu midita la so via, ma l’Eternu dirigi li so passa.
+\v 10 Supra li labbra di lu re sta na sintenza divina; quannu prununzia lu giudizziu la so vucca nun irra.
+\v 11 La stadira e li bilanci giusti apparteninu a l’Eternu, tutti li pesi di lu sacchettu sunnu òpira so.
+\v 12 Li re hannu urruri di fari lu mali, pirchì lu tronu è rinnutu stabbili cu la giustizzia.
+\v 13 Li labbra giusti sunnu graditi a li re; iddi amanu cu parra rittamenti.
+\v 14 Ira di lu re voli diri missaggeri di morti, ma l’omu saggiu la plachirà.
+\v 15 La sirinità di lu vutatu di lu re duna la vita, e lu so favuri è comu nubi di chiuviuta primavirili.
+\v 16 L’acquistu di la sapienza oh quantu è migghiori di chiddu di l’oru, e l’acquistu di la ntilligenza prifiribbili a chiddu di l’argentu!
+\v 17 La strata maestra di l’omu rettu è ivitari lu mali; cu bada a la so via prisirva l’arma so.
+\v 18 La superbia pricedi la ruvina, e l’altirizza di lu spìritu pricedi la caduta.
+\v 19 Megghiu essiri umili di spìritu cu li misiri, ca spartiri la prida cu li superbi.
+\v 20 Cu prista attinzzioni a la Palora si nni truvirà beni, e biatu chiddu ca cunfida nta l’Eternu!
+\v 21 Lu saggiu di cori è chiamatu ntilligenti, e la durcizza di li labbra auminta lu sapiri.
+\v 22 Lu sennu, pi cu lu pussedi, è fonti di vita, ma la stultizza è lu castigu di li babbi.
+\v 23 Lu cori di lu saggiu ci renni assinnata la vucca, e auminta lu sapiri supra li so labbra.
+\v 24 Li palori suavi sugnu un favu di meli: durcizza a l’arma, saluti a lu corpu.
+\v 25 C’è tali via ca a l’omu pari diritta, ma finisci cu lu purtari a la morti.
+\v 26 La fami di lu lavuraturi travagghia pi iddu, pirchì la so vucca lu stimula.
+\v 27 L’omu cattivu va scavannu a àutri di lu mali, supra li so labbra c’è comu un focu divuranti.
+\v 28 L’omu pirversu simina cuntesi, e lu maldicenti disunisci l’amici migghiori.
+\v 29 L’omu viulintu trascina lu cumpagnu, e lu porta pi na via nun bona.
+\v 30 Cu chiudi l’occhi pi macchinari cosi pirversi, cu si mordi li labbra, ha già finutu lu mali.
+\v 31 Li capiddi janchi sugnu na curona d’unuri; la si trova supra la via di la giustizzia.
+\v 32 Cu è lentu a l’ira vali cchiù di lu prodi guerriru; cu padruniggia se stissu vali cchiù di cu spugna cità.
+\v 33 Si jettanu li susuti nta lu gremmu, ma ogni dicisioni veni di l’Eternu.
+\c 17
+\p
+\v 1 È megghiu un tozzu di pani seccu cu la paci, ca na casa china di carni cu la discordia.
+\v 2 Lu servu sagaci duminirà supra lu figghiu ca fa onta, e avrà parti a l’eredità nsemmula cu li frati.
+\v 3 La cuppedda è pi l’argentu e lu furneddu pi l’oru, ma cu prova li cora è l’Eternu.
+\v 4 Lu malvaggiu duna ascutu a li labbra iniqui, e lu bugiardu duna retta a la cattiva lingua.
+\v 5 Cu biffa lu poviru ultraggia Chiddu ca l’ha fattu; cu si rallegra di l’altrui svintura nun ristirà mpunitu.
+\v 6 Li figghi di li figghi sugnu la curona di li vecchi, e li patri sugnu la gloria di li so figghi.
+\v 7 Un parrari sulenni nun si addici a l’omu di nenti; quantu menu si addiconu a un prìncipi labbra bugiardi!
+\v 8 Lu rigalu è na petra priziusa a l’occhi di cu lu pussedi; unni è gghiè si vutassi, iddu riusci.
+\v 9 Cu copri li fali si prucura amuri, ma cu sempri vi torna supra, disunisci l’amici migghiori.
+\v 10 Un rimproviru fa cchiù mprissioni a l’omu ntilligenti, ca centu culpìu a lu babbu.
+\v 11 Lu malvaggiu nun cerca ca ribillioni, ma un missaggeru crudeli ci sarà mannatu contra.
+\v 12 Megghiu mmattersi ’n n’orsa dirubata di li so piccini, ca ’n un nsinsatu nta la so follia.
+\v 13 Lu mali nun si dipartirà di la casa di cu renni lu mali pi lu beni.
+\v 14 Accuminzari na cuntesa è dari la stura a l’acqua; pi chistu ritirati prima ca la liti si inasprisca.
+\v 15 Cu assorvi lu reu e cu cunnanna lu giustu sunnu tutti dui ’n abuminiu a l’Eternu.
+\v 16 A ca servi lu dinaru ’m manu a lu babbu? a acquistari savizza?… Ma si nun havi sennu!
+\v 17 L’amicu ama ’n ogni tempu; è natu pi essiri un frati nta la distretta.
+\v 18 L’omu privu di sennu duna la manu e fa sicurtà pi àutri davanti a lu so prossimu.
+\v 19 Cu ama li liti ama lu piccatu; cu ausa troppu la so porta, cerca la ruvina.
+\v 20 Cu havi lu cori farsu nun trova beni, e cu havi la lingua pirversa cadi nta la sciagura.
+\v 21 Cu ginira un babbu nni avrà curdogghiu, e lu patri di l’omu di nenti nun avrà gioia.
+\v 22 Un cori allegru è un bon rimediu, ma un spìritu abbattutu secca l’ossa.
+\v 23 L’empiu accitta rigali di suttumanu pi pirvirtiri li vii di la giustizzia.
+\v 24 La sapienza sta davanti a cu havi ntilligenza, ma l’occhi di lu babbu vaganu a li stremi cunfini di la terra.
+\v 25 Lu figghiu babbu è lu curdogghiu di lu patri e l’amarizza di chidda ca l’ha figghiatu.
+\v 26 Nun è beni cunnannari lu giustu, fossu macari a n’ammenna, né culpiri li prìncipi pi la so prubità.
+\v 27 Cu modira li so palori pussedi la scenza, e cu havi lu spìritu carmu è un omu prudenti.
+\v 28 Macari lu babbu, quannu taci, passa pi saggiu; cu teni chiudìu li labbra è omu ntilligenti.
+\c 18
+\p
+\v 1 Cu si sipara di l’àutri cerca la propria suddisfazzioni e si arrabbia contra tuttu chistu ca è prufittevuli.
+\v 2 Lu babbu pigghia piaciri, nun nta la prudenza, ma sulu nta lu manifistari chistu ca havi nta lu cori.
+\v 3 Quannu veni l’empiu, veni macari lu disprezzu; e, cu la virgugna, veni l’ubbrobriu.
+\v 4 Li palori di la vucca d’un omu sunnu acqui prufonni; la fonti di sapienza è un rivu ca scorri pirenni.
+\v 5 Nun è beni aviri pi l’empiu di li riguardi pirsunali, pi fari tortu a lu giustu nta lu giudizziu.
+\v 6 Li labbra di lu babbu portanu a li liti, e la so vucca chiama li culpìu.
+\v 7 La vucca di lu babbu è la so ruvina, e li so labbra sugnu un lacciu pi l’arma so.
+\v 8 Li palori di lu maldicenti sunnu comu ghiuttuneri, e pinitranu finu nta lu ntimu di li visciri.
+\v 9 Macari chiddu ca è nfingardu nta lu so travagghiu è frati di lu dissipaturi.
+\v 10 Lu nomu di l’Eternu è na forti torri; lu giustu vi curri, e vi trova un autu rifugiu.
+\v 11 Li beni di lu riccu sugnu la so cità forti; sunnu comu n’auta muragghia… nta la so mmaginazzioni.
+\v 12 Prima di la ruvina, lu cori di l’omu si ausa, ma l’umiltà pricedi la gloria.
+\v 13 Cu rispunni prima d’aviri ascutatu, mustra la so follia, e resta cunfusu.
+\v 14 Lu spìritu di l’omu lu susteni quannu iddu è malatu; ma lu spìritu abbattutu cu l’ausirà?
+\v 15 Lu cori di l’omu ntilligenti acquista la scenza, e l’oricchiu di li saggi la cerca.
+\v 16 Li rigali ca unu fa ci grapinu la strata e ci dùnanu aditu a li granni.
+\v 17 Lu primu a pirurari la propria causa pari ca havi ragioni; ma veni l’àutra parti, e scruta chiddu a funnu.
+\v 18 La sorti fa finiri li liti e dicidi ntra li granni.
+\v 19 Un frati uffinnutu è cchiù inispugnabbili di na cità forti; e li liti ntra frati sunnu comu li sbarri d’un casteddu.
+\v 20 Cu lu fruttu di la so vucca l’omu sazia lu corpu; si sazia cu lu pruventu di li so labbra.
+\v 21 Morti e vita sunnu ’m putiri di la lingua; cu l’ama nni mancirà li frutti.
+\v 22 Cu ha truvatu mugghieri ha truvatu un beni e ha uttinutu un favuri di l’Eternu.
+\v 23 Lu poviru parra supplicannu, lu riccu rispunni cu durizza.
+\v 24 Cu havi tanti amici li havi pi so disgrazzia; ma c’è tali amicu, ca è cchiù affizziunatu d’un frati.
+\c 19
+\p
+\v 1 Megghiu un poviru ca camina nta la so ntigrità, di chiddu ca è pirversu di labbra e macari babbu.
+\v 2 L’arduri stissu, senza canuscenza, nun è cosa bona: e cu camina ’n fretta sbagghia strata.
+\v 3 La stultizza di l’omu nni pirverti la via, ma lu cori d’iddu si irrita contra l’Eternu.
+\v 4 Li ricchizzi prucuranu granni nùmmiru d’amici, ma lu poviru è abbannunatu macari di lu so cumpagnu.
+\v 5 Lu farsu tistimuniu nun ristirà mpunitu, e cu spaccia minzogni nun avrà scampu.
+\v 6 Tanti curteggianu l’omu ginirusu, e tutti sunnu amici di l’omu munificenti.
+\v 7 Tutti li frati di lu poviru l’odianu, quantu cchiù l’amici so si alluntanirannu d’iddu! Iddu li sullicita cu palori, ma già sunnu scumparisi.
+\v 8 Cu acquista sennu ama l’arma so; e cu sirba cu cura la prudenza truvirà di lu beni.
+\v 9 Lu farsu tistimuniu nun ristirà mpunitu, e cu spaccia minzogni pirirà.
+\v 10 Campari ’n dilizi nun si addici a lu babbu; quantu menu si addici a lu scavu duminari supra li prìncipi!
+\v 11 Lu sennu renni l’omu lentu a l’ira, e iddu stima so gloria lu passari supra l’uffinnìu.
+\v 12 L’ira di lu re è comu lu ruggutu d’un liuni, ma lu so favuri è comu rugiada supra l’erva.
+\v 13 Un figghiu babbu è na granni sciagura pi so patri, e li rissi di na mugghieri sugnu lu gucciulari cuntinu d’un tettu.
+\v 14 Casa e ricchizzi sugnu n’eredità di li patri, ma na mugghieri giudiziusa è un donu di l’Eternu.
+\v 15 La pigrizzia fa cadiri nta lu turpuri, e l’arma nnulenti patirà la fami.
+\v 16 Cu usserva lu cumannamentu havi cura di l’arma so, ma cu nun si duna pensiru di la propria purtata murirà.
+\v 17 Cu havi pietà di lu poviru prista a l’Eternu, ca ci cuntraccammirà l’òpira bona.
+\v 18 Castiga lu to figghiu, mentri c’è ancora spiranza, ma nun ti lassari jiri finu a farilu muriri.
+\v 19 L’omu di la collira viulinta havi a essiri castigatu; pirchì, si lu scampi, avrai a turnari daccapu.
+\v 20 Ascuta lu cunsigghiu e ricevi l’istruzzioni, acciocchì tu addiventi saggiu pi lu restu di la vita.
+\v 21 Ci sunnu tanti disegni nta lu cori di l’omu, ma lu chianu di l’Eternu è chiddu ca sussisti.
+\v 22 Chistu ca renni caru l’omu è la buntà, e un poviru vali cchiù d’un bugiardu.
+\v 23 Lu timuri di l’Eternu porta a la vita; cu l’ha si sazia, e passa la notti nun visitatu di nuddu mali.
+\v 24 Lu pigru tuffa la manu nta lu chiattu, e nun fa mancu tantu di purtarila a la vucca.
+\v 25 Culpisci lu biffardu, e lu simplici si farrà accortu; riprenni lu ntilligenti, e mparirà la scenza.
+\v 26 Lu figghiu ca fa virgugna e disunuri, ruvina so patri e scaccia so matri.
+\v 27 Finisci, figghiu me, d’ascutari l’istruzzioni, si ti voi alluntanari di li palori di la scenza.
+\v 28 Lu tistimoniu iniqu si burla di la giustizzia, e la vucca di l’empi trangugia l’iniquità.
+\v 29 Li giùdici sunnu priparati pi li biffardi e li culpìu pi lu dossu di li babbi.
+\c 20
+\p
+\v 1 Lu vinu è schirnituri, la bivanna arcuolica è turbulenta, e cu è gghiè ca si nni lassa supraffari nun è saggiu.
+\v 2 Lu tirruri ca ncuti lu re è comu lu ruggutu d’un liuni; cu l’irrita pecca contra la propria vita.
+\v 3 È na gloria pi l’omu l’astinersi di li cuntesi, ma cu è gghiè ca è nsinsatu mustra li denti.
+\v 4 Lu pigru nun ara a causa di lu friddu; a la ricugghiuta vinirà a circari, ma nun ci sarà nenti.
+\v 5 Li disegni nta lu cori di l’omu sunnu acqui prufonni, ma l’omu ntilligenti saprà attingirivi.
+\v 6 Assai genti vanta la propria buntà; ma un omu fidili cu lu truvirà?
+\v 7 Li figghi di lu giustu, ca camina nta la so ntigrità, sarannu biati doppu d’iddu.
+\v 8 Lu re, assisu supra lu tronu unni renni giustizzia, dissipa cu lu so sguardu ogni mali.
+\v 9 Cu pò diri: “Haiu nittatu lu me cori, sugnu puru di lu me piccatu?”
+\v 10 Doppiu pesu e doppia misura sunnu tutti dui ’n abuminiu a l’Eternu.
+\v 11 Macari lu picciriddu duna a canusciri cu li so atti si la so purtata sarà pura e retta.
+\v 12 L’oricchiu ca ascuta e l’occhiu ca vidi, li ha fatti tutti dui l’Eternu.
+\v 13 Nun amari lu sonnu, ca tu nun havi a mpuviriri; teni aperti l’occhi, e avrai pani di saziariti.
+\v 14 “Cattivu! cattivu!” dici lu cumpraturi; ma, jennusinni, si vanta di l’acquistu.
+\v 15 C’è di l’oru e abbunnanza di perli, ma li labbra ricchi di scenza sunnu cosa cchiù priziusa.
+\v 16 Pigghici lu vistutu, pirchì ha fatta cauzzioni pi àutri; fatti dari di li pegni, pirchì s’è rinnutu garanti di furasteri.
+\v 17 Lu pani frudatu è duci a l’omu; ma, doppu, avrà la vucca china di ghiaia.
+\v 18 Li disegni sunnu rinnivi stabbili di lu cunsigghiu; fa dunca la guerra cu na saggia dirizzioni.
+\v 19 Cu va sparlannu palisa li sigreti; pi chistu nun ti mmischiari cu cu grapi troppu li labbra.
+\v 20 Cu malidici so patri e so matri, la so lucerna si astutirà nta li tènibbri cchiù fitti.
+\v 21 L’eredità acquistata troppu prestu di principiu, a la fini nun sarà biniditta.
+\v 22 Nun diri: “Rinnirò lu mali”; spera nta l’Eternu, e iddu ti sarvirà.
+\v 23 Lu pesu doppiu è ’n abuminiu a l’Eternu, e la bilancia farsa nun è cosa bona.
+\v 24 Li passi di l’omu li dirigi l’Eternu; comu pò quinni l’omu capiri la propria via?
+\v 25 È piriculusu pi l’omu pigghiari liggirmenti un mpegnu sacru, e nun riflittiri ca doppu aviri fattu un votu.
+\v 26 Lu re saggiu passa ci jinchi a lu vagghiu, doppu aviri fattu passari la rota supra iddi.
+\v 27 Lu spìritu di l’omu è na lucerna di l’Eternu ca scruta tutti li ricessi di lu cori.
+\v 28 La buntà e la fidiltà custudiscinu lu re; e cu la buntà iddu renni stabbili lu so tronu.
+\v 29 La gloria di li picciotti sta nta la so forza, e la biddizza di li vecchi, nta la so canizi.
+\v 30 Li battituri ca chiaganu guariscinu lu mali; e accussì li culpìu ca vannu a lu funnu di li visciri.
+\c 21
+\p
+\v 1 Lu cori di lu re, nta la manu di l’Eternu, è comu un currutu d’acqua; iddu lu vota unni è gghiè ci piaci.
+\v 2 Tutti li vii di l’omu li paionu diritti, ma l’Eternu pisa li cora.
+\v 3 Praticari la giustizzia e l’iquità è cosa ca l’Eternu prifirisci a li sacrifizzi.
+\v 4 L’occhi altiri e lu cori unciu, lucerna di l’empi, sugnu piccatu.
+\v 5 Li disegni di l’omu diligenti portanu sicuramenti a l’abbunnanza, ma cu troppu si spiccia nun fa ca cadiri nta la miseria.
+\v 6 Li tisuri acquistati cu lingua bugiarda sugnu un ciusciu fugaci di genti ca cerca la morti.
+\v 7 La viulenza di l’empi li porta via, pirchì rifiutanu di praticari l’iquità.
+\v 8 La via di lu curpevuli è turtusa, ma lu nnucenti òpira cu rittitudini.
+\v 9 Megghiu abbitari supra lu cantu d’un tettu, ca na granni casa cu na mugghieri rissusa.
+\v 10 L’arma di l’empiu disidira lu mali; lu so amicu stissu nun trova pietà a l’occhi d’iddu.
+\v 11 Quannu lu biffardu è castigatu, lu simplici addiventa saggiu; e quannu si istruisci lu saggiu, iddu acquista scenza.
+\v 12 Lu Giustu teni d’occhiu la casa di l’empiu, e pricipita ci jinchi nta li sciaguri.
+\v 13 Cu chiudi l’oricchiu a lu gridu di lu poviru, gridirà macari iddu, e nun ci sarà rispunnutu.
+\v 14 Un donu fattu ’n sigretu placa la collira, e un rigalu datu di suttumanu, l’ira viulinta.
+\v 15 Fari chistu ca è rettu è na gioia pi lu giustu, ma è na ruvina pi l’artefici d’iniquità.
+\v 16 L’omu ca irra luntanu di li vii di lu bon sensu, ripusirà nta l’assimmlea di li trapassati.
+\v 17 Cu ama gudiri sarà bisugnusu, cu ama lu vinu e l’ogghiu nun arricchirà.
+\v 18 L’empiu servi di riscattu a lu giustu; e lu perfidu, a l’omini retti.
+\v 19 Megghiu abbitari ’n un disertu, ca cu na fìmmina rissusa e stizzusa.
+\v 20 ’N casa di lu saggiu c’è di li tisuri priziusi e di l’ogghiu, ma l’omu babbu duna funnu a tuttu.
+\v 21 Cu ricirca la giustizzia e la buntà truvirà vita, giustizzia e gloria.
+\v 22 Lu saggiu duna la scalata a la cità di li forti, e abbatti lu baluardu ’n cui idda cunfidava.
+\v 23 Cu custudisci la so vucca e la so lingua prisirva l’arma so di li distretti.
+\v 24 Lu nomu di lu superbu nsulenti è: biffardu; iddu fa ogni cosa cu fururi di superbia.
+\v 25 Li disìddiri di lu pigru l’ammazzanu pirchì li so manu rifiutanu di travagghiari.
+\v 26 C’è cu di mani a sira disìddira avidamenti, ma lu giustu duna senza mai rifiutari.
+\v 27 Lu sacrifizziu di l’empiu è cosa abuminevuli; quantu cchiù si l’offri cu ntintu malvaggiu!
+\v 28 Lu tistimoniu bugiardu pirirà, ma l’omu ca ascuta putrà sempri parrari.
+\v 29 L’empiu fa la facci tosta, ma l’omu rettu renni ferma la so purtata.
+\v 30 Nun c’è sapienza, nun ntilligenza, nun cunsigghu ca varga contra l’Eternu.
+\v 31 Lu cavaddu è prontu pi lu jorna di la battagghia, ma la vittoria appartieni a l’Eternu.
+\c 22
+\p
+\v 1 La bona riputazzioni è di prifiririsi a li tanti ricchizzi; e la stima, a l’argentu e a l’oru.
+\v 2 Lu riccu e lu poviru si ncontranu; l’Eternu li ha fatti tutti e dui.
+\v 3 L’omu accortu vidi viniri lu mali, e si ammuccia; ma li semplici tiranu davanti, e nni portanu la pena.
+\v 4 Lu fruttu di l’umiltà e di lu timuri di l’Eternu è ricchizza e gloria e vita.
+\v 5 Spini e lacci sunnu supra la via di lu pirversu; cu havi cura di l’arma so si nni teni luntanu.
+\v 6 Ncurca a lu picciriddu la purtata ca havi a tiniri; macari quannu sarà vecchiu nun si nni dipartirà.
+\v 7 Lu riccu signuriggia supra li poviri, e cu pigghia ’m pristitu è scavu di cu prista.
+\v 8 Cu simina iniquità meti sciagura, e la virga di la so collira è nfranta.
+\v 9 L’omu di lu sguardu binevulu sarà binidittu, pirchì duna di lu so pani a lu poviru.
+\v 10 Caccia via lu biffardu, si nni jirannu li cuntesi, e cisseran li liti e ci ultraggi.
+\v 11 Cu ama la purità di lu cori e havi la grazzia supra li labbra, havi lu re pi amicu.
+\v 12 L’occhi di l’Eternu prutegginu la scenza, ma iddu renni vanni li palori di lu perfidu.
+\v 13 Lu pigru dici: “Ddà fora c’è un liuni; sarò ammazzatu pi la strata”.
+\v 14 La vucca di li fìmmini currotti è na fossa prufonna; chiddu ca è ’n ira a l’Eternu, vi cadirà dintra.
+\v 15 La follia è ligata a lu cori di lu picciriddu, ma la virga di la currizzioni l’alluntanirà d’iddu.
+\v 16 Cu upprimi lu poviru, l’arricchisci; cu duna a lu riccu, nun fa ca mpuviririlu.
+\v 17 Porgi l’oricchiu e ascuta li palori di li Saggi e applica lu cori a la me scenza.
+\v 18 Ti sarà duci custudirili ’m pettu, e avirili tutti pronti supra li to labbra.
+\v 19 Haiu vulutu istruiriti oj, sì, propriu tia, pirchì la to fiducia sia misa nta l’Eternu.
+\v 20 Nun haiu iu già di tempu scrittu pi tia cunsigghiu e nsignamenti
+\v 21 pi fariti canusciri cosi certi, palori veri, d’unni tu putissi rispunniri palori veri a cu ti ntirruga?
+\v 22 Nun dirubari lu poviru pirchì è poviru, e nun upprimiri lu misiru a la porta;
+\v 23 pirchì l’Eternu difinnirà la so causa, e spugghirà di la vita cu avrà spugghiatu a iddi.
+\v 24 Nun fari amicizzia cu l’omu iraconnu e nun jiri cu l’omu viulintu,
+\v 25 ca tu nun havi a mparari li so vii e a spuniri a na nsidia l’arma to.
+\v 26 Nun essiri di chiddi ca dùnanu la manu, ca fannu sicurtà pi dibuti.
+\v 27 Si nun hai di ca pagari, pirchì sporti a fariti purtari via lu lettu?
+\v 28 Nun spustari lu tirmini anticu, ca fu misu di li to patri.
+\v 29 Hai vistu un omu spiditu nta li so faccenni? Iddu starà a lu sirvizziu di li re; nun starà a lu sirvizziu di la genti uscura.
+\c 23
+\p
+\v 1 Quannu ti assetti a mensa cu un prìncipi, rifletti beni a cu ti sta davanti;
+\v 2 e mettiti un culteddu a la gola, si tu si ngordu.
+\v 3 Nun disiddirari li so buccuni dilicati; sugnu un manciari ngannaturi.
+\v 4 Nun ti affannari pi addivintari riccu, smetti di l’applicarvi la to ntilligenza.
+\v 5 Voi fissari lu sguardu supra chistu ca scumpari? Pirchì la ricchizza si fa di l’ali, comu l’aquila ca vula versu lu celu.
+\v 6 Nun manciari lu pani di cu havi l’occhiu malignu e nun disiddirari li so manciari dilicati;
+\v 7 pirchì, nta lu ntimu so, iddu è carculaturi: “Mancia e vivi!” ti dirrà; ma lu cori so nun è cu tia.
+\v 8 Vumitirai lu buccuni ca avrai manciatu, e avrai pirdutu li to beddi palori.
+\v 9 Nun vutari la palora a lu babbu, pirchì disprizzirà lu sennu di li to discorsi.
+\v 10 Nun spustari lu tirmini anticu, e nun trasiri nta li campi di l’òrfani;
+\v 11 pirchì lu Vinnici so è putenti; iddu difinnirà la causa so contra di tia.
+\v 12 Applica lu to cori a l’istruzzioni, e l’oricchi a li palori di la scenza.
+\v 13 Nun risparmiari la currizzioni a lu picciriddu; si lu culpisci cu la virga, nun nni murirà;
+\v 14 lu culpirai cu la virga, ma libbirirai l’arma so di lu sughiornu di li morti.
+\v 15 Figghiu me, si lu to cori e saggiu, macari lu me cori si ralligrirà;
+\v 16 li visciri me isultirannu quannu li to labbra dirrannu cosi retti.
+\v 17 Lu to cori nun porti nvidia a li piccaturi, ma pirsiviri sempri nta lu timuri di l’Eternu;
+\v 18 pirchì c’è un succidiri, e la to spiranza nun sarà frustrata.
+\v 19 Ascuta, figghiu me, sii saggiu, e dirigi lu cori pi la diritta via.
+\v 20 Nun essiri di chiddi ca sunnu bivituri di vinu, ca sunnu ghiotti mangiaturi di carni;
+\v 21 pirchì lu biuni e lu ghiottu mpuvirirannu e li durmigghioni nni annran vistuti di cenci.
+\v 22 Duna retta a to patri ca t’ha giniratu, e nun disprizzari to matri quannu sarà vecchia.
+\v 23 Acquista virità e nun la vinniri, acquista sapienza, istruzzioni e ntilligenza.
+\v 24 Lu patri di lu giustu esulta grannimenti; cu ha giniratu un saggiu, nni avrà gioia.
+\v 25 Putìssiru to patri e to matri ralligrarisi, e putissi giuiri chidda ca t’ha figghiatu!
+\v 26 Figghiu me, dunami lu to cori, e l’occhi to pigghiàssiru piaciri nta li me vii;
+\v 27 pirchì la miritrici è na fossa prufonna, e la furastera, un puzzu strettu.
+\v 28 Macari idda sta ’n agguatu comu un ladru, e accresci ntra l’omini lu nùmmiru di li tradituri.
+\v 29 Pi cu sunnu li “ahi”? pi cu li “ahimè”? pi cu li liti? pi cu li laminti? pi cu li firiti senza ragioni? pi cu l’occhi rossi?
+\v 30 Pi cu si nnugia a longu vicinu lu vinu, pi chiddi ca vannu a gustari lu vinu drugatu.
+\v 31 Nun taliari lu vinu quannu russeggia, quannu scintidda nta lu calici e va jusu accussì facirmenti!
+\v 32 A la fini, iddu mordi comu un sirpenti e pungi comu un basiliscu.
+\v 33 Li to occhi vidirannu cosi strani, lu to cori farrà di li discorsi pazzi.
+\v 34 Sarai comu cu curca ’m menzu a lu mari, comu cu curca ’n cima a un àrvulu di navi.
+\v 35 Dirrai: “M’hannu picchiatu… e nun m’hannu fattu mali; m’hannu culputu… e nun mi nni sugnu accortu; quannu mi risbigghirò?… turnirò a circarinni ancora!”
+\c 24
+\p
+\v 1 Nun purtari nvidia a li malvaggi, e nun disiddirari di stari cu iddi,
+\v 2 pirchì lu so cori midita rapini, e li so labbra parranu di nuciri.
+\v 3 La casa si fràbbica cu la sapienza, e si renni stabbili cu la prudenza;
+\v 4 pi menzu di la scenza, si nni rimpionu li stanzi d’ogni speci di beni priziusi e gradevuli.
+\v 5 L’omu saggiu è chinu di forza, e cu ha cunuscimentu accresci la so putenza;
+\v 6 nfatti, cu savi dirizzioni putrai connur beni la guerra, e la vittoria sta nta lu granni nùmmiru di li cunsigghiri.
+\v 7 La sapienza è troppu ’n autu pi lu babbu; iddu nun grapi mai la vucca a la porta di cità.
+\v 8 Cu pensa a mali fari sarà chiamatu spertu ’m malizzia.
+\v 9 Li disegni di lu babbu sugnu piccatu, e lu biffardu è l’abuminiu di l’omini.
+\v 10 Si ti perdi d’ànimu nta lu jornu di l’avvirsità, la to forza è picca.
+\v 11 Libira chiddi ca sunnu purtati a morti, e sarva chiddi ca, vacillannu, vannu a lu supplizziu.
+\v 12 Si dici: “Ma nuàutri nun nni sapìamu nenti!…” Chiddu ca pisa li cora, nun lu vidi? Chiddu ca vigghia supra l’arma to nun lu sapi forsi? E nun rinnirà a ognunu secunnu l’òpiri so?
+\v 13 Figghiu me, mangia di lu meli pirchì è bonu; un favu di meli sarà duci a lu to palatu.
+\v 14 Accussì canusci la sapienza pi lu beni di l’arma to! Si la trovi, c’è un succidiri, e la spiranza to nun sarà frustrata.
+\v 15 O empiu, nun tinniri nsidi a la dimora di lu giustu! nun divastari lu locu unni riposa!
+\v 16 pirchì lu giustu cadi setti voti e si rialza, ma ci jinchi sunnu travolti di la svintura.
+\v 17 Quannu lu to nnimicu cadi, nun ti ralligrari; quannu è ruvisciatu, lu cori to nun nni giuisci,
+\v 18 ca l’Eternu nolu vidi e li dispiaccia e nun sturna l’ira so d’iddu.
+\v 19 Nun ti irritari a mutivu di cu fa lu mali, e nun purtari nvidia a l’empi;
+\v 20 pirchì nun c’è succidiri pi lu malvaggiu; la lucerna di l’empi sarà astutata.
+\v 21 Figghiu me, temi l’Eternu e lu re, e nun fari lega cu l’amaturi di nuvità;
+\v 22 la so calamità supraggiungirà mpruvvisa, e cu sapi la tristi fini di li so anni?
+\v 23 Macari chisti sunnu massimi di li Saggi. Nun è beni, ’n giudizziu, aviri di li riguardi pirsunali.
+\v 24 Cu dici a l’empiu: “Tu si giustu”, li pòpuli lu malidicirannu, l’isicrirannu li nazzioni.
+\v 25 Ma chiddi ca sannu castigari si nni truvirannu beni, e supra iddi scinnirannu binidizzioni e pruspirità.
+\v 26 Duna un baciu supra li labbra cu duna na risposta giusta.
+\v 27 Metti ’m bon òrdini l’affari to di fora, metti ’n assettu li to campi, poi ti frabbichirai la casa.
+\v 28 Nun tistimuniari, senza mutivu, contra lu to prossimu; vulissi fariti ngannaturi cu li to palori?
+\v 29 Nun diri: “Comu ha fattu a mia accussì farrò a iddu; rinnirò a chistu secunnu l’òpira so”.
+\v 30 Passai vicinu lu campu di lu pigru e vicinu la vigna di l’omu privu di sennu;
+\v 31 e eccu li spini vi criscean di pi tuttu, li rovi nni cuprìanu lu solu, e lu muru di cinguta era ’n ruvina.
+\v 32 Cunsidirai la cosa, e mi misi a riflittiri; e di chiddu ca vitti tirai na lizzioni:
+\v 33 Durmiri un picca, sunnicchiari un picca, ncruciari un picca li manu pi ripusari…
+\v 34 e la to puvirtà vinirà comu un ladru, e la to nnigenza, comu un omu armatu.
+\c 25
+\p
+\v 1 Eccu àutri pruverbi di Salomone, ricugghiuti di la genti d’Ezechia, re di Giuda.
+\v 2 È gloria di Diu ammucciari li cosi; ma la gloria di li re sta nta lu nvistigarili.
+\v 3 L’altizza di lu celu, la prufunnità di la terra e lu cori di li re nun si ponnu nvistigari.
+\v 4 Leva di l’argentu li scori, e nni niscirà un vasu pi l’artifici;
+\v 5 leva l’empiu di la prisenza di lu re, e lu so tronu sarà rinnutu stabbili di la giustizzia.
+\v 6 Nun fari lu vanagluriusu ’m prisenza di lu re, e nun ti mittiri nta lu locu di li granni;
+\v 7 pirchì è megghiu ti sia dittu: “Acciana ccà”, anziché essiri abbasciatu davanti a lu prìncipi ca l’occhi to hannu vistu.
+\v 8 Nun ti spicciari a ntintari prucessi, ca a la fini tu nun sapi ca fari, quannu lu to prossimu t’avrà svirgugnatu.
+\v 9 Difenni la to causa contra lu to prossimu, ma nun rivilari lu sigretu d’un àutru,
+\v 10 d’unni cu ti senti nun t’havi a vitupirari, e la to nfamia nun si cancilli cchiù.
+\v 11 Li palori ditti a tempu sunnu comu pomi d’oru ’n vasi d’argentu cisillatu.
+\v 12 Pi un oricchiu ducili, cu riprenni cu savizza è un aneddu d’oru, un urnamentu d’oru finu.
+\v 13 Lu missaggeru fidili, pi chiddi ca lu mannanu, è comu lu frescu di la nivi a lu tempu di la mèssi; iddu ristura l’arma di lu so patruni.
+\v 14 Nùvuli e ventu, ma punta chiuviuta; eccu l’omu ca si vanta falsamenti di la so libiralità.
+\v 15 Cu la pazienza si chiega un prìncipi, e la lingua duci rumpi di l’ossa.
+\v 16 Si trovi di lu meli, mancianni quantu ti basta; ca, satullannuteni, tu nun havi poi a vumitarlu.
+\v 17 Metti di radu lu pedi ’n casa di lu prossimu, d’unni iddu, stufannusi di tia, nun havi a udiariti.
+\v 18 L’omu ca attista lu farsu contra lu so prossimu, è un marteddu, na spata, na freccia acuta.
+\v 19 La fiducia ’n un perfidu, nta lu jorna di la distretta, è un denti ruttu, un pedi slugatu.
+\v 20 Cantari di li canzuni a un cori dulenti è comu livarisi l’àbbitu ’n jornu di friddu, e mittiri acetu supra lu nitru.
+\v 21 Si lu to nnimicu havi fami, di li di lu pani di manciari: s’ha siti, di li di l’acqua di viviri;
+\v 22 pirchì, accussì, juntirai di li carbuni addumai supra lu so capu, e l’Eternu ti ricumpinsirà.
+\v 23 Lu ventu di lu nurd porta la chiuviuta, e la lingua ca sparla d’ammucciatu fa uscurari lu visu.
+\v 24 Megghiu abbitari supra lu cantu d’un tettu, ca ’n na granni casa cu na mugghieri rissusa.
+\v 25 Na bona nutizzia di paisi luntanu è comu acqua fresca a pirsona stanca e assitata.
+\v 26 Lu giustu ca vacilla davanti a l’empiu, è comu na funtana torbida e na surgenti nquinata.
+\v 27 Manciari troppu meli nun è beni ma scrutari cosi difficili è un unuri.
+\v 28 L’omu ca nun si sapi padruniggiari, è na cità smantillata, priva di mura.
+\c 26
+\p
+\v 1 Comu la nivi nun cunveni a lu stati, né la chiuviuta a lu tempu di la mèssi, accussì nun cunveni la gloria a lu babbu.
+\v 2 Comu lu passiru vaga ccà e ddà e la ronnini vula, accussì la malidizzioni senza mutivu, nun raggiungi l’iffettu.
+\v 3 La frusta pi lu cavaddu, la brigghia pi lu sceccu, e lu vastuni pi lu dossu di li babbi.
+\v 4 Nun rispunniri a lu babbu secunnu la so follia, ca tu nun c’havi a sumigghiari.
+\v 5 Rispunni a lu babbu secunnu la so follia, pirchì nun havi a cridirisi saggiu.
+\v 6 Cu affida missaggi a un babbu si tagghia li pedi e si abbivira di peni.
+\v 7 Comu li gammi di lu zoppu sunnu senza forza, accussì è na massima ’n vucca di li babbi.
+\v 8 Cu unura un babbu fa comu cu jetta na gemma ’n un mucchiu di sapisi.
+\v 9 Na massima ’n vucca a li babbi è comu un ramu spinusu ’m manu a un ubriacu.
+\v 10 Cu mpiga lu babbu e lu primu ca capita, è comu un arciri ca firisci tutti.
+\v 11 Lu babbu ca ricadi nta la so follia, è comu lu cani ca torna a lu so vumitu.
+\v 12 Hai vistu un omu ca si cridi saggiu? C’è cchiù di spirari d’un babbu ca d’iddu.
+\v 13 Lu pigru dici: “C’è un liuni nta la strata, c’è un liuni pi li vii!”
+\v 14 Comu la porta si vota supra li cardini accussì lu pigru supra lu so lettu.
+\v 15 Lu pigru tuffa la manu nta lu chiattu; ci pari fatica ripurtarla a la vucca.
+\v 16 Lu pigru si cridi cchiù saggiu di setti omini ca dùnanu risposti sinsati.
+\v 17 Lu passanti ca si riscalda pi na cuntesa ca nun lu cuncerni, è comu cu affirra un cani pi l’oricchi.
+\v 18 Comu un pazzu ca jetta tizzuni, frecci e morti,
+\v 19 accussì è chiddu ca nganna lu prossimu, e dici: “Haiu fattu pi ridiri!”
+\v 20 Quannu mancanu li ligna, lu focu si astuta; e quannu nun c’è maldicenti, finiscinu li cuntesi.
+\v 21 Comu lu carbuni di la braci, e li ligna dùnanu la ciamma, accussì l’omu rissusu adduma li liti.
+\v 22 Li palori di lu maldicenti sunnu comu ghiuttuneri, e pinitranu finu nta lu ntimu di li visciri.
+\v 23 Labbra ardenti e un cori malvaggiu sunnu comu schiuma d’argentu sparmata supra un vasu di terra.
+\v 24 Cu odia, parra cu dissimulazzioni; ma, dintra, cova la frodi.
+\v 25 Quannu parra cu vuci graziusa, nun ti nni fidari, pirchì ha setti abuminazzioni ’n cori.
+\v 26 L’odiu so si ammuccia sutta la finzzioni, ma la so marvagità si rivilirà nta l’assimmlea.
+\v 27 Cu scava na fossa vi cadirà, e la petra torna di ncoddu a cu la rutula.
+\v 28 La lingua bugiarda odia chiddi ca ha firitu, e la vucca lusinghira pruduci ruvina.
+\c 27
+\p
+\v 1 Nun ti vantari di lu dumani, pirchì nun sai chiddu ca un jornu pozza pruduciri.
+\v 2 Àutri ti lodi, nun la to vucca; un straneu, nun li to labbra.
+\v 3 La petra è gravi e la rena pisanti, ma l’irritazzioni di lu babbu pisa cchiù di l’unu e di l’àutra.
+\v 4 L’ira è crudeli e la collira mpitusa; ma cu pò risistiri a la gilosia?
+\v 5 Megghiu riprinsioni aperta, ca amuri uccultu.
+\v 6 Fidili sunnu li firiti di cu ama; friquenti li vasi di cu odia.
+\v 7 Cu è saziu carpista lu favu di meli; ma, pi cu havi fami, ogni cosa amara è duci.
+\v 8 Comu l’aceddu ca va ramingu luntanu di lu nidu, accussì è l’omu ca va ramingu luntanu di casa.
+\v 9 L’ogghiu e lu prufumu rallegranu lu cori; accussì fa la durcizza d’un amicu cu li so cunsigghi curdiali.
+\v 10 Nun abbannunari lu to amicu né l’amicu di to patri, e nun jiri ’n casa di lu to frati nta lu jorna di la to svintura; un vicinu dappressu vali megghiu d’un frati luntanu.
+\v 11 Figghiu me, sii saggiu e rallegrami lu cori, accussì putrò rispunniri a cu mi vitupira.
+\v 12 L’omu accortu vidi lu mali e si ammuccia, ma li scempi passanu ortri e nni portanu la pena.
+\v 13 Pigghici lu vistutu pirchì ha fattu cauzzioni pi àutri; fatti dari di li pegni, pirchì s’è rinnutu garanti di furasteri.
+\v 14 Cu binidici lu prossimu a auta vuci, di bon matinu, sarà cunsidiratu comu si lu malidicissi.
+\v 15 Un gucciulari cuntinu ’n jornu di granni chiuviuta e na fìmmina rissusa sunnu cosi ca si sumigghianu.
+\v 16 Cu la voli trattiniri voli trattiniri lu ventu, e stringiri l’ogghiu nta la so dritta.
+\v 17 Lu ferru furbisci lu ferru; accussì un omu nni furbisci un àutru.
+\v 18 Cu havi cura di lu ficu nni mancirà lu fruttu; e cu vigghia supra lu so patruni sarà unuratu.
+\v 19 Comu nta l’acqua lu visu rispunni a lu visu, accussì lu cori di l’omu rispunni a lu cori di l’omu.
+\v 20 Lu sughiornu di li morti e l’abissu sunnu nsazziabbili, e nsazziabbili sunnu l’occhi di l’omini.
+\v 21 Lu crugiolu è pi l’argentu, lu fornu fusoriu pi l’oru, e l’omu è pruvatu di la vucca di cu lu loda.
+\v 22 Macari si tu pistassi lu babbu ’n un murtaiu ’m menzu a lu furmentu cu lu pisteddu, la so follia nun lu lassassi.
+\v 23 Talìa di canusciri beni lu statu di li to pècuri, avi granni cura di li to mannri;
+\v 24 pirchì li ricchizzi nun duranu sempri, e nianchi na curona dura d’ità ’n ità.
+\v 25 Quannu è ausatu lu cienu, subbitu rispunta la fresca virdura e l’erbi di li munti sunnu raccolti.
+\v 26 L’agneddi ti dùnanu di vistiri, li becchi di ca accattariti un campu,
+\v 27 e lu latti di li crapi basta a nutriri tia, a nutriri la to famigghia e a fari campari li to servi.
+\c 28
+\p
+\v 1 L’empiu scappa senza ca nuddu lu pirsiguiti, ma lu giustu si nni sta sicuru comu un liuni.
+\v 2 Pi li so misfatti li capi d’un paisi sunnu numirusi, ma, cu un omu ntilligenti e praticu di li cosi, l’òrdini dura.
+\v 3 Un poviru ca upprimi li misiri è comu na chiuviuta ca divasta e nun duna pani.
+\v 4 Chiddi ca abbannunanu la liggi, lodanu ci jinchi; ma chiddi ca l’usservanu, fannu a iddi la guerra.
+\v 5 L’omini dati a lu mali nun cumprenninu chistu ca è giustu, ma chiddi ca cercanu l’Eternu cumprenninu ogni cosa.
+\v 6 Megghiu lu poviru ca camina nta la so ntigrità, di lu pirversu ca camina nta la duppizza, e è riccu.
+\v 7 Cu usserva la liggi è un figghiu ntilligenti, ma lu cumpagnu di li ghiuttuni fa virgugna a so patri.
+\v 8 Cu accresci li so beni cu li ntiressi e l’usura, li junta pi chiddu ca havi pietà di li poviri.
+\v 9 Si unu vota altrovi l’oricchi pi nun sintiri la liggi, la so stissa prijera è un abuminiu.
+\v 10 Cu nnuci li giusti a culpiri na mala via cadirà iddu stissu nta la fossa ca ha scavata; ma l’omini ntegri iriditirannu lu beni.
+\v 11 Lu riccu si riputa saggiu, ma lu poviru ca è ntilligenti, lu scruta.
+\v 12 Quannu li giusti triunfanu, la gloria è granni; ma, quannu ci jinchi si ausanu, la genti si ammuccia.
+\v 13 Cu copri li so trasgrissioni nun pruspirirà, ma cu li cunfissa e l’abbannuna uttinirà misiricordia.
+\v 14 Biatu l’omu ca è sempri timurusu! ma cu ndurisci lu so cori cadirà nta la sfurtuna.
+\v 15 Un empiu ca dumina un pòpulu poviru, è un liuni ruggenti, un orsu affamatu.
+\v 16 Lu prìncipi senza prudenza fa tanti stursioni, ma cu odia lu lucru disunestu prulunga li so jorna.
+\v 17 L’omu supra cui pisa un umicidiu, scappirà finu a la fossa; nuddu lu ferma!
+\v 18 Cu camina ntigramenti sarà sarvatu, ma lu pirversu ca culpisci doppi vii, cadirà subbitu.
+\v 19 Cu travagghia la so terra avrà abbunnanza di pani; ma cu va darreri a li fannulluni avrà abbunnanza di miseria.
+\v 20 L’omu fidili sarà curmatu di binidizzioni, ma cu ha fretta d’arricchiri nun ristirà mpunitu.
+\v 21 Aviri di li riguardi pirsunali nun è beni; pi un pezzu di pani l’omu tarvolta addiventa trasgrissuri.
+\v 22 L’omu nvidiusu ha fretta d’arricchiri, e nun sapi ca ci chiummirà di ncoddu la miseria.
+\v 23 Cu riprenni quarcunu ci sarà a la fini cchiù accittu di cu lu lusinga cu li so palori.
+\v 24 Cu arrobba a so patri e a so matri e dici: “Nun è un dilittu!”, è cumpagnu di lu dissipaturi.
+\v 25 Cu havi l’ànimu avidu fa nasciri cuntesi, ma cu cunfida nta l’Eternu sarà saziatu.
+\v 26 Cu cunfida nta lu propriu cori è un babbu, ma cu camina saviamenti scampirà.
+\v 27 Cu duna a lu poviru nun sarà mai nta lu bisognu, ma chiddu ca chiudi l’occhi, sarà cupertu di malidizzioni.
+\v 28 Quannu ci jinchi si ausanu, la genti si ammuccia; ma quannu piriscinu, si multiplicanu li giusti.
+\c 29
+\p
+\v 1 L’omu ca, essennu spessu ripresu, irrigidisci lu coddu, sarà di subbitu ciaccatu, senza rimediu.
+\v 2 Quannu li giusti sunnu numirusi, lu pòpulu si rallegra: ma quannu dumina l’empiu, lu pòpulu gemi.
+\v 3 L’omu ca ama la sapienza, rallegra so patri; ma cu friquenta li miritrici dissipa li so beni.
+\v 4 Lu re, cu la giustizzia, renni stabbili lu paisi; ma cu pensa sulu a mpuniri tassi, lu ruvina.
+\v 5 L’omu ca lusinga lu prossimu, ci tenni na reti davanti a li pedi.
+\v 6 Nta la trasgrissioni di lu malvaggiu c’è na nsidia; ma lu giustu canta e si rallegra.
+\v 7 Lu giustu pigghia canuscenza di la causa di li misiri, ma l’empiu nun ha ntinnimentu né canuscenza.
+\v 8 Li biffardi soffian nta lu focu di li discordi cittadini, ma li saggi carmanu l’iri.
+\v 9 Si un saggiu veni a cuntesa cu un babbu, chiddu va ’n collira e ridi, e nun c’è di sintirisi.
+\v 10 L’omini di sangu odianu cu è ntegru, ma l’omini retti nni prutegginu la vita.
+\v 11 Lu babbu duna sfugu a tutta la so ira, ma lu saggiu ratteni la propria.
+\v 12 Quannu lu suvranu duna retta a li palori minzugniri, tutti li so ministri sunnu empi.
+\v 13 Lu poviru e l’upprissuri si ncontranu; l’Eternu illumina l’occhi di tutti dui.
+\v 14 Lu re ca fa ragioni a li misiri secunnu virità, avrà lu tronu stabbilutu ’m pirpetu.
+\v 15 La virga e la riprinsioni dùnanu sapienza; ma lu picciriddu lassatu a se stissu, fa virgugna a so matri.
+\v 16 Quannu abbunnanu ci jinchi, abbunnanu li trasgrissioni; ma li giusti nni vidirannu la ruina.
+\v 17 Curreggi lu to figghiu; iddu ti darà cunfortu, e prucurirà dilizi a l’arma to.
+\v 18 Quannu nun c’è visioni, lu pòpulu è senza frinu; ma biatu chiddu ca usserva la liggi!
+\v 19 Un scavu nun si curreggi a palori; macari si cumprenni, nun ubbidisci.
+\v 20 Hai vistu un omu pricipitusu nta lu so parrari? C’è cchiù di spirari d’un babbu ca d’iddu.
+\v 21 Si unu alliva dilicatamenti di picciriddu lu so servu, chistu finirà pi vuliri essiri figghiu.
+\v 22 L’omu iraconnu fa nasciri cuntesi, e l’omu culliricu abbunna ’n trasgrissioni.
+\v 23 L’urgogghiu abbascia l’omu, ma cu è umili di spìritu utteni gloria.
+\v 24 Cu fa sucità cu lu ladru odia l’arma so; iddu senti l’isicrazzioni e nun dici nenti.
+\v 25 La paura di l’omini custituisci un lacciu, ma cu cunfida nta l’Eternu è a lu sicuru.
+\v 26 Tanti cercanu lu favuri di lu prìncipi, ma l’Eternu fa giustizzia a ognunu.
+\v 27 L’omu iniqu è un abuminiu pi li giusti, e chiddu ca camina rittamenti è un abuminiu pi ci jinchi.
+\c 30
+\p
+\v 1 Palori d’Agur, figghiu di Jaké. Sintenzi prununziati di chistu omu pi Itiel, pi Itiel e Ucal.
+\v 2 Certu, iu sugnu cchiù stupidu d’ogni àutru, e nun haiu la ntilligenza d’un omu.
+\v 3 Nun haiu mparatu la sapienza, e nun haiu la canuscenza di lu Santu.
+\v 4 Cu è accianatu ’n celu e nni è scinnutu? Cu ha ricugghiutu lu ventu nta lu so pugnu? Cu ha racchiusi l’acqui nta la so vesta? Cu ha stabbilutu tutti li cunfini di la terra? Quali è lu so nomu e lu nomu di lu so figghiu? Lu sai?
+\v 5 Ogni palora di Diu è affinata cu lu focu. Iddu è un scudu pi cu cunfida ’n iddu.
+\v 6 Nun agghiunciri nenti a li so palori, ca iddu nun t’havi a riprinniri, e tu nun sia truvatu bugiardu.
+\v 7 Iu t’haiu dumannatu dui cosi: nun mi li rifiutari, prima ca iu moru:
+\v 8 alluntana di mia vanità e palora minnaci; nun mi dari né puvirtà né ricchizzi, cibami di lu pani ca m’è nicissariu,
+\v 9 d’unni iu, essennu saziu, nun arrivu a nigariti, e a diri: “Cu è l’Eternu?” o puru, addivintatu poviru, nun arrobbi, e prufani lu nomu di lu me Diu.
+\v 10 Nun calunniari lu servu vicinu a lu so patruni, ca iddu nun ti malidici e tu nun havi a subirinni la pena.
+\v 11 C’è na razza di genti ca malidici so patri e nun binidici so matri.
+\v 12 C’è na razza di genti ca si cridi pura, e nun è lavata di la so suzzura.
+\v 13 C’è na razza di genti ca havi l’occhi altiri e comu! e li parpebri superbi.
+\v 14 C’è na razza di genti li cui denti sunnu spati e li mascillari, culteddi, pi divurari di lu tuttu li misiri supra la terra, e li bisugnusi ntra l’omini.
+\v 15 La mignatta havi dui figghi, ca dìcinu: “Dunami” “dunami!”. Ci sunnu tri cosi ca nun si sazzian mai, anzi quattru, ca nun dìcinu mai: “Basta!”
+\v 16 Lu sughiornu di li morti, lu senu stirili, la terra ca nun si sazia d’acqua, e lu focu, ca nun dici mai: “Basta!”
+\v 17 L’occhiu di cu si fa beffi di lu patri e disdigna d’ubbidiri a la matri, lu cavirannu li corvi di lu turrenti, lu divurirannu l’aquilotti.
+\v 18 Ci sunnu tri cosi pi mia troppu maravigghiusi; anzi quattru, ca iu nun capisciu:
+\v 19 la traccia di l’aquila nta l’aria, la traccia di lu sirpenti supra la rocca, la traccia di la navi ’m menzu a lu mari, la traccia di l’omu nta la picciottu.
+\v 20 Tali è la purtata di la fìmmina adultira: idda mancia, si pulisci la vucca, e dici: “Nun haiu fattu nenti di mali!”
+\v 21 Pi tri cosi la terra trema, anzi pi quattru, ca nun pò suppurtari:
+\v 22 pi un servu quannu addiventa re, pi un omu di nenti quannu havi pani a sazità,
+\v 23 pi na fìmmina, nun mai dumannata, quannu arriva a maritarsi, e pi na serva quannu addiventa iredi di la padrona.
+\v 24 Ci sugnu quattru armali ntra li cchiù nichi di la terra, e cu tuttu chistu chini di savizza:
+\v 25 li formichi, pòpulu senza forzi, ca si priparanu lu manciari duranti lu stati;
+\v 26 li cunigghi, pòpulu nun putenti, ca fissanu la so abbita nta li rocchi;
+\v 27 li lucusti, ca nun hannu re, e prucedinu tutti, spartìu pi scheri;
+\v 28 la lucertula, ca poi pigghiari cu li manu, e puru si trova nta li palazzi di li re.
+\v 29 Chisti tri criaturi hannu na bedda annatura, macari chisti quattru hannu un passu magnificu:
+\v 30 lu liuni, ca è lu cchiù forti di l’armali, e nun nnitriggia davanti a nuddu;
+\v 31 lu cavaddu di li cianchi chiuduti, lu crastu, e lu re a la testa di li so esèrciti.
+\v 32 S’hai agitu fullimenti circannu d’ausariti, o s’hai pinsatu di lu mali, mettiti la manu supra la vucca;
+\v 33 pirchì, comu cu sbatti la panna nni fa nisciri lu burru, cu cumprimi lu nasu nni fa nisciri lu sangu, accussì cu spremi l’ira nni fa nisciri cuntesi.
+\c 31
+\p
+\v 1 Palori di lu re Lemuel. Sintenzi cu li quali so matri l’ammaistrau.
+\v 2 Chi ti dirrò, figghiu me? ca ti dirrò, figghiu di li me visciri? ca ti dirrò, o figghiu di li me vuti?
+\v 3 Nun dari lu to viguri a li fìmmini, né li to custumi a chiddi ca perdinu li re.
+\v 4 Nun si addici a li re, o Lemuel, nun si addici a li re viviri di lu vinu, né a li prìncipi, disiddirari la cirvogia:
+\v 5 ca a voti, avennu vivutu, nun scordanu la liggi, e nun discunuscanu li diritti d’ogni poviru affrittu.
+\v 6 Dati di la cirvogia a cu sta pi piriri, e di lu vinu a cu havi l’arma amariggiata;
+\v 7 acciocchì vivinu, scordanu la so miseria, e nun si ricordin cchiù di li so travagghi.
+\v 8 Grapi la to vucca ’n favuri di lu mutulu, pi sustiniri la causa di tutti li dirilitti;
+\v 9 grapi la to vucca, giùdica cu giustizzia, fa ragioni a lu misiru e a lu bisugnusu.
+\v 10 Na fìmmina forti e virtusa cu la truvirà? lu so pregiu surpassa d’assai chiddu di li perli.
+\v 11 Lu cori di lu so maritu cunfida ’n idda, e iddu nun manchirà mai di pruvvisti.
+\v 12 Idda ci fa di lu beni, e nun di lu mali, tutti li jorna di la so vita.
+\v 13 Idda si prucura di la lana e di lu linu, e travagghia cu dilettu cu li propri manu.
+\v 14 Idda è sìmili a li navi di li mircanti: fa viniri lu so manciari di luntanu.
+\v 15 Idda si ausa quannu ancora è notti, distribuisci lu manciari a la famigghia e lu cumputu a li so fìmmini di sirvizziu.
+\v 16 Idda pusa l’occhi supra un campu, e l’acquista; cu lu guadagnu di li so manu chianta na vigna.
+\v 17 Idda si ricingi di forza li cianchi, e fa rubusti li so brazza.
+\v 18 Idda si adduna ca lu so travagghiu renni beni; la so lucerna nun si astuta la notti.
+\v 19 Idda metti la manu a la ròcca, e li so jidita maniggianu lu fusu.
+\v 20 Idda stenni li parmi a lu misiru, e porgi li manu a lu bisugnusu.
+\v 21 Idda nun temi la nivi pi la so famigghia, pirchì tutta la so famigghia è vistuta di lana scarlatta.
+\v 22 Idda si fa di li tappeti, havi di li vesti di linu finìssimu e di purpora.
+\v 23 Lu so maritu è rispittatu a li porti, quannu si assetta ntra l’Anziani di lu paisi.
+\v 24 Idda fa di li tunichi e li vinni, e di li cinturi ca duna a lu mircanti.
+\v 25 Forza e dignità sugnu lu so mantu, e idda si ridi di lu succidiri.
+\v 26 Idda grapi la vucca cu sapienza, e havi supra la lingua nsignamenti di buntà.
+\v 27 Idda survigghia l’annamentu di la so casa, e nun mancia lu pani di pigrizzia.
+\v 28 Li so figghi susinu e la pruclaman biata, e lu so maritu la loda, dicennu:
+\v 29 “Tanti fìmmini si sunnu purtati valurusamenti, ma tu li supiri tutti”!
+\v 30 La grazzia è fallaci e la biddizza è cosa vana; ma la fìmmina ca temi l’Eternu è chidda ca sarà ludata.
+\v 31 Dunatili di lu fruttu di li so manu, e l’òpiri so la ludàssiru a li porti!

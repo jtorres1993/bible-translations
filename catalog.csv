@@ -1,0 +1,138 @@
+type,code,language,name,year,license,credit,verses,file
+AI-made,aiq,Aimaq,Aimaq draft,2026,CC BY-SA 4.0,Adapted from the Persian Old Version Bible of 1895 (public domain).,31102,ai-made/aiq/aiq.json
+AI-made,arq,Algerian Arabic,Algerian Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/arq/arq.json
+AI-made,abv,Baharna Arabic,Baharna Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/abv/abv.json
+AI-made,bjn,Banjar,Banjar draft,2026,CC BY-SA 4.0,"Adapted from the Malay Bible: Old Testament by Klinkert (1879), New Testament by Bode (1938) (public domain).",31102,ai-made/bjn/bjn.json
+AI-made,bew,Betawi,Betawi draft,2026,CC BY-SA 4.0,"Adapted from the Malay Bible: Old Testament by Klinkert (1879), New Testament by Bode (1938) (public domain).",31102,ai-made/bew/bew.json
+AI-made,bho,Bhojpuri,Bhojpuri draft,2026,CC BY-SA 4.0,"Adapted from the Hindi Indian Revised Version (IRV), © 2017-2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0. Changed: converted into Bhojpuri.",31102,ai-made/bho/bho.json
+AI-made,kxd,Brunei Malay,Brunei Malay draft,2026,CC BY-SA 4.0,"Adapted from the Malay Bible: Old Testament by Klinkert (1879), New Testament by Bode (1938) (public domain).",31102,ai-made/kxd/kxd.json
+AI-made,ctg,Chittagonian,Chittagonian draft,2026,CC BY-SA 4.0,"Adapted from the Bengali Indian Revised Version (IRV), © 2018, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0. Changed: converted into Chittagonian.",31094,ai-made/ctg/ctg.json
+AI-made,ext,Extremaduran,Extremaduran draft,2026,CC BY-SA 4.0,Adapted from the Reina-Valera Bible of 1909 (public domain).,31102,ai-made/ext/ext.json
+AI-made,ayh,Hadrami Arabic,Hadrami Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/ayh/ayh.json
+AI-made,acw,Hijazi Arabic,Hijazi Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/acw/acw.json
+AI-made,jax,Jambi Malay,Jambi Malay draft,2026,CC BY-SA 4.0,"Adapted from the Malay Bible: Old Testament by Klinkert (1879), New Testament by Bode (1938) (public domain).",31102,ai-made/jax/jax.json
+AI-made,kmr,Kurmanji Kurdish,Kurmanji Kurdish draft,2026,CC BY-SA 4.0,"New AI-made text, written verse by verse.",31102,ai-made/kmr/kmr.json
+AI-made,apc,Levantine Arabic,Levantine Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/apc/apc.json
+AI-made,ars,Najdi Arabic,Najdi Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/ars/ars.json
+AI-made,nap,Neapolitan,Neapolitan draft,2026,CC BY-SA 4.0,Adapted from the Riveduta Bible of 1927 (public domain).,31102,ai-made/nap/nap.json
+AI-made,acx,Omani Arabic,Omani Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/acx/acx.json
+AI-made,aec,Sa'idi Arabic,Sa'idi Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/aec/aec.json
+AI-made,ayn,Sanaani Arabic,Sanaani Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/ayn/ayn.json
+AI-made,skr,Saraiki,Saraiki draft,2026,CC BY-SA 4.0,"Adapted from the Punjabi Indian Revised Version (IRV), © 2017, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0. Changed: converted into Saraiki.",31102,ai-made/skr/skr.json
+AI-made,scn,Sicilian,Sicilian draft,2026,CC BY-SA 4.0,Adapted from the Riveduta Bible of 1927 (public domain).,31102,ai-made/scn/scn.json
+AI-made,luz,Southern Luri,Southern Luri draft,2026,CC BY-SA 4.0,Adapted from the Persian Old Version Bible of 1895 (public domain).,31102,ai-made/luz/luz.json
+AI-made,apd,Sudanese Arabic,Sudanese Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John were written verse by verse.",31102,ai-made/apd/apd.json
+AI-made,acq,Ta'izzi-Adeni Arabic,Ta'izzi-Adeni Arabic draft,2026,CC BY-SA 4.0,"Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",31102,ai-made/acq/acq.json
+AI-made,pnb,Western Punjabi,Western Punjabi draft,2026,CC BY-SA 4.0,"Adapted from the Punjabi Indian Revised Version (IRV), © 2017, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0. Changed: converted into Western Punjabi in the Shahmukhi script.",31102,ai-made/pnb/pnb.json
+Existing,ach,Acholi,Baibul Acoli,2025,Public domain,Acoli Bible Revision · Bible Society of Uganda · open.bible · public domain,31090,existing/ach/ABR.json
+Existing,ak,Akuapem Twi,Akuapem Twi Nkwa Asɛm,2020,CC BY-SA 4.0,"Copyright © 1996, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31098,existing/ak/OAKCB.json
+Existing,ar,Arabic,ترجمة فان دايك,1865,Public domain,Public domain,31102,existing/ar/SVD.json
+Existing,hy,Armenian,Արարատ թարգմանություն,1896,Public domain,Public domain,31100,existing/hy/ARA.json
+Existing,msy,Aruamu,Godɨn Eghaghanim,2020,CC BY-SA 4.0,© Pioneer Bible Translators · open.bible · CC BY-SA 4.0,29915,existing/msy/MSY.json
+Existing,tw,Asante Twi,Asante Twi Nkwa Asɛm,2020,CC BY-SA 4.0,"Copyright © 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31098,existing/tw/OASCB.json
+Existing,as,Assamese,ইণ্ডিয়ান ৰিভাইচ ভাৰচন (IRV),2019,CC BY-SA 4.0,"© 2017, 2018 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31089,existing/as/IRVASM.json
+Existing,eu,Basque,Duvoisin eta Leizarraga,1859 / 1571,Public domain,Public domain,31096,existing/eu/DUVLEI.json
+Existing,beo,Bedamuni,Gode Ea Sia: Ida:iwane Gala,2001,CC BY-SA 4.0,Copyright © 2000 Tom Hoey · eBible.org · CC BY-SA 4.0,29856,existing/beo/BEO.json
+Existing,bn,Bengali,ইন্ডিয়ান রিভাইজড ভার্সন (IRV),2019,CC BY-SA 4.0,"© 2018, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31094,existing/bn/IRVBEN.json
+Existing,bhd,Bhadrawahi,भड्लाई बाइबिल,2020,CC BY-SA 4.0,"Bhadrawahi Bible (भड्लाई बाइबिल), 2020 by Beyond Translation · open.bible · CC BY-SA 4.0",31079,existing/bhd/BHD.json
+Existing,bi,Bislama,Baebol long Bislama,2012,CC BY-SA 4.0,Bible Society of the South Pacific © 2012 · open.bible · CC BY-SA 4.0,29867,existing/bi/OBB.json
+Existing,my,Burmese,ယုဒသန်ကျမ်းစာ,1835,Public domain,Public domain,31033,existing/my/JUD.json
+Existing,rmc,Carpathian Romani,Le Devleskero Lav,2022,CC BY-SA 4.0,© The Word for the World International · eBible.org · CC BY-SA 4.0,31021,existing/rmc/RMC.json
+Existing,ceb,Cebuano,Balaan nga Bibliya (ULB),2019,CC BY-SA 4.0,© 2019 Door43 World Missions Community · eBible.org · CC BY-SA 4.0,31091,existing/ceb/ULBCEB.json
+Existing,hne,Chhattisgarhi,समकालीन छत्तीसगढ़ी अनुवाद,2024,CC BY-SA 4.0,"Copyright © 2012, 2016, 2021, 2024 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/hne/OSCA.json
+Existing,ny,Chichewa,Mawu a Mulungu mu Chichewa Chalero,2016,CC BY-SA 4.0,"Copyright © 2002, 2016 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/ny/OCCB.json
+Existing,zh,Chinese (Simplified),和合本（简体）,1919,Public domain,Public domain,31031,existing/zh/CUVS.json
+Existing,zh-hant,Chinese (Traditional),和合本,1919,Public domain,Public domain,31031,existing/zh-hant/CUV.json
+Existing,cu,Church Slavonic,Елизаветинская Библия,1757,Public domain,Public domain,31059,existing/cu/ELIZ.json
+Existing,cs,Czech,Bible kralická,1613,Public domain,Public domain,31102,existing/cs/BKR.json
+Existing,da,Danish,Bibelen 1871/1907,1871 · 1907,Public domain,Public domain,31102,existing/da/DA1871.json
+Existing,dwr,Dawuro,Geeshsha Mas’aafaa,2024,CC BY-SA 4.0,"© The Word for the World International, The Word for the World Ethiopia · open.bible · CC BY-SA 4.0",30812,existing/dwr/DWR.json
+Existing,nl,Dutch,Statenvertaling,1637,Public domain,Public domain,31102,existing/nl/SV.json
+Existing,en,English,American Standard Version,1901,Public domain,Public domain,31086,existing/en/ASV.json
+Existing,en,English,Berean Standard Bible,2023,CC0 1.0,"Berean Standard Bible, dedicated to the public domain",31086,existing/en/BSB.json
+Existing,en,English,King James Version,1769,Public domain,"Public domain (in the United Kingdom, printing is reserved by the Crown)",31102,existing/en/KJV.json
+Existing,en,English,World English Bible,,Public domain,"World English Bible, public domain · the name is a trademark of eBible.org",31098,existing/en/WEB.json
+Existing,en,English,Young's Literal Translation,1898,Public domain,Public domain,31102,existing/en/YLT.json
+Existing,eo,Esperanto,La Sankta Biblio,1926,Public domain,Public domain,31102,existing/eo/LSB.json
+Existing,ee,Ewe,Agbenya La,2020,CC BY-SA 4.0,"Copyright © 1988, 2006, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/ee/OECB.json
+Existing,fi,Finnish,Raamattu 1933/38,1933 · 1938,Public domain,Public domain,31087,existing/fi/FI1938.json
+Existing,fr,French,Louis Segond,1910,Public domain,Public domain,31169,existing/fr/LSG.json
+Existing,gmv,Gamo,Geeshsha Maxaafa,2024,CC BY-SA 4.0,"© The Word for the World International, The Word for the World Ethiopia · open.bible · CC BY-SA 4.0",30904,existing/gmv/GMV.json
+Existing,drs,Gedeo,Woyyichchaa Maxaafa,2025,CC BY-SA 4.0,"© The Word for the World International, The Word for the World Ethiopia · open.bible · CC BY-SA 4.0",31095,existing/drs/DRS.json
+Existing,de,German,Lutherbibel,1912,Public domain,Public domain,31102,existing/de/LUT1912.json
+Existing,gof,Gofa,Geeshsha Maxaafa,2024,CC BY-SA 4.0,"© The Word for the World International, The Word for the World Ethiopia · open.bible · CC BY-SA 4.0",30975,existing/gof/GOF.json
+Existing,el,Greek,Μετάφραση Βάμβα,1850,Public domain,Public domain,31102,existing/el/VAM.json
+Existing,gu,Gujarati,ઇન્ડિયન રીવાઇઝ્ડ વર્ઝન (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31102,existing/gu/IRVGUJ.json
+Existing,gax,Guji Oromo,Kitaaba Woyyuu,2025,CC BY-SA 4.0,© The Word for the World International and Bible Society of Ethiopia · open.bible · CC BY-SA 4.0,31066,existing/gax/GAX.json
+Existing,ht,Haitian Creole,Bib Sen An,2017,CC BY-SA 4.0,© 2017–2023 Ron Smith · eBible.org · CC BY-SA 4.0,31102,existing/ht/BSA.json
+Existing,bgc,Haryanvi,हरियाणवी बाइबिल,2021,CC BY-SA 4.0,Haryanvi Bible (हरियाणवी) by Beyond Translation · open.bible · CC BY-SA 4.0,31061,existing/bgc/BGC.json
+Existing,ha,Hausa,Sabon Rai Don Kowa,2020,CC BY-SA 4.0,"Copyright © 2009, 2017, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31087,existing/ha/OHCB.json
+Existing,haw,Hawaiian,Ka Baibala Hemolele,1868,Public domain,Public domain,31102,existing/haw/HAW1868.json
+Existing,he,Hebrew,תנ״ך והברית החדשה,דליטש 1877,Public domain,Public domain,31102,existing/he/HEB.json
+Existing,hil,Hiligaynon,Ang Pulong Sang Dios,2022,CC BY-SA 4.0,"Copyright © 1996, 2006, 2011, 2022 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",30333,existing/hil/HLGN.json
+Existing,hi,Hindi,इंडियन रिवाइज्ड वर्जन (IRV),2019,CC BY-SA 4.0,© 2017–2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0,31102,existing/hi/IRVHIN.json
+Existing,hu,Hungarian,Károli Gáspár,1908,Public domain,Public domain,31102,existing/hu/KAR.json
+Existing,ibb,Ibibio,Adisana Ñwed Abasi,2025,CC BY-SA 4.0,"Copyright © 2020, 2025 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/ibb/ICB.json
+Existing,ig,Igbo,Baịbụlụ Nsọ nʼIgbo Ndị Ugbu a,2020,CC BY-SA 4.0,"Copyright © 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/ig/OICB.json
+Existing,ilo,Ilocano,Ti Biblia (ULB),2019,CC BY-SA 4.0,© 2019 Door43 World Missions Community · eBible.org · CC BY-SA 4.0,31076,existing/ilo/ULBILO.json
+Existing,id,Indonesian,Terjemahan Lama,1879 / 1938,Public domain,Public domain,31102,existing/id/TL.json
+Existing,ga,Irish,An Bíobla Naomhtha,1817,Public domain,Public domain,31102,existing/ga/BEDELL.json
+Existing,it,Italian,La Riveduta,1927,Public domain,Public domain,31102,existing/it/RIV1927.json
+Existing,ja,Japanese,文語訳聖書,1887 · 1917,Public domain,Public domain,31063,existing/ja/BUNGO.json
+Existing,kbq,Kamano-Kafe,Anumzamofo Ruotage Avontafe,2022,CC BY-SA 4.0,© 2022 Tyndale Bible Translators · open.bible · CC BY-SA 4.0,31091,existing/kbq/KBQ.json
+Existing,kn,Kannada,ಇಂಡಿಯನ್ ರಿವೈಜ್ಡ್ ವರ್ಸನ್ (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31029,existing/kn/IRVKAN.json
+Existing,cek,Khumi Chin,Asang Khongca Bible,2019,Public domain,Public domain,31074,existing/cek/AKB.json
+Existing,ki,Kikuyu,Kiugo Gĩtheru Kĩa Ngai,2013,CC BY-SA 4.0,"Copyright © 2013 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31101,existing/ki/OKCB.json
+Existing,rn,Kirundi,Bibiliya mu Kirundi coroshe,2025,CC BY-SA 4.0,"Copyright © 2021, 2025 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/rn/KCB.json
+Existing,mkw,Kituba,Mambu ya Nzambi,2024,CC BY-SA 4.0,"© Wycliffe Bible Translators, Inc. · open.bible · CC BY-SA 4.0",31095,existing/mkw/MKW.json
+Existing,kos,Kosraean,Bible Mutal,1928,Public domain,Public domain,30944,existing/kos/KOS.json
+Existing,kfx,Kulvi (Outer Seraji),कुलवी औउटर सिराजी बाइबिल,2026,CC BY-SA 4.0,Kulvi Outer Seraji Bible by Beyond Translation · open.bible · CC BY-SA 4.0,30241,existing/kfx/KFX.json
+Existing,ckb,Kurdish (Sorani),کوردیی سۆرانیی ستاندەر,2020,CC BY-SA 4.0,"Copyright © 1998, 2011, 2016, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/ckb/KSS.json
+Existing,lo,Lao,ພຣະຄຳພີລາວສະບັບສະໄໝໃໝ່,2025,CC BY-SA 4.0,"Copyright © 2023, 2025 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/lo/OLCV.json
+Existing,la,Latin,Vulgata Clementina,1592,Public domain,Public domain,31099,existing/la/VULG.json
+Existing,lv,Latvian,Glika Bībele,1898,Public domain,Public domain,31102,existing/lv/LG8.json
+Existing,ln,Lingala,Mokanda na Bomoi,2020,CC BY-SA 4.0,"Copyright © 2002, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31101,existing/ln/OLNCB.json
+Existing,lg,Luganda,Bayibuli Entukuvu,2017,CC BY-SA 4.0,"Copyright © 2017 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/lg/OLCB.json
+Existing,luo,Luo,"Muma, Loko Manyien",2020,CC BY-SA 4.0,"Copyright © 1980, 2002, 2003, 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/luo/OLUO.json
+Existing,mdy,Maale,ጌኤዦ ማፃኣፖ,2015,CC BY-SA 4.0,© Bible Society of Ethiopia · open.bible · CC BY-SA 4.0,30504,existing/mdy/MDY.json
+Existing,bfz,Mahasu Pahari,बघल्याणी बाइबल,2021,CC BY-SA 4.0,Baghlayani Bible by The Love Fellowship · open.bible · CC BY-SA 4.0,31094,existing/bfz/BFZ.json
+Existing,mg,Malagasy,Ny Baiboly,1865,Public domain,Public domain,31088,existing/mg/MG1865.json
+Existing,ml,Malayalam,ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Communication Systems · eBible.org · CC BY-SA 4.0",31100,existing/ml/IRVMAL.json
+Existing,mr,Marathi,इंडियन रीवाइज्ड वर्जन (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31085,existing/mr/IRVMAR.json
+Existing,shr,Mashi,Bibliya Ntagatifu omu Mashi,2024,CC BY 4.0,"Mashi Bible © BUKAVU Archdiocese of Bukavu, 2024 · open.bible · CC BY 4.0",31081,existing/shr/MKB.json
+Existing,hlt,Matupi Chin,Baibal Olcim,2019,Public domain,Public domain,31101,existing/hlt/MCSB.json
+Existing,nme,Mzieme Naga,Northern Zeme Bible,2023,CC BY-SA 4.0,"Northern Zeme Bible (Draft Version), 2023 by Benreu Baptist Church and Bridge Connectivity Solutions Pvt. Ltd. · open.bible · CC BY-SA 4.0",31102,existing/nme/NME.json
+Existing,nd,Ndebele,IBhayibhili Elingcwele LesiNdebele,2022,CC BY-SA 4.0,"Copyright © 2022 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/nd/ONDCB.json
+Existing,ne,Nepali,पवित्र बाइबल (ULB),2019,CC BY-SA 4.0,© 2019 Door43 World Missions Community · eBible.org · CC BY-SA 4.0,31100,existing/ne/ULBNEP.json
+Existing,nb,Norwegian,Bibelen 1930,1930,Public domain,Public domain,31102,existing/nb/NB1930.json
+Existing,nn,Norwegian Nynorsk,Studentmållagsbibelen,1921,Public domain,Public domain,31102,existing/nn/NN1921.json
+Existing,or,Odia,ଇଣ୍ଡିୟାନ ରିୱାଇସ୍ଡ୍ ୱରସନ୍ (IRV),2019,CC BY-SA 4.0,"© 2017, 2019, 2021 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31102,existing/or/IRVORY.json
+Existing,om,Oromo,"Kitaaba Qulqulluu, Hiikkaa Ammayyaa",2022,CC BY-SA 4.0,"Copyright © 2022 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31101,existing/om/OOCB.json
+Existing,fa,Persian,ترجمه قدیم,1895,Public domain,Public domain,31102,existing/fa/POV.json
+Existing,pt,Portuguese,Bíblia Livre,2018,CC BY 3.0 BR,"Bíblia Livre · Diego Santos, Mario Sérgio, Marco Teles · CC BY 3.0 BR",31102,existing/pt/BLIVRE.json
+Existing,pa,Punjabi,ਇੰਡਿਅਨ ਰਿਵਾਇਜ਼ਡ ਵਰਜ਼ਨ (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31102,existing/pa/IRVPAN.json
+Existing,ro,Romanian,Biblia Traducerea Fidelă,2015,Public domain,Public domain,31102,existing/ro/BTF.json
+Existing,nyn,Runyankore-Rukiga,Baibuli Erikwera,1964,Public domain,Baibuli Erikwera 1964 · Bible Society of Uganda · open.bible · public domain,31098,existing/nyn/RR64.json
+Existing,ru,Russian,Синодальный перевод,1876,Public domain,Public domain,31349,existing/ru/RST.json
+Existing,sr,Serbian,Даничић–Караџић,1868,Public domain,Public domain,31102,existing/sr/DK.json
+Existing,sn,Shona,Bhaibheri Dzvene MuChiShona Chanhasi,2017,CC BY-SA 4.0,"Copyright © 2017 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/sn/OSCB.json
+Existing,sl,Slovenian,Chráskov prevod,1914,Public domain,Public domain,31102,existing/sl/CHR.json
+Existing,es,Spanish,Reina-Valera,1909,Public domain,Public domain,31084,existing/es/RV1909.json
+Existing,sw,Swahili,Neno: Biblia Takatifu,2018,CC BY-SA 4.0,"Copyright © 2018 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/sw/ONEN.json
+Existing,sv,Swedish,1917 års Bibel,1917,Public domain,Public domain,31083,existing/sv/SV1917.json
+Existing,tl,Tagalog,Ang Dating Biblia,1905,Public domain,Public domain,31102,existing/tl/ADB1905.json
+Existing,ta,Tamil,இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31102,existing/ta/IRVTAM.json
+Existing,tdx,Tandroy,Saontsin’ Añahare,2023,CC BY-SA 4.0,Copyright © 2023 Steve Lellelid · eBible.org · CC BY-SA 4.0,31091,existing/tdx/SLE.json
+Existing,te,Telugu,ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV),2019,CC BY-SA 4.0,"© 2017, 2019 Bridge Connectivity Solutions · eBible.org · CC BY-SA 4.0",31002,existing/te/IRVTEL.json
+Existing,tcz,Thado Chin,Pathen Lekhabu Theng,2020,CC BY-SA 4.0,Copyright © 2020 Chongthu Bible Translation Team · eBible.org · CC BY-SA 4.0,31059,existing/tcz/CHO.json
+Existing,th,Thai,ฉบับอมตธรรมร่วมสมัย,2007,CC BY-SA 4.0,"Copyright © 1999, 2001, 2007 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31086,existing/th/TNCV.json
+Existing,cth,Thaiphum Chin,Thai Phum Holy Bible,2020,CC BY-SA 4.0,Copyright © 2020 Batupuei Christian Fellowship · eBible.org · CC BY-SA 4.0,31102,existing/cth/BCF.json
+Existing,to,Tongan,Ko e Tohi Tapu Kātoa,,Public domain,Public domain,31102,existing/to/TON.json
+Existing,tn,Tswana,Bibela ea Boitsépho,1890,Public domain,Public domain,31100,existing/tn/TSN1890.json
+Existing,uk,Ukrainian,Переклад Куліша,1903,Public domain,Public domain,31085,existing/uk/KUL.json
+Existing,ur,Urdu,اردو ہم عصر ترجمہ,2024,CC BY-SA 4.0,"Copyright © 1999, 2005, 2022, 2024 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31098,existing/ur/OUCV.json
+Existing,ug,Uyghur,مۇقەددەس كالام,2010,CC BY-SA 4.0,"© 2010 Mukeddes Kalam, Uyghur Bible Translation Committee · eBible.org · CC BY-SA 4.0",30826,existing/ug/MKUYG.json
+Existing,vi,Vietnamese,Kinh Thánh Bản Truyền Thống,1934,Public domain,Public domain,31101,existing/vi/VI1934.json
+Existing,xh,Xhosa,Incwadi Yezibalo Ezingcwele,1902,Public domain,Public domain,31102,existing/xh/XHO1902.json
+Existing,yal,Yalunka,Kisin Kiraan Kitabuna,2012,CC BY-SA 4.0,© Pioneer Bible Translators · open.bible · CC BY-SA 4.0,31099,existing/yal/UNKA.json
+Existing,yo,Yoruba,Bíbélì Mímọ́ ní Èdè Yorùbá Òde Òní,2017,CC BY-SA 4.0,"Copyright © 2009, 2017 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",31102,existing/yo/OYCB.json

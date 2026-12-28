@@ -109,11 +109,11 @@ AI drafts. No native speaker has checked them.
 
 ## Jambi Malay
 
-- **John 3:16** Karno macam tu Allah mengasihi isi dunio ko, sampai dikasihkan-Nyo Anak-Nyo yang tunggal tu, biak siapo yang percayo ke Dio jangan binaso, tapi biso idup yang kekal.
+- **John 3:16** Karno macam tu Allah mengasihi isi dunio ko, sampai dikasihkan-Nyo Anak-Nyo yang tunggal tu, biak siapo yang percayo ke Dio jangan binaso, tapi dapat idup yang kekal.
 - **John 3:17** Karno Allah nyuruh Anak-Nyo ke dalam dunio ko, bukan sebab nak menghukum dunio tu, tapi biak dunio ko diselamatkan oleh-Nyo.
 - **John 3:18** Siapo yang percayo ke Dio, dio dak dihukumkan, tapi orang yang dak percayo tu memang sudah dihukumkan, sebab dio dak percayo ke namo Anak Allah yang tunggal tu.
 - **John 3:19** Ko hukumannyo, bahwo terang sudah datang ke dalam dunio, tapi gelap tu lebih disukai manusio dari terang tu, sebab galo perbuatan mereka jahat.
-- **John 3:20** Karno siapo yang bebuat kejahatan, benci bakal terang dan dak datang ke terang tu, biak jangan galo perbuatannyo keno tempelak.
+- **John 3:20** Karno siapo yang bebuat kejahatan, benci terang dan dak datang ke terang tu, biak jangan galo perbuatannyo keno tempelak.
 - **John 3:21** Tapi orang yang bebuat benar datang ke terang, biak jelas galo perbuatannyo tu dikerjakan di dalam Allah.”
 - **Psalm 23:1** Mazmur Daud. Bahwo Tuhan tu gembaloku, aku dak bakal kekurangan apo pun.
 - **Psalm 23:2** Dibaringkan-Nyo aku pado tempat yang banyak rumputnyo, dan diantar-Nyo aku perlahan-lahan ke aek yang tenang nian.
@@ -128,7 +128,7 @@ AI drafts. No native speaker has checked them.
 - **John 3:17** Pasal Allah manyuruh Anak-Nya ka dalam dunia ani, bukan sabab mau manghukum dunia atu, tapi supaya dunia ani disalamatkan ulih-Nya.
 - **John 3:18** Siapa yang parcaya arah-Nya, ia inda dihukumkan, tapi urang yang inda parcaya atu mamang sudah dihukumkan, sabab ia inda parcaya arah nama Anak Allah yang tunggal atu.
 - **John 3:19** Ani hukumannya, bahwa tarang sudah datang ka dalam dunia, tapi galap atu labih disukai manusia dari tarang atu, sabab samua parbuatan durang jahat.
-- **John 3:20** Pasal siapa yang babuat kajahatan, banci kan tarang dan inda datang arah tarang atu, supaya jangan samua parbuatannya kana tampalak.
+- **John 3:20** Pasal siapa yang babuat kajahatan, banci tarang dan inda datang arah tarang atu, supaya jangan samua parbuatannya kana tampalak.
 - **John 3:21** Tapi urang yang babuat banar datang arah tarang, supaya jalas samua parbuatannya atu dikarjakan di dalam Allah.”
 - **Psalm 23:1** Mazmur Daud. Bahwa Tuhan atu gambalaku, aku inda kan kakurangan apa pun.
 - **Psalm 23:2** Dibaringkan-Nya aku pada tampat yang banyak rumputnya, dan diantar-Nya aku parlahan-lahan arah air yang tanang banar.

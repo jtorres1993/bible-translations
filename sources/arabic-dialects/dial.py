@@ -368,6 +368,7 @@ def dial(v,code):
   s=s.replace('لللي','للي').replace('ل\u0650يه','ليه')
   s=re.sub(B+'إنو'+E,TB[code]['إنو'],s);s=re.sub(B+'لمن'+E,TB[code]['لمن'],s)
   s=re.sub('  +',' ',s).replace(' ،','،').replace(' .','.')
+  s=re.sub(B+'([وف]?)كلام (?=(?:لي|له|لهم|لها|لنا|ليه|ليها|ليهم|إلهم|إله|إلها)'+E+')',r'\1قول ',s)
   for a,b_ in POST[code]:s=re.sub(a,b_,s)
   return s.strip()
 KEEPT=set('تاني تانية ثاني دار ديار دم دا دي در'.split())

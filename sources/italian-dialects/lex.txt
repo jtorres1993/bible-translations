@@ -1,0 +1,679 @@
+# italian forms|sicilian forms|neapolitan forms
+egli|iddu|isso
+ei|iddu|isso
+esso|iddu|isso
+essa|idda|essa
+ella|idda|essa
+lui|iddu|isso
+lei|idda|essa
+essi|iddi|lloro
+esse|iddi|lloro
+io|iu|io
+tu|tu|tu
+noi|nuàutri|nuje
+voi|vuàutri|vuje
+me|mia|me
+te|tia|te
+sé|iddu stissu|isso stesso
+chi|cu|chi
+colui|chiddu|chillo
+colei|chidda|chella
+coloro|chiddi|chille
+costui|chistu|chisto
+costoro|chisti|chiste
+questo questa questi queste|chistu chista chisti chisti|chisto chesta chiste cheste
+quello quella quelli quelle|chiddu chidda chiddi chiddi|chillo chella chille chelle
+quel quei quegli|chiddu chiddi chiddi|chillo chille chille
+ciò|chistu|chesto
+perciò|pi chistu|perciò
+non|nun|nun
+né|né|né
+no|no|no
+sì|sì|sì
+perché|pirchì|pecché
+poiché|pirchì|pecché
+ché|pirchì|pecché
+giacché|pirchì|pecché
+affinché|acciocchì|azzò ca
+acciocché|acciocchì|azzò ca
+finché|finu a quannu|nfino a quanno
+sicché|tantu ca|tanto ca
+talché|tantu ca|tanto ca
+dacché|di quannu|’a quanno
+benché|puru si|pure si
+quando|quannu|quanno
+mentre|mentri|mentre
+come|comu|comme
+siccome|comu|comme
+così|accussì|accussì
+dove|unni|addò
+ove|unni|addò
+onde|di unni|’a do
+donde|di unni|’a do
+dovunque|unni è gghiè|addò è
+anche|macari|pure
+pure|puru|pure
+pur|puru|pure
+ancora|ancora|ancora
+anco|macari|pure
+eppure|e puru|eppure
+neppure|mancu|manco
+nemmeno|mancu|manco
+nulla|nenti|niente
+niente|nenti|niente
+nessuno nessuna|nuddu nudda|nisciuno nisciuna
+nessun|nuddu|nisciuno
+niuno|nuddu|nisciuno
+alcuno alcuna alcuni alcune|quarcunu quarchi certi certi|quaccuno quacche cierte cierte
+alcun|nuddu|nisciuno
+qualcuno|quarcunu|quaccuno
+qualcosa|quarchi cosa|quaccosa
+qualche|quarchi|quacche
+qualunque|qualunchi|qualunque
+chiunque|cu è gghiè ca|chiunque
+ciascuno ciascuna|ognunu ognuna|ognuno ognuna
+ciascun|ogni|ogne
+ognuno|ognunu|ognuno
+ogni|ogni|ogne
+tutto tutta tutti tutte|tuttu tutta tutti tutti|tutto tutta tutte tutte
+altro altra altri altre|àutru àutra àutri àutri|ato ata ate ate
+altrimenti|masannò|si no
+stesso stessa stessi stesse|stissu stissa stissi stissi|stesso stessa stesse stesse
+medesimo medesima medesimi medesime|stissu stissa stissi stissi|stesso stessa stesse stesse
+tale tali|tali tali|tale tale
+quale quali|quali quali|quale quale
+quanto quanta quanti quante|quantu quanta quanti quanti|quanto quanta quante quante
+tanto tanta tanti tante|tantu tanta tanti tanti|tanto tanta tante tante
+poco poca pochi poche|picca picca picca picca|poco poca poche poche
+molto molta molti molte|assai assai tanti tanti|assaje assaje tante tante
+più|cchiù|cchiù
+meno|menu|meno
+troppo|troppu|troppo
+assai|assai|assaje
+già|già|già
+mai|mai|maje
+sempre|sempri|sempe
+ora|ora|mo
+adesso|ora|mo
+allora|tannu|allora
+poi|poi|po
+dopo|doppu|doppo
+quindi|quinni|po
+dunque|dunca|dunque
+oggi|oj|oje
+ieri|ajeri|ajere
+domani|dumani|dimane
+indomani|jornu appressu|juorno appriesso
+subito|subbitu|subbeto
+tosto|subbitu|subbeto
+presto|prestu|ampressa
+qui|ccà|ccà
+qua|ccà|ccà
+quivi|ddà|llà
+là|ddà|llà
+lì|ddà|llà
+colà|ddà|llà
+ecco|eccu|ecco
+eccomi|eccumi|eccome
+fuori|fora|fore
+fuor|fora|fore
+dentro|dintra|dinto
+entro|dintra|dinto
+sopra|supra|ncoppa
+disopra|supra|ncoppa
+addosso|di ncoddu|ncuollo
+sotto|sutta|sotto
+dietro|darreri|arreto
+indietro|narreri|arreto
+davanti|davanti|annanze
+dinanzi|davanti|annanze
+innanzi|davanti|annanze
+avanti|avanti|annanze
+prima|prima|primma
+contro|contra|contro
+contra|contra|contro
+verso|versu|verzo
+presso|vicinu|vicino
+vicino vicina vicini|vicinu vicina vicini|vicino vicina vicine
+accanto|allatu|affianco
+allato|allatu|affianco
+intorno|ntornu|attuorno
+attorno|ntornu|attuorno
+lungo lunga lunghi lunghe|longu longa longhi longhi|luongo longa luonghe longhe
+oltre|ortri|oltre
+fino|finu|nfino
+sino|finu|nfino
+fin|finu|nfino
+insieme|nsemmula|nzieme
+assieme|nsemmula|nzieme
+senza|senza|senza
+secondo|secunnu|seconno
+invece|mmeci|mmece
+bene|beni|bbuono
+ben|beni|bbuono
+meglio|megghiu|meglio
+male|mali|male
+mali|mali|male
+anzi|anzi|anze
+quasi|quasi|quase
+soltanto|sulu|sulamente
+solo sola soli sole*|sulu sula suli suli|sulo sola sule sole
+solamente|sulu|sulamente
+se|si|si
+ma|ma|ma
+però|pirò|però
+ovvero|o puru|o pure
+oppure|o puru|o pure
+or|ora|mo
+e|e|e
+ed|e|e
+od|o|o
+ad|a|a
+o|o|o
+deh|pi favuri|pe piacere
+ahimè|ahimè|ahimmé
+forse|forsi|forze
+certo certa certi certe|certu certa certi certi|cierto certa cierte certe
+certamente|sicuru|sicuro
+fra|ntra|ntra
+tra|ntra|ntra
+su|supra|ncopp’a
+sovra|supra|ncopp’a
+giù|jusu|abbascio
+mediante|pi menzu di|pe mezzo ’e
+mezzo mezza|menzu menza|miezo meza
+meco|cu mia|cu mme
+teco|cu tia|cu tte
+seco|cu iddu|cu isso
+lungi|luntanu|luntano
+lontano lontana lontani|luntanu luntana luntani|luntano luntana luntane
+nondimeno|cu tuttu chistu|cu tutto chesto
+infatti|nfatti|nfatte
+difatti|nfatti|nfatte
+cioè|zoè|cioè
+inoltre|ortri a chistu|pure
+appena|appena|appena
+tuttavia|cu tuttu chistu|cu tutto chesto
+quantunque|puru si|pure si
+finora|finu ad ora|nfino a mo
+via|via|via
+uomo uomini|omu omini|ommo uommene
+uom|omu|ommo
+donna donne|fìmmina fìmmini|femmena femmene
+femmina femmine|fìmmina fìmmini|femmena femmene
+figliuolo figliuola figliuoli figliuole|figghiu figghia figghi figghi|figlio figlia figlie figlie
+figliuol|figghiu|figlio
+figlio figlia figli figlie|figghiu figghia figghi figghi|figlio figlia figlie figlie
+fanciullo fanciulla fanciulli fanciulle|picciriddu picciotta picciriddi picciotti|guaglione guagliona guagliune guaglione
+bambino bambini|picciriddu picciriddi|piccerillo piccerille
+giovane giovani giovine|picciottu picciotti picciottu|giovane giuvane giovane
+padre padri|patri patri|pate pate
+madre madri|matri matri|mamma mamme
+fratello fratelli fratel|frati frati frati|frate frate frate
+sorella sorelle|soru soru|sora sore
+moglie mogli|mugghieri mugghieri|mugliera mugliere
+marito mariti|maritu mariti|marito marite
+sposo sposa|zitu zita|sposo sposa
+vedova vedove|vìdua vìdui|vedova vedove
+orfano orfani|òrfanu òrfani|orfano orfane
+vergine vergini|vèrgini vèrgini|vergine vergene
+servo serva servi serve|servu serva servi servi|servo serva serve serve
+servitore servitori servitor|servituri servituri servituri|servitore serviture servitore
+padrone padroni|patruni patruni|padrone padrune
+signore signori signor|Signuri signuri Signuri|Signore signure Signore
+dio|Diu|Dio
+iddio|Diu|Dio
+dèi|dei|dei
+eterno eterna eterni|eternu eterna eterni|eterno eterna eterne
+cristo|Cristu|Cristo
+spirito spiriti|spìritu spìriti|spirito spirete
+angelo angeli|ànciulu ànciuli|angelo angele
+santo santa santi sante|santu santa santi santi|santo santa sante sante
+cielo cieli ciel|celu celi celu|cielo ciele cielo
+terra terre|terra terri|terra terre
+mondo|munnu|munno
+mare mari mar|mari mari mari|mare mare mare
+acqua acque|acqua acqui|acqua acque
+fiume fiumi|ciumi ciumi|sciummo sciumme
+fuoco|focu|ffuoco
+vento venti*|ventu venti|viento viente
+luce|luci|luce
+lume lumi|lumi lumi|lumme lumme
+tenebre|tènibbri|tennebre
+sole|suli|sole
+luna|luna|luna
+stella stelle|stidda stiddi|stella stelle
+giorno giorni|jornu jorna|juorno juorne
+dì|jorna|juorne
+notte notti|notti notti|notte notte
+sera|sira|sera
+mattina mattino|matina matinu|matina matino
+mese mesi|misi misi|mese mise
+anno anni|annu anni|anno anne
+tempo tempi|tempu tempi|tiempo tiempe
+ora ore|ura uri|ora ore
+nome nomi|nomu nomi|nomme nomme
+parola parole|palora palori|parola parole
+cosa cose|cosa cosi|cosa cose
+casa case|casa casi|casa case
+città|cità|cità
+villaggio villaggi|paisi paisi|paese paise
+paese paesi|paisi paisi|paese paise
+contrada contrade|cuntrata cuntrati|cuntrada cuntrade
+popolo popoli|pòpulu pòpuli|popolo popole
+gente genti|genti genti|gente gente
+nazione nazioni|nazzioni nazzioni|nazione naziune
+famiglia famiglie|famigghia famigghi|famiglia famiglie
+tribù|tribbù|tribbù
+re|re|rre
+regno regni|regnu regni|regno regne
+principe principi|prìncipi prìncipi|principe principe
+capo capi|capu capi|capo cape
+via* vie|via vii|via vie
+strada strade|strata strati|via vie
+sentiero sentieri|violu viola|sentiero sentiere
+porta* porte|porta porti|porta porte
+mano mani|manu manu|mano mmane
+man|manu|mano
+piede piedi piè|pedi pedi pedi|pede piede piede
+occhio occhi|occhiu occhi|uocchio uocchie
+orecchio orecchi orecchie|oricchiu oricchi oricchi|arecchio arecchie arecchie
+bocca bocche|vucca vucchi|vocca vocche
+labbra|labbra|labbra
+lingua lingue|lingua lingui|lengua lengue
+testa teste|testa testi|capa cape
+faccia facce|facci facci|faccia facce
+fronte|frunti|fronte
+capelli|capiddi|capille
+dente denti|denti denti|dente diente
+braccio braccia bracci|brazzu brazza brazza|vraccio braccia braccia
+dito dita|jiditu jidita|dito deta
+collo|coddu|cuollo
+cuore cuori cuor|cori cora cori|core core core
+petto|pettu|pietto
+seno|senu|sino
+ventre|ventri|ventre
+spalla spalle|spadda spaddi|spalla spalle
+fianco fianchi|ciancu cianchi|scianco scianche
+ginocchio ginocchia ginocchi|jinocchiu jinocchia jinocchia|denucchio denocchie denocchie
+osso ossa|ossu ossa|uosso ossa
+carne carni|carni carni|carne carne
+sangue|sangu|sango
+pelle pelli|peddi peddi|pelle pelle
+corpo corpi|corpu corpi|cuorpo cuorpe
+anima anime|arma armi|anema aneme
+animo|ànimu|animo
+vita|vita|vita
+morte|morti|morte
+morto morta morti|mortu morta morti|muorto morta muorte
+vivo viva vivi vive*|vivu viva vivi vivi|vivo viva vive vive
+vivente viventi|viventi viventi|vivente vivente
+pane pani|pani pani|ppane ppane
+vino|vinu|vino
+olio|ogghiu|uoglio
+latte|latti|latte
+miele|meli|mmele
+sale*|sali|sale
+grano|furmentu|ggrano
+frumento|furmentu|ggrano
+farina|farina|farina
+cibo cibi|manciari manciari|mmagnà mmagnà
+frutto frutti|fruttu frutti|frutto frutte
+albero alberi|àrvulu àrvuli|albero albere
+legno legna legname|lignu ligna lignami|ligno legna legnamme
+erba|erva|erva
+fiore fiori fior|ciuri ciuri ciuri|sciore sciure sciore
+vigna vigne|vigna vigni|vigna vigne
+campo* campi|campu campi|campo campe
+campagna|campagna|campagna
+monte monti|munti munti|monte munte
+montagna|muntagna|muntagna
+colle colli|coddu coddi|colle culle
+valle valli|vaddi vaddi|valle valle
+deserto|disertu|deserto
+pietra pietre|petra petri|preta prete
+roccia rocce|rocca rocchi|roccia rocce
+polvere|pruvuli|povere
+argento|argentu|argiento
+oro|oru|oro
+rame|rami|rammo
+ferro|ferru|fierro
+danaro denaro|dinaru dinaru|denaro denaro
+bestia bestie|bestia bestii|bestia bestie
+bestiame|bistiami|bestiamme
+animale animali|armali armali|animale animale
+gregge greggi|greggi greggi|gregge gregge
+pecora pecore|pècura pècuri|pecura pecure
+agnello agnelli|agneddu agneddi|agniello agnielle
+capra capre|crapa crapi|crapa crape
+capro capri|crastu crasti|caprone caprune
+montone montoni|muntuni muntuni|muntone muntune
+bue buoi|voi voi|voje vuoje
+toro tori|tauru tauri|toro tore
+giovenco giovenchi|jencu jenchi|jenco jenche
+vitello vitelli|viteddu viteddi|vitiello vitielle
+vacca vacche|vacca vacchi|vacca vacche
+asino asina asini|sceccu scecca scecchi|ciuccio ciuccia ciucce
+cavallo cavalli|cavaddu cavaddi|cavallo cavalle
+cammello cammelli|camiddu camiddi|cammiello cammielle
+porci porco|porci porcu|puorce puorco
+cane cani|cani cani|cane cane
+leone leoni|liuni liuni|lione liune
+serpente serpenti|sirpenti sirpenti|serpente sierpe
+uccello uccelli|aceddu aceddi|auciello aucielle
+pesce pesci|pisci pisci|pesce pisce
+pastore pastori|picuraru picurara|pastore pasture
+spada spade|spata spati|spata spate
+guerra guerre|guerra guerri|guerra guerre
+battaglia|battagghia|battaglia
+esercito eserciti|esèrcitu esèrciti|esercito eserciti
+nemico nemici|nnimicu nnimici|nemmico nemmice
+amico amici|amicu amici|amico amice
+straniero stranieri straniera|furasteri furasteri furastera|furastiero furastiere furastera
+forza* forze|forza forzi|forza forze
+forte* forti|forti forti|forte forte
+potenza|putenza|putenza
+potente potenti|putenti putenti|putente putiente
+pace|paci|pace
+gioia|gioia|gioja
+allegrezza|allirizza|allerezza
+paura|paura|paura
+timore|timuri|timore
+spavento|scantu|spavento
+dolore dolori|duluri duluri|dulore dulure
+pianto*|chiantu|chianto
+amore amor|amuri amuri|ammore ammore
+odio*|odiu|odio
+ira|ira|ira
+furore|fururi|furore
+misericordia|misiricordia|misericordia
+pietà|pietà|pietà
+grazia grazie|grazzia grazzi|grazia grazie
+fede|fidi|fede
+speranza|spiranza|speranza
+verità|virità|verità
+giustizia|giustizzia|giustizia
+giusto giusta giusti|giustu giusta giusti|giusto giusta giuste
+giudizio giudizi|giudizziu giudizzi|giudizio giudizie
+giudice* giudici|giùdici giùdici|giudice giudece
+legge* leggi*|liggi liggi|legge legge
+comandamento comandamenti|cumannamentu cumannamenti|cumannamento cumannamente
+comandamento|cumannamentu|cumannamento
+patto|pattu|patto
+peccato peccati|piccatu piccati|peccato peccate
+peccatore peccatori|piccaturi piccaturi|peccatore peccature
+iniquità|iniquità|iniquità
+empio empi* empia|empiu empi empia|malamente malamente malamente
+empietà|empietà|malvagità
+malvagio malvagia malvagi malvage|malvaggiu malvaggia malvaggi malvaggi|malamente malamente malamente malamente
+male*|mali|male
+buono buona buoni buone|bonu bona boni boni|buono bona buone bone
+buon|bon|buono
+grande grandi gran|granni granni granni|granne granne gran
+piccolo piccola piccoli piccole|nicu nica nichi nichi|piccerillo piccerella piccerille piccerelle
+alto alta alti alte|autu auta auti auti|auto auta aute aute
+basso bassa|vasciu vascia|vascio vascia
+nuovo nuova nuovi nuove|novu nova novi novi|nuovo nova nuove nove
+vecchio vecchia vecchi|vecchiu vecchia vecchi|viecchio vecchia viecchie
+bello bella belli belle|beddu bedda beddi beddi|bello bella belle belle
+bel|beddu|bello
+bellezza|biddizza|bellezza
+bianco bianca bianchi bianche|jancu janca janchi janchi|janco janca janche janche
+nero nera neri|nìuru nìura nìuri|niro nera nire
+rosso|russu|russo
+caldo|caudu|cavero
+freddo|friddu|friddo
+pieno piena pieni piene|chinu china chini chini|chino chiena chine chiene
+vuoto|vacanti|vacante
+povero povera poveri|poviru povira poviri|povero povera puvere
+ricco ricca ricchi|riccu ricca ricchi|ricco ricca ricche
+ricchezza ricchezze|ricchizza ricchizzi|ricchezza ricchezze
+stolto stolti|babbu babbi|scemo sceme
+savio savi savia|saggiu saggi saggia|saggio sagge saggia
+sapienza|sapienza|sapienza
+cieco ciechi|orvu orvi|cecato cecate
+sordo sordi|surdu surdi|surdo surde
+zoppo zoppi|zoppu zoppi|zuoppo zuoppe
+lebbroso|libbrusu|lebbruso
+infermo infermi|malatu malati|malato malate
+malato malati|malatu malati|malato malate
+nudo|nudu|annuro
+ignudo ignudi|nudu nudi|annuro annure
+primo primi primogenito|primu primi primugènitu|primmo primme primmogeneto
+ultimo ultimi|ùrtimu ùrtimi|urdemo urdeme
+due|dui|duje
+tre|tri|tre
+quattro|quattru|quatto
+cinque|cincu|cinche
+sette|setti|sette
+otto|ottu|otto
+nove|novi|nove
+dieci|deci|diece
+undici|ùnnici|unnice
+dodici|dùdici|dudece
+venti|vinti|vinte
+cento|centu|ciento
+mille|milli|mille
+mila|mila|mila
+uno una|unu na|uno na
+volta* volte|vota voti|vota vote
+parte* parti*|parti parti|parte parte
+mezzo|menzu|miezo
+luogo luoghi|locu loca|luogo luoghe
+modo modi|modu modi|muodo muode
+opera* opere*|òpira òpiri|opera opere
+lavoro* lavori|travagghiu travagghi|fatica fatiche
+sacerdote sacerdoti|sacirdoti sacirdoti|sacerdote sacerdute
+altare altari|artaru artari|altare altare
+sacrifizio sacrifizi|sacrifizziu sacrifizzi|sacrificio sacrificie
+tempio|tempiu|tempio
+tenda* tende*|tenna tenni|tenda tende
+letto letti|lettu letti|lietto liette
+veste* vesti*|vesta vesti|veste veste
+abito* abiti*|àbbitu àbbiti|abbeto abbete
+tavola|tàvula|tavula
+mensa|mensa|tavula
+libro libri|libbru libbra|libro libre
+pozzo|puzzu|puzzo
+spine|spini|spine
+chiave chiavi|chiavi chiavi|chiave chiave
+chiaro chiara|chiaru chiara|chiaro chiara
+chiesa chiese*|chiesa chiesi|chiesa chiesie
+piazza piazze|chiazza chiazzi|chiazza chiazze
+pioggia|chiuviuta|chioggia
+pianta* piante*|chianta chianti|chianta chiante
+pianura|chianura|chianura
+piaga* piaghe|chiaga chiaghi|chiaga chiaghe
+fiamma* fiamme|ciamma ciammi|sciamma sciamme
+fiato|ciatu|sciato
+soffio*|ciusciu|sciuscio
+ombra|ummira|ombra
+nuvola nuvole|nùvula nùvuli|nuvola nuvole
+neve|nivi|neve
+notizia|nutizzia|nutizia
+bisogno|bisognu|bisogno
+motivo|mutivu|mutivo
+cagione|causa|causa
+causa*|causa|causa
+nostro nostra nostri nostre|nostru nostra nostri nostri|nuosto nosta nuoste noste
+vostro vostra vostri vostre|vostru vostra vostri vostri|vuosto vosta vuoste voste
+mio mia miei mie|me me me me|mio mia mieje meje
+tuo tua tuoi tue|to to to to|tuojo toja tuoje toje
+suo sua suoi sue|so so so so|suojo soja suoje soje
+loro|so|lloro
+fatto* fatta* fatti* fatte*|fattu fatta fatti fatti|fatto fatta fatte fatte
+detto* detta detti dette*|dittu ditta ditti ditti|ditto ditta ditte ditte
+stato* stata stati* state*|statu stata stati stati|stato stata state state
+veduto veduta veduti vedute|vistu vista visti visti|visto vista viste viste
+visto vista* visti viste|vistu vista visti visti|visto vista viste viste
+messo* messa* messi* messe|misu misa misi misi|miso mesa mise mese
+preso* presa* presi* prese*|pigghiatu pigghiata pigghiati pigghiati|pigliato pigliata pigliate pigliate
+venuto venuta venuti venute|vinutu vinuta vinuti vinuti|venuto venuta venute venute
+nato nata nati nate|natu nata nati nati|nato nata nate nate
+scritto scritta scritti scritte|scrittu scritta scritti scritti|scritto scritta scritte scritte
+ucciso uccisa uccisi* uccise*|ammazzatu ammazzata ammazzati ammazzati|acciso accisa accise accise
+dato* data* dati date*|datu data dati dati|dato data date date
+posto* posta* posti poste|misu misa misi misi|miso mesa mise mese
+aperto aperta aperti|apertu aperta aperti|apierto aperta apierte
+coperto coperta coperti|cupertu cuperta cuperti|cupierto cuperta cupierte
+offerto offerta offerti offerte|offertu offerta offerti offerti|offierto offerta offierte offerte
+rotto rotta rotti|ruttu rutta rutti|rutto rotta rutte
+perduto perduta perduti|pirdutu pirduta pirduti|perduto perduta perdute
+nascosto nascosta nascosti|ammucciatu ammucciata ammucciati|annascunnuto annascunnuta annascunnute
+vestito vestiti|vistutu vistuti|vestuto vestute
+tolto tolta|livatu livata|levato levata
+scelto scelti scelta*|sciutu sciuti sciuta|scìveto scìvete scìveta
+chiuso chiusa|chiusu chiusa|nchiuso nchiusa
+reso resa|rinnutu rinnuta|rennuto rennuta
+risposto|rispunnutu|risposto
+rimasto rimasta rimasti|ristatu ristata ristati|rimasto rimasta rimaste
+sceso discesa disceso|scinnutu scinnuta scinnutu|sciso scesa sciso
+speso|spinnutu|speso
+vinto|vinciutu|vinciuto
+colto colta|cugghiutu cugghiuta|cogliuto cogliuta
+raccolto raccolta raccolti|ricugghiutu ricugghiuta ricugghiuti|raccogliuto raccogliuta raccogliute
+eletto eletti|sciutu sciuti|scìveto scìvete
+fine|fini|fine
+principio|principiu|principio
+eccellente|eccillenti|eccellente
+discepolo discepoli|discìpulu discìpuli|discepolo discepole
+maestro|Maistru|Masto
+dottore dottor|dutturi dutturi|dottore dottore
+messaggero messaggeri|missaggeru missaggeri|messaggiero messaggiere
+prigione|càrzara|carcere
+carcere|càrzara|carcere
+fame|fami|famma
+sete|siti|sete
+sonno|sonnu|suonno
+sogno* sogni*|sonnu sonna|suonno suonne
+voce voci|vuci vuci|voce vvoce
+grido* grida* gridi*|gridu grida gridi|strillo strille strille
+pascolo pascoli|pàsculu pàsculi|pascolo pascole
+bastone|vastuni|bastone
+verga|virga|verga
+coppa|cuppa|coppa
+pena*|pena|pena
+giardino|jardinu|ciardino
+foglia foglie|fogghia fogghi|foglia foglie
+foglio|fogghiu|fuoglio
+seme|semi|semme
+semenza|simenza|semmenza
+scienza|scenza|scienza
+soldati soldato|surdati surdatu|surdate surdato
+carestia|caristìa|carestia
+malattia malattie|malatìa malatìi|malatia malatie
+buio|scuru|scuro
+sabato sabati|sàbbatu sàbbati|sabbato sabbate
+mercede|paca|paga
+salvezza|sarvizza|sarvezza
+salvatore|sarvaturi|sarvatore
+benedetto benedetta benedetti|binidittu biniditta biniditti|beneditto beneditta beneditte
+maledetto maledetti maledetta|malidittu maliditti maliditta|maleditto maleditte maleditta
+benedizione|binidizzioni|benedizione
+risurrezione|risurrizzioni|resurrezione
+croce|cruci|croce
+gloria|gloria|gloria
+gesù|Gesù|Giesù
+moltitudine|murtitùdini|multitudine
+turba* turbe*|fudda fuddi|folla folle
+raunanza|assimblea|assemblea
+adunanza|assimblea|assemblea
+comandato comandate|cumannatu cumannati|cumannato cumannate
+eredità|eredità|eredità
+progenie|discinnenza|discendenza
+censimento|cinsimentu|cenzimento
+quarto|quartu|quarto
+quinto|quintu|quinto
+terzo terza|terzu terza|terzo terza
+sesto|sestu|sesto
+settimo|sèttimu|settemo
+ottavo|ottavu|ottavo
+decimo decima|dècimu dècima|decimo decima
+destra destro|dritta drittu|deritta deritto
+sinistra|manca|mancina
+diritto dritto|drittu drittu|deritto deritto
+soggiorno*|sughiornu|soggiorno
+puro pura puri|puru pura puri|puro pura pure
+impuro impura impuri|mpuru mpura mpuri|mpuro mpura mpure
+simile simili|sìmili sìmili|simmele simmele
+soave|suavi|suave
+fede|fidi|fede
+fedele fedeli|fidili fidili|fedele fedele
+presenza|prisenza|presenza
+cospetto|cuspettu|cuspetto
+ordine* ordini*|òrdini òrdini|ordene ordene
+servizio|sirvizziu|servizio
+virtù|virtù|virtù
+convito|cummitu|cummito
+nozze|matrimoniu|matrimonio
+vero vera|veru vera|overo overa
+falso falsi falsa|farsu farsi farsa|fauzo fauze fauza
+difficile|difficili|difficile
+eccetto|tranni|tranne
+salvo* salva* salvi|sarvu sarva sarvi|sarvo sarva sarve
+felice|filici|felice
+beato beata beati|biatu biata biati|viato viata viate
+guai|guai|guaje
+oh|oh|oh
+ah|ah|ah
+amen|amen|amenne
+unico|ùnicu|unico
+unigenito|unigènitu|unigeneto
+fico fichi|ficu ficu|fico fiche
+occidente|punenti|punente
+oriente|livanti|levante
+settentrione|nord|nord
+mezzogiorno|menzijornu|miezojuorno
+di notte|di notti|’e notte
+nulla|nenti|niente
+ambedue|tutti dui|tutt’e dduje
+desiderabile|disiddirabbili|desiderabbele
+seconda|secunna|seconna
+fondo|funnu|funno
+glorioso gloriosa|gluriusu gluriusa|gluriuso gluriosa
+sicuro sicura|sicuru sicura|sicuro sicura
+vigilia|viggilia|vigilia
+schiavo schiavi schiava|scavu scavi scava|schiavo schiave schiava
+lacrime|làcrimi|lacreme
+afflitto afflitti afflitta|affrittu affritti affritta|afflitto afflitte afflitta
+distrutto distrutta distrutti distrutte|distruttu distrutta distrutti distrutti|destrutto destrutta destrutte destrutte
+promesso promessa promessi promesse|prumisu prumisa prumisi prumisi|prummiso prummessa prummise prummesse
+ridotto ridotta ridotti ridotte|riduttu ridutta ridutti ridutti|ridutto ridutta ridutte ridutte
+sorte|sorti|sorte
+sorta|sorta|sorta
+difesa|difisa|difesa
+fiere fiera|feri fera|fere fera
+preghiera preghiere|prijera prijeri|preghiera preghiere
+straniere|furasteri|furastere
+lor|so|lloro
+conoscenza|canuscenza|canuscenza
+proprio propria propri proprie|propriu propria propri propri|proprio propria proprie proprie
+esseri|èssiri|essere
+mosso mossi mossa|mossu mossi mossa|muosso muosse mossa
+ali|ali|scelle
+giuramento|giuramentu|giuramento
+giovenca|jenca|jenca
+ragazzo ragazzi|picciottu picciotti|guaglione guagliune
+crocifisso|crucifissu|crucifisso
+numero|nùmmiru|nummero
+idolo idoli|ìdulu ìduli|idolo idole
+vittoria|vittoria|vittoria
+mandato|mannatu|mannato
+tetto tetti|tettu tetti|titto titte
+muro muri|muru mura|muro mure
+pasto|manciari|mmagnà
+conto*|cuntu|cunto
+porto|portu|puorto
+nave navi|navi navi|nave nave
+barca|varca|varca
+lupo lupi|lupu lupi|lupo lupe
+serra|serra|serra
+dolce dolci|duci duci|doce duce
+amaro amara|amaru amara|amaro amara
+sepolto sepolta sepolti|urvicatu urvicata urvicati|atterrato atterrata atterrate
+deciso decisa decisi|dicisu dicisa dicisi|deciso decisa decise
+trafitto trafitti|trafittu trafitti|trafitto trafitte
+sciolto sciolti sciolta|sciotu scioti sciota|sciuoveto sciuovete scioveta
+riposo*|riposu|riposo
+lagrima lagrime|làcrima làcrimi|lacrema lacreme
+arrivo|arrivu|arrivo

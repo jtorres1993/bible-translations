@@ -1,6 +1,7 @@
-"""Write one USFM file per book from bibles/<code>/<code>.json.
+"""Write one USFM file per book.
 
-usage: python3 tools/make_usfm.py [code ...]   (no code = every language)
+usage: python3 tools/make_usfm.py [code ...]     AI-made Bibles, into ai-made/<code>/usfm (no code = all of them)
+       python3 tools/make_usfm.py existing/<code>/<ID>.json     an existing Bible, into usfm-<ID> beside its file
 """
 import json
 import os
@@ -17,13 +18,15 @@ def number(i):
     return i + 1 if i < 39 else i + 2
 
 
-def book_usfm(book_id, name, chapters, language, joined):
-    out = [f"\\id {book_id} {language}, AI-made draft, not checked by a native speaker", "\\usfm 3.0", f"\\h {name}", f"\\mt1 {name}"]
+def book_usfm(book_id, name, chapters, label, joined):
+    out = [f"\\id {book_id} {label}", "\\usfm 3.0", f"\\h {name}", f"\\mt1 {name}"]
     for c, verses in enumerate(chapters, 1):
         out += [f"\\c {c}", "\\p"]
         for v, text in enumerate(verses, 1):
             if (name, c, v) in joined:
                 continue  # printed together with the verse before it
+            if not text:
+                continue  # this edition has no such verse
             end = v
             while (name, c, end + 1) in joined:
                 end += 1
@@ -32,19 +35,28 @@ def book_usfm(book_id, name, chapters, language, joined):
     return "\n".join(out) + "\n"
 
 
-def main(codes):
-    base = os.path.join(ROOT, "bibles")
-    for code in codes or sorted(os.listdir(base)):
-        with open(os.path.join(base, code, code + ".json"), encoding="utf-8") as f:
-            data = json.load(f)
-        joined = {(b, c, v) for b, c, v, _ in data["joined"]}
-        folder = os.path.join(base, code, "usfm")
-        os.makedirs(folder, exist_ok=True)
-        for i, (name, chapters) in enumerate(data["books"].items()):
-            path = os.path.join(folder, f"{number(i):02d}-{IDS[i]}.usfm")
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(book_usfm(IDS[i], name, chapters, data["language"], joined))
-        print(code, len(data["books"]), "books")
+def convert(path, folder):
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    if data["type"] == "ai-made":
+        label = f"{data['language']}, AI-made draft, not checked by a native speaker"
+    else:
+        label = f"{data['language']}, {data['name']}, {data['license']}"
+    joined = {(b, c, v) for b, c, v, _ in data["joined"]}
+    os.makedirs(folder, exist_ok=True)
+    for i, (name, chapters) in enumerate(data["books"].items()):
+        with open(os.path.join(folder, f"{number(i):02d}-{IDS[i]}.usfm"), "w", encoding="utf-8") as f:
+            f.write(book_usfm(IDS[i], name, chapters, label, joined))
+    print(data["code"], len(data["books"]), "books")
+
+
+def main(args):
+    base = os.path.join(ROOT, "ai-made")
+    for arg in args or sorted(os.listdir(base)):
+        if arg.endswith(".json"):
+            convert(arg, os.path.join(os.path.dirname(arg), "usfm-" + os.path.basename(arg)[:-5]))
+        else:
+            convert(os.path.join(base, arg, arg + ".json"), os.path.join(base, arg, "usfm"))
 
 
 if __name__ == "__main__":

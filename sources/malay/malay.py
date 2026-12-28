@@ -110,11 +110,18 @@ def plainverse(v):
   return s[0].upper()+s[1:] if s and v[0].isupper() else s
 import dia
 dia.VOC.update(CL);dia.VOC.update(x for v in PL.values() for x in v.split())
-DIA=dia.DIA
+DIA=dict(dia.DIA)
+import dia2
+dia2.setvoc(dia.VOC);DIA.update(dia2.DIA)
 def conv(v,code):
-  p=plainverse(v);return DIA[code](p)
+  p=plainverse(v)
+  p=re.sub(r'\b([Bb]enci) (?:akan|kepada) ',r'\1 ',p)
+  p=re.sub(r'\b([Dd])apat (?=([a-z]+)(?: (yang))?)',lambda m:m[0] if re.match('^(me[a-z]{3}|ber[a-z]{3}|di[a-z]{3}|ter[a-z]{3}|tidak|dia|kau|kamu|aku|kami|kita|mereka|juga|lagi|kepada)',m[2]) or (m[2] in FUT and not m[3]) or code=='kxd' else ('Men' if m[1]=='D' else 'men')+'dapat ',p)
+  p=re.sub(r'\b(dahaga) akan\b',r'\1 kepada',p);p=re.sub(r'(?<=[a-z]) akan (mereka|dia|kau|kamu|aku)\b(?! (?:me|di|ber|ter|tidak))',r' \1',p);p=re.sub(r'\bdepan depan',r'depan',p)
+  if code in('bew','bjn'):p=re.sub(r'\bsamamu manusia\b','sesamamu',p)
+  return DIA[code](p)
 if __name__=='__main__':
-  codes=[a for a in sys.argv[1:] if a in('jax','kxd')] or ['jax','kxd'];refs=[a for a in sys.argv[1:] if a not in codes]
+  codes=[a for a in sys.argv[1:] if a in DIA] or ['jax','kxd'];refs=[a for a in sys.argv[1:] if a not in codes]
   if refs:
     for r in refs:
       b,cv=r.rsplit(' ',1);c,v=cv.split(':');a,z=(v.split('-')+[v])[:2]

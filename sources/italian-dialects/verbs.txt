@@ -1,0 +1,271 @@
+# italian infinitives | sicilian strong stem+class (a i s=isc) | neapolitan strong stem+class (a, e unstressed ere, E stressed é, i, s)
+prendere togliere*|pigghi a|pigli a
+mangiare|manci a|magn a
+bere|viv i|vev e
+udire sentire intendere|sent i|sent i
+ascoltare|ascut a|sient’ a
+guardare|talì a|guard a
+mirare|talì a|guard a
+osservare|usserv a|osserv a
+parlare|parr a|parl a
+rispondere replicare|rispunn i|risponn e
+chiamare|chiam a|chiamm a
+gridare esclamare|grid a|allucc a
+domandare chiedere|dumann a|addimann a
+pregare|preg a|pre a
+mandare inviare|mann a|mann a
+portare recare|port a|port a
+apportare|port a|port a
+mettere|mett i|mett e
+porre|mett i|mett e
+trovare|trov a|trov a
+cercare|cerc a|cerc a
+tornare ritornare|torn a|torn a
+entrare|tras i|tras i
+uscire|nesc i|jesc i
+salire|accian a|sagli i
+scendere discendere|scinn i|scenn e
+partire|part i|part i
+fuggire|scapp a|fuj i
+correre accorrere|curr i|corr e
+camminare|camin a|cammin a
+cadere|cad i|car e
+sedere|assett a|assett a
+giacere|jac i|stenn e
+dormire|dorm i|dorm i
+addormentare|addrummisc i|addorm i
+svegliare destare risvegliare|risbigghi a|scet a
+morire|mor i|mor i
+nascere|nasc i|nasc e
+vivere|camp a|camp a
+uccidere|ammazz a|accid e
+percuotere colpire battere|culp s|vatt e
+ferire|fir s|fer s
+distruggere|distrugg i|destrugg e
+sterminare|stermin a|stermin a
+rompere spezzare infrangere|rump i|romp e
+tagliare|tagghi a|tagli a
+ardere bruciare|abbruci a|abbruci a
+accendere|adduma a|appicci a
+spegnere|astut a|stut a
+lavare|lav a|lav a
+ungere|ung i|ogn e
+vestire|vest i|vest i
+cingere|cing i|cegn e
+coprire|copr i|cummogli a
+scoprire|scopr i|scommogli a
+nascondere|ammucci a|annasconn e
+aprire|grap i|arap i
+chiudere serrare|chiud i|nchiur e
+rinchiudere|chiud i|nchiur e
+legare|leg a|attacc a
+sciogliere|scioggh i|scioglie e
+gettare gittare|jett a|jett a
+versare|vers a|vers a
+spandere spargere|spann i|spann e
+raccogliere cogliere|ricoggh i|accogli e
+accogliere|accoggh i|accogli e
+radunare adunare raunare|cogghi’ a|raun a
+seminare|simin a|semmen a
+mietere|met i|met e
+piantare|chiant a|chiant a
+edificare costruire fabbricare|fràbbic a|frabbec a
+conoscere|canusc i|canosc e
+riconoscere|ricanusc i|recanosc e
+credere|crid i|crer e
+pensare|pens a|penz a
+ricordare|ricord a|ricord a
+dimenticare|scord a|scord a
+insegnare|nsign a|mpar a
+imparare|mpar a|mpar a
+leggere|legg i|legg e
+scrivere|scriv i|scriv e
+amare|am a|am a
+odiare|odi a|odi a
+temere|tem i|tem e
+perdonare|pirdun a|perdon a
+giudicare|giùdic a|giùdic a
+salvare|sarv a|sarv a
+liberare|libbir a|libber a
+aiutare soccorrere|ajut a|ajut a
+servire|serv i|serv i
+adorare|ador a|ador a
+lodare|lod a|lod a
+celebrare|cilebbr a|celebbr a
+benedire|binidic i|benedic e
+maledire|malidic i|maledic e
+peccare|picc’ a|pecc a
+piangere|chianc i|chiagn e
+ridere|rid i|rir e
+rallegrare|rallegr a|rallegr a
+temere|tem i|tem e
+spaventare sgomentare|scant a|spavent a
+vincere|vinc i|venc e
+combattere|cummatt i|cummatt e
+assalire|assart a|assalt a
+perdere|perd i|perd e
+perire|per s|per s
+lasciare|lass a|lass a
+abbandonare|abbannun a|abbandon a
+restare rimanere|rest a|rest a
+abitare dimorare|abbit a|stev’ a
+aspettare|aspett a|aspett a
+passare|pass a|pass a
+attraversare|travers a|travers a
+giungere arrivare pervenire|arriv a|arriv a
+accostare avvicinare|accost a|accost a
+seguire seguitare|segu i|segu i
+levare alzare|aus a|aiz a
+innalzare elevare|aus a|aiz a
+abbassare|abbasci a|abbasci a
+tirare trarre|tir a|tir a
+menare condurre|port a|port a
+tenere|ten i|ten E
+ritenere|riten i|reten E
+trattenere|tratten i|tratten E
+offrire|offr i|offr i
+ricevere|ricev i|recev e
+comprare|accatt a|accatt a
+vendere|vinn i|venn e
+pagare|pag a|pav a
+contare annoverare|cunt a|cunt a
+raccontare narrare|cunt a|cunt a
+annunziare|annunzi a|annunzi a
+bandire|annunzi a|annunzi a
+comandare ordinare|cumann a|cumann a
+ubbidire obbedire|ubbid s|ubbid s
+promettere|prumett i|prummett e
+giurare|giur a|giur a
+mostrare|mustr a|mustr a
+apparire|cumpar i|cumpar i
+cominciare principiare|accuminz a|accumminci a
+finire compiere cessare|fin s|fern s
+continuare|cuntinu a|cuntinu a
+crescere|crisc i|cresc e
+generare|ginir a|gener a
+concepire|cuncep s|cuncep s
+partorire|figghi a|figli a
+maritare|marit a|marit a
+sposare|spus a|spus a
+toccare|tocc a|tocc a
+baciare|vas a|vas a
+guarire|guar s|guar s
+sanare|san a|san a
+risuscitare|risuscit a|resuscit a
+risorgere|risurg i|resorg e
+seppellire|urvic a|atterr a
+riposare|ripos a|repos a
+lavorare|travagghi a|fatic a
+rendere|renn i|renn e
+restituire|torn a|torn a
+dividere spartire|spart i|spart i
+scegliere eleggere|scegghi i|scegli e
+rubare|arrobb a|arrobb a
+mentire|ment i|ment i
+ingannare|ngann a|ngann a
+tentare|tent a|tent a
+provare|prov a|prov a
+bisognare|bisogn a|abbesogn a
+diventare divenire|addivent a|addevent a
+sembrare parere|par i|par E
+piacere|piac i|piac E
+valere|val i|val E
+dispiacere|dispiac i|dispiac E
+sperare|sper a|sper a
+confidare|cunfid a|cunfid a
+desiderare bramare|disìddir a|desìder a
+esaudire|esaud s|esaud s
+invocare|nvoc a|nvoc a
+rimproverare|rimpròvir a|rimpròver a
+castigare punire|castig a|castig a
+rigettare respingere|ributt a|ributt a
+disprezzare sprezzare|disprezz a|disprezz a
+sacrificare|sacrìfic a|sacrìfic a
+immolare|scann a|scann a
+scannare|scann a|scann a
+contaminare|cuntàmin a|cuntàmin a
+purificare|purìfic a|purìfic a
+santificare|santìfic a|santìfic a
+consacrare|cunsacr a|cunzacr a
+glorificare|glurìfic a|glurìfic a
+avvenire accadere succedere|succed i|succer e
+convenire|cunven i|cummen i
+muovere|mov i|mov e
+volgere voltare|vot a|vot a
+rivolgere|vot a|vot a
+stendere distendere|stenn i|stenn e
+prostrare|prustr a|prustr a
+inginocchiare|agginucchi a|addenucchi a
+fermare|ferm a|ferm a
+accampare|accamp a|accamp a
+regnare|regn a|regn a
+governare|guvern a|guvern a
+sostenere|susten i|susten E
+appartenere|apparten i|apparten E
+contenere|cunten i|cunten E
+ottenere|utten i|utten E
+rammentare|ricord a|ricord a
+profetizzare|prufitizz a|prufetizz a
+testimoniare|tistimuni a|testemuni a
+negare rinnegare|neg a|neg a
+tradire|trad s|trad s
+crocifiggere|crucifigg i|crucefigg e
+chinare|cal a|cal a
+piegare|chieg a|chiej a
+sorgere|sus i|sorg e
+nutrire|nutr s|nutr s
+pascere pascolare|pàscul a|pàscul a
+saziare|saz’i a|sazi a
+dichiarare|dichiar a|dichiar a
+rispettare|rispett a|respett a
+onorare|unur a|onor a
+meravigliare maravigliare|maravigghi a|maravigli a
+consolare|cunsul a|cunzol a
+confortare|cunfort a|cunfort a
+tremare|trem a|tremm a
+stare|st a|st a
+suonare sonare|son a|son a
+cantare|cant a|cant a
+danzare|abball a|abball a
+arare|ar a|ar a
+soffiare|cius’ i|sciosci a
+divorare|divur a|divor a
+ricoverare|arrip a|arrepar a
+apparecchiare preparare|pripar a|prepar a
+riempire empire|jinch i|jengh i
+mancare|manc a|manc a
+bastare|bast a|abbast a
+girare|gir a|gir a
+circondare attorniare|circunn a|circonn a
+assediare|assedi a|assedi a
+allontanare|alluntan a|alluntan a
+separare|sipar a|separ a
+aggiungere|agghiunc i|aggiogn e
+unire|un s|un s
+stabilire|stabbil s|stabbel s
+fondare|funn a|funn a
+affrettare|spicci a|spicci a
+soffrire patire|patisc i|pat s
+sopportare|suppurt a|suppurt a
+accorgere avvedere|addun a|addon a
+sterminare|stermin a|stermin a
+togliere|lev a|lev a
+baciare ribaciare|vas a|vas a
+giacere|curc a|cucc a
+sollevare|aus a|aiz a
+avventare|jett a|jett a
+stracciare squarciare|strazz a|strazz a
+indurare indurire|ndur s|ndur s
+bruciare|abbruci a|abbruci a
+spazzare|scup a|scup a
+gonfiare|unci a|abbutt a
+abbattere|abbatt i|abbatt e
+spogliare|spogghi a|spogli a
+affliggere|affligg i|affligg e
+domare|dom a|dom a
+ingrassare|ngrass a|ngrass a
+incontrare|ncontr a|ncontr a
+ingrandire|ngrann s|ngrann s
+inviare|mann a|mann a
+turbare|turb a|turb a
+esultare giubilare|esult a|esult a

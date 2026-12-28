@@ -136,8 +136,8 @@ def nominal(w,T,minl=3,guard=()):
             return pr+y+s
   return None
 NOMS=set(CL)-{'معا','ألعل','لعل'}
-IDX={'acq':5,'acw':6,'ayh':7,'acx':8,'abv':9}
-BASE={'acq':4,'acw':3,'ayh':4,'acx':4,'abv':4}
+IDX={'acq':5,'acw':6,'ayh':7,'acx':8,'abv':9,'ars':10}
+BASE={'acq':4,'acw':3,'ayh':4,'acx':4,'abv':4,'ars':4}
 import sys as _s;_s.path.insert(0,'/root/w/dial2')
 from over import OV,VO,CFG
 TB={k:{} for k in IDX}
