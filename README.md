@@ -10,422 +10,531 @@ Free Bibles in 514 languages, in one place, for anyone to use and build on, and 
 
 [`catalog.csv`](catalog.csv) lists every Bible with its kind, licence and credit, and [`BIBLES.md`](BIBLES.md) is the same list of existing Bibles for reading.
 
+**Further down:** [AI-made drafts](#ai-made-drafts) · [Existing Bibles](#existing-bibles) · [What is in the files](#what-is-in-the-files) · [How to help](#how-to-help) · [Licence and credits](#licence-and-credits)
+
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-| Where a language stands | Languages |
-|---|---|
-| ✅ Whole Bible, published | 117 |
-| ✏️ Whole Bible, but only as an AI draft that needs a native speaker | 25 |
-| 📖 New Testament complete, Old Testament missing or incomplete | 213 |
-| 🧩 New Testament not complete | 159 |
-| **All languages here** | **514** |
+**514 languages** · 117 with a whole published Bible · 25 with a whole Bible only as an AI draft · 213 more with the whole New Testament · **16,919 books still missing**
 
-**16,919 books are still missing** in the 372 languages without a whole Bible here. Open a list to see which.
+✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a native speaker &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
-<details>
-<summary>📖 New Testament complete, Old Testament missing or incomplete: 213 languages</summary>
-
-| Language | Code | Old Testament | New Testament | Missing |
-|---|---|---|---|---|
-| Achi 🔒 | `acr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Adangme | `ada` | 1 of 39 | 27 of 27 | The Old Testament except Psalms |
-| Ahirani | `ahr` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Akebu | `keu` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Alaba-K’abeena | `alw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Alago | `ala` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Alumu-Tesu | `aab` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Amarasi 🔒 | `aaz` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Amo | `amo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Apali | `ena` | 2 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus |
-| Aromanian | `rup` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Arosi 🔒 | `aia` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Baeggu 🔒 | `bvd` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Baiso | `bsw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Balkan Romani | `rmn` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Esther |
-| Bambam 🔒 | `ptu` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Bamunka | `bvm` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Banda-Bambari | `liy` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Beja | `bej` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bekwel | `bkw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Benamanga | `egm` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bhattiyali | `bht` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bhilali | `bhi` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel |
-| Bhunjia | `bhu` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel |
-| Bimin 🔒 | `bhl` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Jonah |
-| Bodo | `brx` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bodo Parja | `bdv` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Bondei | `bou` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Borei 🔒 | `gai` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Boro (Ethiopia) | `bwo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bu (Kaduna State) | `jid` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bughotu 🔒 | `bgt` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Bugun | `bgg` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ca̱hungwa̱rya̱ | `nat` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Chrau | `crw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Chung | `cnq` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Chungmboko | `cug` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Coptic | `cop` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Croatian | `hr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Cua | `cua` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Daai Chin | `dao` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Dangaura Tharu | `thl` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Dano 🔒 | `aso` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Danu | `dnv` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Dela-Oenale | `row` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Desiya | `dso` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Dhanki | `dhn` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Dhao 🔒 | `nfa` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Dieri | `dif` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Dombe | `dov` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Dongxiang | `sce` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Doondo | `dde` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Doromu-Koki 🔒 | `kqc` | 1 of 39 | 27 of 27 | The Old Testament except Ruth |
-| Dũya | `ldb` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Eastern Mnong | `mng` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Efik | `efi` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Eloyi | `afo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Estonian | `et` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Etulo | `utr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Fataleka 🔒 | `far` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Folopa 🔒 | `ppo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Galela | `gbi` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gamit | `gbl` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gapapaiwa 🔒 | `pwg` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Gata' | `gaq` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Gayil | `gyl` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gbagyi | `gbr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ghanongga | `ghn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gourmanchéma | `gux` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gowlan | `goj` | 10 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Gowli | `gok` | 5 of 39 | 27 of 27 | The Old Testament except Ruth, Amos, Obadiah, Jonah, Habakkuk |
-| Gwahatike 🔒 | `dah` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Gwandara | `gwn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Halbi | `hlb` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel |
-| Helong 🔒 | `heg` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Holiya | `hoy` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Hre | `hre` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus |
-| Hwana | `hwo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Icelandic | `is` | 1 of 39 | 27 of 27 | The Old Testament except Psalms |
-| Ikizu | `ikz` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Isanzu | `isn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Janji | `jni` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Juray | `juy` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Kalanga | `kck` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Kara (Tanzania) | `reg` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Kashmiri | `ks` | 12 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah |
-| Kharam Naga 🔒 | `kfw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Kinyarwanda | `rw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Koho | `kpm` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Konda-Dora | `kfc` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Koya | `kff` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Kupang Malay 🔒 | `mkn` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Esther, Jonah |
-| Kutu | `kdc` | 12 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, Psalms, Proverbs |
-| Kuvi | `kxv` | 21 of 39 | 27 of 27 | Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Job, Psalms, Song of Solomon, Jeremiah, Lamentations, Ezekiel |
-| Kwara'ae 🔒 | `kwf` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Kwere | `cwe` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Kʼicheʼ | `quc` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Lame | `bma` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Langi | `lag` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Leelau | `ldk` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Lodhi | `lbm` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Lole 🔒 | `llg` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Loxicha Zapotec | `ztp` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Luguru | `ruf` | 28 of 39 | 27 of 27 | Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi |
-| Lungga | `lga` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Jonah |
-| Luyana | `lyn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Magahi | `mag` | 12 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah |
-| Maithili | `mai` | 12 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah |
-| Makhuwa-Meetto | `mgh` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, Ruth, Jonah |
-| Makonde | `kde` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Malay (individual language) 🔒 | `zlm` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Manipuri | `mni` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Mashi (Zambia) | `mho` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Matengo | `mgv` | 9 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 1 Samuel, 2 Samuel, 1 Kings |
-| Matumbi | `mgw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Mbunga | `mgy` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Melo | `mfx` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Mesqan | `mvz` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Mpoto | `mpa` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 2 Samuel, 1 Kings |
-| Munda | `unx` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Muong | `mtq` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Mutu 🔒 | `tuc` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Psalms, Jonah |
-| Mwera (Chimwera) | `mwe` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Naga Pidgin | `nag` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Nahali | `nlx` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Nali 🔒 | `nss` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Nambya | `nmq` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Natügu 🔒 | `ntu` | 2 of 39 | 27 of 27 | The Old Testament except Ruth, Psalms |
-| Ncane | `ncr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ndamba 🔒 | `ndj` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ndendeule | `dne` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 1 Samuel, 1 Kings |
-| Ndengereko | `ndg` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ndwewe | `nww` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ngindo 🔒 | `nnq` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ngoni (Tanzania) | `xnj` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings |
-| Ngulu | `ngp` | 28 of 39 | 27 of 27 | Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi |
-| Ngungwel | `ngz` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Nii 🔒 | `nii` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Nkangala | `nkn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Noiri | `noi` | 10 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Numana | `nbr` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Ogea 🔒 | `eri` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Oyda | `oyd` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Paama 🔒 | `pma` | 2 of 39 | 27 of 27 | The Old Testament except Ruth, Jonah |
-| Pacoh | `pac` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Palya Bareli | `bpx` | 11 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah |
-| Patep 🔒 | `ptp` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Pengo | `peg` | 8 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel |
-| Pogolo | `poy` | 28 of 39 | 27 of 27 | Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi |
-| Pohnpeian | `pon` | 1 of 39 | 27 of 27 | The Old Testament except Psalms |
-| Powari | `pwr` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel |
-| Pular 🔒 | `fuf` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Qaqet 🔒 | `byx` | 1 of 39 | 27 of 27 | The Old Testament except Ruth |
-| Rakhine | `rki` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Rana Tharu | `thr` | 4 of 39 | 27 of 27 | The Old Testament except Genesis, Ezra, Nehemiah, Daniel |
-| Rawa 🔒 | `rwo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Reli | `rei` | 19 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi |
-| Rohingya | `rhg` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Jonah |
-| Romany | `rmy` | 6 of 39 | 27 of 27 | The Old Testament except Genesis, Joshua, Judges, Ruth, Esther, Jonah |
-| Rotokas 🔒 | `roo` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sa'a 🔒 | `apb` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Saafi-Saafi | `sav` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Jonah |
-| Safwa | `sbk` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sahu | `saj` | 3 of 39 | 27 of 27 | The Old Testament except Leviticus, Deuteronomy, Proverbs |
-| Sakachep | `sch` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Saliba 🔒 | `sbe` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sanskrit | `sa` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sari | `asj` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sholaga | `sle` | 11 of 39 | 27 of 27 | The Old Testament except Exodus, Joshua, Ruth, Esther, Ecclesiastes, Ezekiel, Daniel, Obadiah, Jonah, Micah, Habakkuk |
-| Shoo-Minda-Nye | `bcv` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Siyin Chin | `csy` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Slovak | `sk` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Soli | `sby` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Southeast Ambrym 🔒 | `tvk` | 2 of 39 | 27 of 27 | The Old Testament except Ruth, Jonah |
-| Southeastern Kolami | `nit` | 19 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi |
-| Southern Roglai | `rgs` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Subiya | `sbs` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Sudest 🔒 | `tgo` | 5 of 39 | 27 of 27 | The Old Testament except Genesis, Joshua, Ruth, Amos, Jonah |
-| Tabaru | `tby` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tagakaulo | `klg` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tagin | `tgj` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tai | `taw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Takuu 🔒 | `nho` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tavoyan | `tvn` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Teke-Tyee | `tyx` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tetum 🔒 | `tet` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Tetun Dili 🔒 | `tdt` | 7 of 39 | 27 of 27 | The Old Testament except Genesis, Joshua, Ruth, Psalms, Proverbs, Joel, Jonah |
-| Tifal 🔒 | `tif` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tii 🔒 | `txq` | 1 of 39 | 27 of 27 | The Old Testament except Genesis |
-| Tonga (Zambia) | `toi` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tsaangi | `tsa` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Tuma-Irumu 🔒 | `iou` | 3 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Psalms |
-| Tutsa Naga | `tvt` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Urat 🔒 | `urt` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Vaagri Booli | `vaa` | 7 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ruth, Esther, Obadiah, Jonah, Habakkuk |
-| Vaghri | `vgr` | 19 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi |
-| Vidunda | `vid` | 35 of 39 | 27 of 27 | Jeremiah, Lamentations, Ezekiel, Daniel |
-| Waima 🔒 | `rro` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Wala 🔒 | `lgl` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Waskia 🔒 | `wsk` | 10 of 39 | 27 of 27 | The Old Testament except Genesis, Ruth, Psalms, Proverbs, Joel, Obadiah, Jonah, Nahum, Haggai, Malachi |
-| Western Apache 🔒 | `apw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Western Katu | `kuf` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yaka (Congo) | `iyx` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yansi | `yns` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yao | `yao` | 13 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles |
-| Yau (Morobe Province) 🔒 | `yuw` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yemsa | `jnj` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yiddish | `yi` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Yombe | `yom` | 1 of 39 | 27 of 27 | The Old Testament except Psalms |
-| Zanaki | `zak` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Zaramo | `zaj` | 2 of 39 | 27 of 27 | The Old Testament except Genesis, Exodus |
-| Zia 🔒 | `zia` | 0 of 39 | 27 of 27 | All of the Old Testament |
-| Zinza | `zin` | 0 of 39 | 27 of 27 | All of the Old Testament |
-
-</details>
-
-<details>
-<summary>🧩 New Testament not complete: 159 languages</summary>
-
-| Language | Code | Old Testament | New Testament | Missing |
-|---|---|---|---|---|
-| Abureni | `mgj` | 0 of 39 | 13 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, Ephesians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, Jude |
-| Adara | `kad` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Mark, Acts, Ephesians, Colossians |
-| Adele | `ade` | 9 of 39 | 0 of 27 | The Old Testament except 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther; All of the New Testament |
-| Akukem 🔒 | `spm` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Acts |
-| Ambai | `amk` | 2 of 39 | 0 of 27 | The Old Testament except Genesis, Proverbs; All of the New Testament |
-| Ambala Ayta | `abc` | 0 of 39 | 6 of 27 | All of the Old Testament; The New Testament except Mark, Ephesians, Philippians, Colossians, Titus, Philemon |
-| Aninka | `aqk` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Ansus | `and` | 0 of 39 | 8 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus |
-| Anu-Hkongso Chin | `anl` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Arapaho | `arp` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Aushi | `auh` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, 2 Thessalonians, James |
-| Awabakal | `awk` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Baga Sitemu | `bsp` | 7 of 39 | 8 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Ruth; The New Testament except Matthew, Mark, Luke, Acts, James, 1 John, 2 John, 3 John |
-| Baikeno 🔒 | `bkx` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Bangubangu | `bnx` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Bangwinji | `bsj` | 0 of 39 | 25 of 27 | All of the Old Testament; Mark, James |
-| Basa-Gurmana | `buj` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Beaver | `bea` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Biak | `bhw` | 2 of 39 | 0 of 27 | The Old Testament except Genesis, Proverbs; All of the New Testament |
-| Blagar 🔒 | `beu` | 1 of 39 | 2 of 27 | The Old Testament except Genesis; The New Testament except Mark, Acts |
-| Boga | `bvw` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Acts, 1 Corinthians |
-| Breton | `br` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John |
-| Bu (Bauchi State) | `zbu` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Acts, James |
-| Buli (Indonesia) | `bzq` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke |
-| Buyu | `byi` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Bwile | `bwc` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, 2 Thessalonians, James |
-| Cashibo-Cacataibo | `cbr` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Matthew, 1 Timothy, 2 Timothy, 1 Peter, 2 Peter |
-| Cen | `cen` | 0 of 39 | 25 of 27 | All of the Old Testament; Mark, Luke |
-| Chala | `cll` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, Acts |
-| Chamorro | `ch` | 1 of 39 | 5 of 27 | The Old Testament except Psalms; The New Testament except Matthew, Mark, Luke, John, Acts |
-| Cishingini | `asg` | 31 of 39 | 0 of 27 | 1 Chronicles, Job, Lamentations, Ezekiel, Amos, Micah, Habakkuk, Zechariah; All of the New Testament |
-| Cross River Mbembe | `mfn` | 10 of 39 | 0 of 27 | The Old Testament except Genesis, Exodus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, Hosea; All of the New Testament |
-| Delo | `ntr` | 3 of 39 | 0 of 27 | The Old Testament except Psalms, Proverbs, Isaiah; All of the New Testament |
-| Djinang | `dji` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except 1 John |
-| Doe | `doe` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Mark, John, Romans, 2 Corinthians, Galatians |
-| Dusun Malang | `duq` | 1 of 39 | 1 of 27 | The Old Testament except Jonah; The New Testament except Luke |
-| East Ambae | `omb` | 1 of 39 | 0 of 27 | The Old Testament except Jonah; All of the New Testament |
-| Ekajuk | `eka` | 13 of 39 | 26 of 27 | The Old Testament except Genesis, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 1 Chronicles, Ezra, Nehemiah, Esther, Ecclesiastes; 2 Corinthians |
-| Falam Chin | `cfm` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Acts |
-| Ga'anda | `gqa` | 0 of 39 | 11 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, 1 John, 2 John, 3 John |
-| Gaam | `tbi` | 1 of 39 | 0 of 27 | The Old Testament except Genesis; All of the New Testament |
-| Geji | `gyz` | 0 of 39 | 11 of 27 | All of the Old Testament; The New Testament except Matthew, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, James, 1 John |
-| Gilaki 🔒 | `glk` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except John |
-| Glavda | `glw` | 0 of 39 | 8 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Romans, 1 Corinthians, 2 Corinthians, Galatians, Colossians |
-| Guduf-Gava | `gdf` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Matthew, Mark |
-| Havu | `hav` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Luke, Acts |
-| Holoholo | `hoo` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Luke, 1 Peter |
-| Hruso | `hru` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Luke, Philemon |
-| Hunde | `hke` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Luke, John |
-| Idon | `idc` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John |
-| Jumjum | `jum` | 2 of 39 | 2 of 27 | The Old Testament except Genesis, Jonah; The New Testament except Matthew, Luke |
-| Kaike | `kzq` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon |
-| Kami (Tanzania) | `kcu` | 0 of 39 | 10 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians |
-| Kapin | `tbx` | 0 of 39 | 6 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Revelation |
-| Karon | `krx` | 1 of 39 | 22 of 27 | The Old Testament except Genesis; Mark, 2 Corinthians, 1 Peter, 2 Peter, Jude |
-| Kete | `kcv` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Kim Mun | `mji` | 0 of 39 | 26 of 27 | All of the Old Testament; Revelation |
-| Kimbu | `kiv` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John |
-| Kinga | `zga` | 0 of 39 | 26 of 27 | All of the Old Testament; Titus |
-| Kisi | `kiz` | 0 of 39 | 26 of 27 | All of the Old Testament; 2 Thessalonians |
-| Koda | `cdz` | 0 of 39 | 10 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Corinthians, Galatians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus |
-| Kurama | `krh` | 0 of 39 | 7 of 27 | All of the Old Testament; The New Testament except Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John |
-| Kurti 🔒 | `ktm` | 1 of 39 | 3 of 27 | The Old Testament except Genesis; The New Testament except Mark, Galatians, 1 Timothy |
-| Kuturmi | `khj` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Kuuk Thaayorre | `thd` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Ephesians |
-| Lithuanian | `lt` | 0 of 39 | 20 of 27 | All of the Old Testament; Matthew, Mark, 1 Corinthians, 2 Corinthians, Galatians, Hebrews, Revelation |
-| Lubila | `kcc` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Luna | `luj` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Malinaltepec Me'phaa | `tcf` | 2 of 39 | 26 of 27 | The Old Testament except Genesis, Jonah; Matthew |
-| Marghi South | `mfm` | 0 of 39 | 24 of 27 | All of the Old Testament; Mark, Acts, Romans |
-| Marúbo | `mzr` | 1 of 39 | 2 of 27 | The Old Testament except Genesis; The New Testament except John, James |
-| Mbalanhu | `lnb` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Mbe | `mfo` | 10 of 39 | 0 of 27 | The Old Testament except Genesis, Exodus, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings; All of the New Testament |
-| Mbugu | `mhd` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John |
-| Mbula-Bwazza | `mbu` | 12 of 39 | 26 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings; 1 John |
-| Modole | `mqo` | 0 of 39 | 12 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Philemon |
-| Mom Jango | `ver` | 0 of 39 | 6 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Colossians |
-| Mongo | `lol` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Mori Atas | `mzq` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Morokodo 🔒 | `mgc` | 0 of 39 | 6 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, James, 1 John |
-| Motlav | `mlv` | 0 of 39 | 14 of 27 | All of the Old Testament; Matthew, Luke, John, Romans, 1 Corinthians, 2 Corinthians, Ephesians, Philippians, Colossians, 2 Thessalonians, 1 Timothy, 2 Timothy, Revelation |
-| Mru | `mro` | 39 of 39 | 0 of 27 | All of the New Testament |
-| Mum | `kqa` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Murrinh-Patha 🔒 | `mwf` | 1 of 39 | 7 of 27 | The Old Testament except Jonah; The New Testament except Mark, Luke, 1 Thessalonians, 2 Thessalonians, James, 1 John, Revelation |
-| Mwaghavul | `sur` | 0 of 39 | 18 of 27 | All of the Old Testament; Matthew, Luke, John, Romans, 1 Timothy, 2 Timothy, Philemon, Hebrews, 1 John |
-| Nabi | `mty` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Ndonde Hamba | `njd` | 0 of 39 | 9 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, Galatians, Ephesians |
-| Nend | `anh` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Ngombe (Democratic Republic of Congo) | `ngc` | 2 of 39 | 5 of 27 | The Old Testament except Ruth, Jonah; The New Testament except Matthew, Mark, Luke, John, Acts |
-| Nimoa 🔒 | `nmw` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Matthew, Ephesians |
-| Ntomba | `nto` | 2 of 39 | 1 of 27 | The Old Testament except Ruth, Jonah; The New Testament except Mark |
-| Nukna 🔒 | `klt` | 1 of 39 | 13 of 27 | The Old Testament except Ruth; The New Testament except Mark, Luke, Acts, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon |
-| Nung (Viet Nam) | `nut` | 0 of 39 | 26 of 27 | All of the Old Testament; Revelation |
-| Nyakyusa-Ngonde | `nyy` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except John, Acts |
-| Nyamwezi | `nym` | 4 of 39 | 0 of 27 | The Old Testament except Genesis, Exodus, Leviticus, Ruth; All of the New Testament |
-| Nyanga | `nyj` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Matthew, Luke, John, Colossians |
-| Nyangbo | `nyb` | 1 of 39 | 0 of 27 | The Old Testament except Genesis; All of the New Testament |
-| Nyasa Tonga | `tog` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts |
-| Nyenkha | `neh` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Nzima | `nzi` | 1 of 39 | 4 of 27 | The Old Testament except Psalms; The New Testament except Matthew, Mark, Luke, John |
-| Ombo | `oml` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Padoe | `pdo` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Polci | `plj` | 0 of 39 | 13 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, James, 1 John |
-| Punu | `puu` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Luke, Acts, James |
-| Purum | `pub` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Ringgou 🔒 | `rgu` | 1 of 39 | 26 of 27 | The Old Testament except Genesis; John |
-| Sa | `sax` | 1 of 39 | 0 of 27 | The Old Testament except Jonah; All of the New Testament |
-| Sabu 🔒 | `hvn` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Sagala | `sbm` | 0 of 39 | 10 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians |
-| Sala | `shq` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Matthew, John |
-| Sanga (Nigeria) | `xsn` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Matthew, Luke |
-| Sankaran Maninka | `msc` | 5 of 39 | 25 of 27 | The Old Testament except Genesis, Exodus, Joshua, Ruth, Jonah; Hebrews, Revelation |
-| Santali | `sat` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Luke, Acts |
-| Satawalese | `stw` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John |
-| Sawai | `szw` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke |
-| Selee | `snw` | 19 of 39 | 0 of 27 | The Old Testament except Genesis, Exodus, Deuteronomy, Joshua, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Ecclesiastes, Isaiah, Jeremiah, Ezekiel; All of the New Testament |
-| Sena 🔒 | `seh` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Mark, Luke, 1 John, 2 John, 3 John |
-| Shama-Sambuga | `sqa` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, John, Romans |
-| Shambala | `ksb` | 1 of 39 | 0 of 27 | The Old Testament except Jeremiah; All of the New Testament |
-| Shatt 🔒 | `shj` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Sheshi Kham | `kip` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon |
-| Shwe Palaung | `pll` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Siksiká | `bla` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Siwu | `akp` | 7 of 39 | 0 of 27 | The Old Testament except Deuteronomy, 1 Samuel, 2 Samuel, Nehemiah, Proverbs, Isaiah, Ezekiel; All of the New Testament |
-| Songlai Chin | `csj` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Acts |
-| Songoora | `sod` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Sop 🔒 | `urw` | 1 of 39 | 1 of 27 | The Old Testament except Jonah; The New Testament except Luke |
-| Southern Birifor | `biv` | 1 of 39 | 0 of 27 | The Old Testament except Joshua; All of the New Testament |
-| Southwest Gbaya | `gso` | 4 of 39 | 0 of 27 | The Old Testament except Genesis, Joshua, Esther, Jonah; All of the New Testament |
-| Sudanese Creole Arabic | `pga` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except 1 Timothy, 2 Timothy, Titus, Philemon, James |
-| Sumau | `six` | 0 of 39 | 12 of 27 | All of the Old Testament; The New Testament except Luke, Acts, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, Philemon, 1 John, 2 John, 3 John |
-| Taabwa | `tap` | 12 of 39 | 0 of 27 | The Old Testament except Genesis, Exodus, Ruth, Ezra, Nehemiah, Esther, Proverbs, Hosea, Joel, Amos, Obadiah, Jonah; All of the New Testament |
-| Takwane 🔒 | `tke` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Tarok | `yer` | 12 of 39 | 20 of 27 | The Old Testament except Exodus, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, Ezekiel, Hosea, Amos, Haggai, Zechariah; Matthew, Mark, Luke, John, 2 Peter, 3 John, Revelation |
-| Tase Naga | `nst` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Taupota 🔒 | `tpa` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Mark |
-| Thur | `lth` | 2 of 39 | 18 of 27 | The Old Testament except Genesis, Deuteronomy; Acts, Hebrews, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation |
-| Tichurong | `tcn` | 0 of 39 | 5 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon |
-| Tigre | `tig` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Acts, 1 John, 2 John, 3 John |
-| Totela | `ttl` | 0 of 39 | 4 of 27 | All of the Old Testament; The New Testament except Mark, John, 1 Corinthians, 2 Corinthians |
-| Toto | `txo` | 5 of 39 | 23 of 27 | The Old Testament except Joshua, Judges, Ruth, Esther, Jonah; Romans, Ephesians, Colossians, Hebrews |
-| Tsakhur 🔒 | `tkr` | 7 of 39 | 3 of 27 | The Old Testament except Genesis, Ruth, 1 Samuel, 2 Samuel, Ecclesiastes, Jonah, Malachi; The New Testament except Matthew, John, James |
-| Tsikimba | `kdl` | 5 of 39 | 0 of 27 | The Old Testament except Leviticus, Ruth, Micah, Nahum, Habakkuk; All of the New Testament |
-| Tsishingini | `tsw` | 38 of 39 | 0 of 27 | Proverbs; All of the New Testament |
-| ut-Ma'in | `gel` | 3 of 39 | 9 of 27 | The Old Testament except Genesis, Esther, Jonah; The New Testament except Matthew, Acts, Romans, Galatians, Ephesians, Philippians, 1 Timothy, 2 Timothy, Revelation |
-| Vwanji | `wbi` | 0 of 39 | 26 of 27 | All of the Old Testament; Jude |
-| Waddar | `wbq` | 0 of 39 | 10 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Corinthians, Galatians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus |
-| Waja | `wja` | 0 of 39 | 11 of 27 | All of the Old Testament; The New Testament except Matthew, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Philemon, James, 1 John, 2 John, 3 John |
-| Wamesa | `wad` | 0 of 39 | 8 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus |
-| Wannu | `jub` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Matthew |
-| Western Parbate Kham | `kjl` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Mark, Luke, John |
-| Wolio | `wlo` | 7 of 39 | 24 of 27 | The Old Testament except Genesis, Exodus, Ruth, 1 Samuel, Esther, Psalms, Jonah; 2 Corinthians, Hebrews, Jude |
-| Worrorra | `wro` | 0 of 39 | 2 of 27 | All of the Old Testament; The New Testament except Mark, Luke |
-| Yaka (Democratic Republic of Congo) | `yaf` | 0 of 39 | 22 of 27 | All of the Old Testament; 2 Corinthians, 1 Peter, 2 Peter, Jude, Revelation |
-| Yale | `nce` | 0 of 39 | 6 of 27 | All of the Old Testament; The New Testament except Mark, Luke, Acts, Philippians, 1 Thessalonians, James |
-| Yamap | `ymp` | 0 of 39 | 3 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke |
-| Zande (individual language) | `zne` | 0 of 39 | 1 of 27 | All of the Old Testament; The New Testament except Luke |
-| Zigula | `ziw` | 36 of 39 | 4 of 27 | Isaiah, Jeremiah, Ezekiel; The New Testament except Philemon, 2 John, 3 John, Jude |
-| Zul | `zlu` | 0 of 39 | 13 of 27 | All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, James, 1 John |
-
-</details>
-
-<details>
-<summary>✏️ Only an AI draft: 25 languages</summary>
-
-Aimaq (`aiq`), Algerian Arabic (`arq`), Baharna Arabic (`abv`), Banjar (`bjn`), Betawi (`bew`), Bhojpuri (`bho`), Brunei Malay (`kxd`), Chittagonian (`ctg`), Extremaduran (`ext`), Hadrami Arabic (`ayh`), Hijazi Arabic (`acw`), Jambi Malay (`jax`), Kurmanji Kurdish (`kmr`), Levantine Arabic (`apc`), Najdi Arabic (`ars`), Neapolitan (`nap`), Omani Arabic (`acx`), Sa'idi Arabic (`aec`), Sanaani Arabic (`ayn`), Saraiki (`skr`), Sicilian (`scn`), Southern Luri (`luz`), Sudanese Arabic (`apd`), Ta'izzi-Adeni Arabic (`acq`), Western Punjabi (`pnb`)
-
-</details>
-
-<details>
-<summary>✅ Whole Bible: 117 languages</summary>
-
-Acholi (`ach`), Akuapem Twi (`ak`), Ancient Greek (`grc`), Arabic (`ar`), Armenian (`hy`), Aruamu (`msy`), Asante Twi (`tw`), Assamese (`as`), Basque (`eu`), Bedamuni (`beo`), Bengali (`bn`), Bhadrawahi (`bhd`), Bislama (`bi`), Burmese (`my`), Carpathian Romani (`rmc`), Cebuano (`ceb`), Chhattisgarhi (`hne`), Chichewa (`ny`), Chinese (Simplified) (`zh`), Chinese (Traditional) (`zh-hant`), Church Slavonic (`cu`), Chuukese (`chk`), Czech (`cs`), Dadibi (`mps`), Danish (`da`), Dawuro (`dwr`), Ditammari (`tbz`), Dutch (`nl`), English (`en`), Esperanto (`eo`), Ewe (`ee`), Finnish (`fi`), French (`fr`), Gamo (`gmv`), Gedeo (`drs`), German (`de`), Gofa (`gof`), Greek (`el`), Gujarati (`gu`), Guji Oromo (`gax`), Haitian Creole (`ht`), Haryanvi (`bgc`), Hausa (`ha`), Hawaiian (`haw`), Hebrew (`he`), Hiligaynon (`hil`), Hindi (`hi`), Hungarian (`hu`), Ibibio (`ibb`), Igbo (`ig`), Ilocano (`ilo`), Indonesian (`id`), Irish (`ga`), Italian (`it`), Japanese (`ja`), Kamano-Kafe (`kbq`), Kannada (`kn`), Kapingamarangi (`kpg`), Khumi Chin (`cek`), Kikuyu (`ki`), Kirundi (`rn`), Kituba (`mkw`), Kosraean (`kos`), Kulvi (Outer Seraji) (`kfx`), Kurdish (Sorani) (`ckb`), Lao (`lo`), Latin (`la`), Latvian (`lv`), Lingala (`ln`), Luganda (`lg`), Luo (`luo`), Maale (`mdy`), Mahasu Pahari (`bfz`), Malagasy (`mg`), Malayalam (`ml`), Marathi (`mr`), Mashi (`shr`), Matupi Chin (`hlt`), Mzieme Naga (`nme`), Ndebele (`nd`), Nepali (`ne`), Norwegian (`nb`), Norwegian Nynorsk (`nn`), Odia (`or`), Oromo (`om`), Persian (`fa`), Polish (`pl`), Portuguese (`pt`), Punjabi (`pa`), Romanian (`ro`), Roviana (`rug`), Runyankore-Rukiga (`nyn`), Russian (`ru`), Serbian (`sr`), Shona (`sn`), Slovenian (`sl`), Spanish (`es`), Swahili (`sw`), Swedish (`sv`), Tagalog (`tl`), Tamil (`ta`), Tandroy (`tdx`), Telugu (`te`), Thado Chin (`tcz`), Thai (`th`), Thaiphum Chin (`cth`), Tongan (`to`), Tswana (`tn`), Turkish (`tr`), Ukrainian (`uk`), Urdu (`ur`), Uyghur (`ug`), Vietnamese (`vi`), Xhosa (`xh`), Yalunka (`yal`), Yapese (`yap`), Yoruba (`yo`)
-
-</details>
-
-🔒 means that every Bible we have in that language has a licence that allows no changes, so it can be shared but not corrected or completed.
+| Language | Old Testament | New Testament | Missing |
+|:--|:--|:--|:--|
+| **Abureni** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-13.svg" width="150" height="12" alt="13 of 27">&nbsp;13/27 | <details><summary>53 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, Ephesians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, Jude</details> |
+| **Achi** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Acholi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Adangme** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Psalms</details> |
+| **Adara** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Mark, Acts, Ephesians, Colossians</details> |
+| **Adele** | <img src="bars/old-9.svg" width="150" height="12" alt="9 of 39">&nbsp;9/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>57 books</summary>The Old Testament except 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther; All of the New Testament</details> |
+| **Ahirani** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Aimaq** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Akebu** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Akuapem Twi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Akukem** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Acts</details> |
+| **Alaba-K’abeena** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Alago** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Algerian Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Alumu-Tesu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Amarasi** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Ambai** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>64 books</summary>The Old Testament except Genesis, Proverbs; All of the New Testament</details> |
+| **Ambala Ayta** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-6.svg" width="150" height="12" alt="6 of 27">&nbsp;6/27 | <details><summary>60 books</summary>All of the Old Testament; The New Testament except Mark, Ephesians, Philippians, Colossians, Titus, Philemon</details> |
+| **Amo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ancient Greek** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Aninka** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Ansus** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-8.svg" width="150" height="12" alt="8 of 27">&nbsp;8/27 | <details><summary>58 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus</details> |
+| **Anu-Hkongso Chin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Apali** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>37 books</summary>The Old Testament except Genesis, Exodus</details> |
+| **Arabic** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Arapaho** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Armenian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Aromanian** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Arosi** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Aruamu** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Asante Twi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Assamese** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Aushi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, 2 Thessalonians, James</details> |
+| **Awabakal** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Baeggu** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Baga Sitemu** | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-8.svg" width="150" height="12" alt="8 of 27">&nbsp;8/27 | <details><summary>51 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Ruth; The New Testament except Matthew, Mark, Luke, Acts, James, 1 John, 2 John, 3 John</details> |
+| **Baharna Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Baikeno** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Baiso** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Balkan Romani** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Ruth, Esther</details> |
+| **Bambam** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Bamunka** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Banda-Bambari** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bangubangu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Bangwinji** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-25.svg" width="150" height="12" alt="25 of 27">&nbsp;25/27 | <details><summary>41 books</summary>All of the Old Testament; Mark, James</details> |
+| **Banjar** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Basa-Gurmana** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Basque** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Beaver** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Bedamuni** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Beja** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bekwel** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Benamanga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bengali** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Betawi** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Bhadrawahi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Bhattiyali** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bhilali** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel</details> |
+| **Bhojpuri** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Bhunjia** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel</details> |
+| **Biak** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>64 books</summary>The Old Testament except Genesis, Proverbs; All of the New Testament</details> |
+| **Bimin** 🔒 | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Ruth, Jonah</details> |
+| **Bislama** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Blagar** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>63 books</summary>The Old Testament except Genesis; The New Testament except Mark, Acts</details> |
+| **Bodo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bodo Parja** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Boga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Acts, 1 Corinthians</details> |
+| **Bondei** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Borei** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Boro (Ethiopia)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Breton** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John</details> |
+| **Brunei Malay** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Bu (Bauchi State)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Acts, James</details> |
+| **Bu (Kaduna State)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bughotu** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Bugun** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Buli (Indonesia)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke</details> |
+| **Burmese** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Buyu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Bwile** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, 2 Thessalonians, James</details> |
+| **Carpathian Romani** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Cashibo-Cacataibo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Matthew, 1 Timothy, 2 Timothy, 1 Peter, 2 Peter</details> |
+| **Ca̱hungwa̱rya̱** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Cebuano** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Cen** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-25.svg" width="150" height="12" alt="25 of 27">&nbsp;25/27 | <details><summary>41 books</summary>All of the Old Testament; Mark, Luke</details> |
+| **Chala** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, Acts</details> |
+| **Chamorro** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>60 books</summary>The Old Testament except Psalms; The New Testament except Matthew, Mark, Luke, John, Acts</details> |
+| **Chhattisgarhi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Chichewa** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Chinese (Simplified)** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Chinese (Traditional)** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Chittagonian** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Chrau** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Chung** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Chungmboko** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Church Slavonic** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Chuukese** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Cishingini** | <img src="bars/old-31.svg" width="150" height="12" alt="31 of 39">&nbsp;31/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>35 books</summary>1 Chronicles, Job, Lamentations, Ezekiel, Amos, Micah, Habakkuk, Zechariah; All of the New Testament</details> |
+| **Coptic** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Croatian** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Cross River Mbembe** | <img src="bars/old-10.svg" width="150" height="12" alt="10 of 39">&nbsp;10/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>56 books</summary>The Old Testament except Genesis, Exodus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, Hosea; All of the New Testament</details> |
+| **Cua** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Czech** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Daai Chin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Dadibi** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Dangaura Tharu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Danish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Dano** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Danu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Dawuro** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Dela-Oenale** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Delo** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>63 books</summary>The Old Testament except Psalms, Proverbs, Isaiah; All of the New Testament</details> |
+| **Desiya** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Dhanki** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Dhao** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Dieri** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ditammari** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Djinang** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except 1 John</details> |
+| **Doe** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Mark, John, Romans, 2 Corinthians, Galatians</details> |
+| **Dombe** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Dongxiang** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Doondo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Doromu-Koki** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Ruth</details> |
+| **Dusun Malang** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>64 books</summary>The Old Testament except Jonah; The New Testament except Luke</details> |
+| **Dutch** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Dũya** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **East Ambae** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Jonah; All of the New Testament</details> |
+| **Eastern Mnong** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Efik** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ekajuk** | <img src="bars/old-13.svg" width="150" height="12" alt="13 of 39">&nbsp;13/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>27 books</summary>The Old Testament except Genesis, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 1 Chronicles, Ezra, Nehemiah, Esther, Ecclesiastes; 2 Corinthians</details> |
+| **Eloyi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **English** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Esperanto** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Estonian** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Etulo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ewe** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Extremaduran** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Falam Chin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Acts</details> |
+| **Fataleka** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Finnish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Folopa** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **French** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ga'anda** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-11.svg" width="150" height="12" alt="11 of 27">&nbsp;11/27 | <details><summary>55 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, 1 John, 2 John, 3 John</details> |
+| **Gaam** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Genesis; All of the New Testament</details> |
+| **Galela** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gamit** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gamo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Gapapaiwa** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Gata'** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Gayil** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gbagyi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gedeo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Geji** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-11.svg" width="150" height="12" alt="11 of 27">&nbsp;11/27 | <details><summary>55 books</summary>All of the Old Testament; The New Testament except Matthew, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, James, 1 John</details> |
+| **German** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ghanongga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gilaki** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except John</details> |
+| **Glavda** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-8.svg" width="150" height="12" alt="8 of 27">&nbsp;8/27 | <details><summary>58 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Romans, 1 Corinthians, 2 Corinthians, Galatians, Colossians</details> |
+| **Gofa** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Gourmanchéma** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gowlan** | <img src="bars/old-10.svg" width="150" height="12" alt="10 of 39">&nbsp;10/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>29 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Gowli** | <img src="bars/old-5.svg" width="150" height="12" alt="5 of 39">&nbsp;5/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>34 books</summary>The Old Testament except Ruth, Amos, Obadiah, Jonah, Habakkuk</details> |
+| **Greek** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Guduf-Gava** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Matthew, Mark</details> |
+| **Gujarati** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Guji Oromo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Gwahatike** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Gwandara** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Hadrami Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Haitian Creole** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Halbi** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel</details> |
+| **Haryanvi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Hausa** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Havu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Luke, Acts</details> |
+| **Hawaiian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Hebrew** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Helong** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Hijazi Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Hiligaynon** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Hindi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Holiya** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Holoholo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Luke, 1 Peter</details> |
+| **Hre** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Exodus, Leviticus</details> |
+| **Hruso** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Luke, Philemon</details> |
+| **Hunde** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Luke, John</details> |
+| **Hungarian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Hwana** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ibibio** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Icelandic** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Psalms</details> |
+| **Idon** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John</details> |
+| **Igbo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ikizu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ilocano** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Indonesian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Irish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Isanzu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Italian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Jambi Malay** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Janji** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Japanese** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Jumjum** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>62 books</summary>The Old Testament except Genesis, Jonah; The New Testament except Matthew, Luke</details> |
+| **Juray** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Kaike** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon</details> |
+| **Kalanga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Kamano-Kafe** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kami (Tanzania)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-10.svg" width="150" height="12" alt="10 of 27">&nbsp;10/27 | <details><summary>56 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians</details> |
+| **Kannada** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kapin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-6.svg" width="150" height="12" alt="6 of 27">&nbsp;6/27 | <details><summary>60 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Revelation</details> |
+| **Kapingamarangi** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kara (Tanzania)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Karon** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-22.svg" width="150" height="12" alt="22 of 27">&nbsp;22/27 | <details><summary>43 books</summary>The Old Testament except Genesis; Mark, 2 Corinthians, 1 Peter, 2 Peter, Jude</details> |
+| **Kashmiri** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah</details> |
+| **Kete** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Kharam Naga** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Khumi Chin** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kikuyu** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kim Mun** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>40 books</summary>All of the Old Testament; Revelation</details> |
+| **Kimbu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John</details> |
+| **Kinga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>40 books</summary>All of the Old Testament; Titus</details> |
+| **Kinyarwanda** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Kirundi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kisi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>40 books</summary>All of the Old Testament; 2 Thessalonians</details> |
+| **Kituba** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Koda** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-10.svg" width="150" height="12" alt="10 of 27">&nbsp;10/27 | <details><summary>56 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Corinthians, Galatians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus</details> |
+| **Koho** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Konda-Dora** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Kosraean** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Koya** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Kulvi (Outer Seraji)** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kupang Malay** 🔒 | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ruth, Esther, Jonah</details> |
+| **Kurama** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-7.svg" width="150" height="12" alt="7 of 27">&nbsp;7/27 | <details><summary>59 books</summary>All of the Old Testament; The New Testament except Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John</details> |
+| **Kurdish (Sorani)** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Kurmanji Kurdish** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Kurti** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>62 books</summary>The Old Testament except Genesis; The New Testament except Mark, Galatians, 1 Timothy</details> |
+| **Kutu** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, Psalms, Proverbs</details> |
+| **Kuturmi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Kuuk Thaayorre** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Ephesians</details> |
+| **Kuvi** | <img src="bars/old-21.svg" width="150" height="12" alt="21 of 39">&nbsp;21/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>18 books</summary>Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Job, Psalms, Song of Solomon, Jeremiah, Lamentations, Ezekiel</details> |
+| **Kwara'ae** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Kwere** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Kʼicheʼ** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Lame** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Langi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Lao** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Latin** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Latvian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Leelau** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Levantine Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Lingala** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Lithuanian** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-20.svg" width="150" height="12" alt="20 of 27">&nbsp;20/27 | <details><summary>46 books</summary>All of the Old Testament; Matthew, Mark, 1 Corinthians, 2 Corinthians, Galatians, Hebrews, Revelation</details> |
+| **Lodhi** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Lole** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Loxicha Zapotec** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Lubila** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Luganda** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Luguru** | <img src="bars/old-28.svg" width="150" height="12" alt="28 of 39">&nbsp;28/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>11 books</summary>Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Luna** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Lungga** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Ruth, Jonah</details> |
+| **Luo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Luyana** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Maale** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Magahi** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah</details> |
+| **Mahasu Pahari** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Maithili** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah</details> |
+| **Makhuwa-Meetto** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, Ruth, Jonah</details> |
+| **Makonde** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Malagasy** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Malay (individual language)** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Malayalam** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Malinaltepec Me'phaa** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>38 books</summary>The Old Testament except Genesis, Jonah; Matthew</details> |
+| **Manipuri** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Marathi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Marghi South** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-24.svg" width="150" height="12" alt="24 of 27">&nbsp;24/27 | <details><summary>42 books</summary>All of the Old Testament; Mark, Acts, Romans</details> |
+| **Marúbo** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>63 books</summary>The Old Testament except Genesis; The New Testament except John, James</details> |
+| **Mashi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Mashi (Zambia)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Matengo** | <img src="bars/old-9.svg" width="150" height="12" alt="9 of 39">&nbsp;9/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>30 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 1 Samuel, 2 Samuel, 1 Kings</details> |
+| **Matumbi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Matupi Chin** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Mbalanhu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Mbe** | <img src="bars/old-10.svg" width="150" height="12" alt="10 of 39">&nbsp;10/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>56 books</summary>The Old Testament except Genesis, Exodus, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings; All of the New Testament</details> |
+| **Mbugu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John</details> |
+| **Mbula-Bwazza** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings; 1 John</details> |
+| **Mbunga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Melo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Mesqan** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Modole** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-12.svg" width="150" height="12" alt="12 of 27">&nbsp;12/27 | <details><summary>54 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Philemon</details> |
+| **Mom Jango** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-6.svg" width="150" height="12" alt="6 of 27">&nbsp;6/27 | <details><summary>60 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Colossians</details> |
+| **Mongo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Mori Atas** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Morokodo** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-6.svg" width="150" height="12" alt="6 of 27">&nbsp;6/27 | <details><summary>60 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, James, 1 John</details> |
+| **Motlav** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-14.svg" width="150" height="12" alt="14 of 27">&nbsp;14/27 | <details><summary>52 books</summary>All of the Old Testament; Matthew, Luke, John, Romans, 1 Corinthians, 2 Corinthians, Ephesians, Philippians, Colossians, 2 Thessalonians, 1 Timothy, 2 Timothy, Revelation</details> |
+| **Mpoto** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 2 Samuel, 1 Kings</details> |
+| **Mru** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>27 books</summary>All of the New Testament</details> |
+| **Mum** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Munda** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Muong** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Murrinh-Patha** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-7.svg" width="150" height="12" alt="7 of 27">&nbsp;7/27 | <details><summary>58 books</summary>The Old Testament except Jonah; The New Testament except Mark, Luke, 1 Thessalonians, 2 Thessalonians, James, 1 John, Revelation</details> |
+| **Mutu** 🔒 | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ruth, Psalms, Jonah</details> |
+| **Mwaghavul** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-18.svg" width="150" height="12" alt="18 of 27">&nbsp;18/27 | <details><summary>48 books</summary>All of the Old Testament; Matthew, Luke, John, Romans, 1 Timothy, 2 Timothy, Philemon, Hebrews, 1 John</details> |
+| **Mwera (Chimwera)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Mzieme Naga** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Nabi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Naga Pidgin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Nahali** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Najdi Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Nali** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Nambya** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Natügu** 🔒 | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>37 books</summary>The Old Testament except Ruth, Psalms</details> |
+| **Ncane** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ndamba** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ndebele** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ndendeule** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 1 Samuel, 1 Kings</details> |
+| **Ndengereko** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ndonde Hamba** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-9.svg" width="150" height="12" alt="9 of 27">&nbsp;9/27 | <details><summary>57 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, Galatians, Ephesians</details> |
+| **Ndwewe** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Neapolitan** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Nend** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Nepali** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ngindo** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ngombe (Democratic Republic of Congo)** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>59 books</summary>The Old Testament except Ruth, Jonah; The New Testament except Matthew, Mark, Luke, John, Acts</details> |
+| **Ngoni (Tanzania)** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings</details> |
+| **Ngulu** | <img src="bars/old-28.svg" width="150" height="12" alt="28 of 39">&nbsp;28/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>11 books</summary>Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Ngungwel** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Nii** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Nimoa** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Matthew, Ephesians</details> |
+| **Nkangala** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Noiri** | <img src="bars/old-10.svg" width="150" height="12" alt="10 of 39">&nbsp;10/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>29 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Norwegian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Norwegian Nynorsk** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ntomba** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>63 books</summary>The Old Testament except Ruth, Jonah; The New Testament except Mark</details> |
+| **Nukna** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-13.svg" width="150" height="12" alt="13 of 27">&nbsp;13/27 | <details><summary>52 books</summary>The Old Testament except Ruth; The New Testament except Mark, Luke, Acts, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon</details> |
+| **Numana** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Nung (Viet Nam)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>40 books</summary>All of the Old Testament; Revelation</details> |
+| **Nyakyusa-Ngonde** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except John, Acts</details> |
+| **Nyamwezi** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>62 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Ruth; All of the New Testament</details> |
+| **Nyanga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Matthew, Luke, John, Colossians</details> |
+| **Nyangbo** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Genesis; All of the New Testament</details> |
+| **Nyasa Tonga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts</details> |
+| **Nyenkha** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Nzima** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>61 books</summary>The Old Testament except Psalms; The New Testament except Matthew, Mark, Luke, John</details> |
+| **Odia** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ogea** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Omani Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Ombo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Oromo** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Oyda** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Paama** 🔒 | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>37 books</summary>The Old Testament except Ruth, Jonah</details> |
+| **Pacoh** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Padoe** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Palya Bareli** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
+| **Patep** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Pengo** | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39">&nbsp;8/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Proverbs, Ecclesiastes, Isaiah, Daniel</details> |
+| **Persian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Pogolo** | <img src="bars/old-28.svg" width="150" height="12" alt="28 of 39">&nbsp;28/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>11 books</summary>Isaiah, Jeremiah, Ezekiel, Hosea, Obadiah, Micah, Nahum, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Pohnpeian** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Psalms</details> |
+| **Polci** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-13.svg" width="150" height="12" alt="13 of 27">&nbsp;13/27 | <details><summary>53 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, James, 1 John</details> |
+| **Polish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Portuguese** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Powari** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ecclesiastes, Song of Solomon, Daniel</details> |
+| **Pular** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Punjabi** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Punu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Luke, Acts, James</details> |
+| **Purum** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Qaqet** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Ruth</details> |
+| **Rakhine** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Rana Tharu** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Ezra, Nehemiah, Daniel</details> |
+| **Rawa** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Reli** | <img src="bars/old-19.svg" width="150" height="12" alt="19 of 39">&nbsp;19/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>20 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Ringgou** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>39 books</summary>The Old Testament except Genesis; John</details> |
+| **Rohingya** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Ruth, Jonah</details> |
+| **Romanian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Romany** | <img src="bars/old-6.svg" width="150" height="12" alt="6 of 39">&nbsp;6/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>33 books</summary>The Old Testament except Genesis, Joshua, Judges, Ruth, Esther, Jonah</details> |
+| **Rotokas** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Roviana** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Runyankore-Rukiga** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Russian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Sa** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Jonah; All of the New Testament</details> |
+| **Sa'a** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Sa'idi Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Saafi-Saafi** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Exodus, Jonah</details> |
+| **Sabu** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Safwa** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Sagala** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-10.svg" width="150" height="12" alt="10 of 27">&nbsp;10/27 | <details><summary>56 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians</details> |
+| **Sahu** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Leviticus, Deuteronomy, Proverbs</details> |
+| **Sakachep** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Sala** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Matthew, John</details> |
+| **Saliba** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Sanaani Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Sanga (Nigeria)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Matthew, Luke</details> |
+| **Sankaran Maninka** | <img src="bars/old-5.svg" width="150" height="12" alt="5 of 39">&nbsp;5/39 | <img src="bars/new-25.svg" width="150" height="12" alt="25 of 27">&nbsp;25/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Exodus, Joshua, Ruth, Jonah; Hebrews, Revelation</details> |
+| **Sanskrit** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Santali** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Luke, Acts</details> |
+| **Saraiki** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Sari** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Satawalese** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John</details> |
+| **Sawai** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke</details> |
+| **Selee** | <img src="bars/old-19.svg" width="150" height="12" alt="19 of 39">&nbsp;19/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>47 books</summary>The Old Testament except Genesis, Exodus, Deuteronomy, Joshua, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Ecclesiastes, Isaiah, Jeremiah, Ezekiel; All of the New Testament</details> |
+| **Sena** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Mark, Luke, 1 John, 2 John, 3 John</details> |
+| **Serbian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Shama-Sambuga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, John, Romans</details> |
+| **Shambala** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Jeremiah; All of the New Testament</details> |
+| **Shatt** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Sheshi Kham** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon</details> |
+| **Sholaga** | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39">&nbsp;11/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>28 books</summary>The Old Testament except Exodus, Joshua, Ruth, Esther, Ecclesiastes, Ezekiel, Daniel, Obadiah, Jonah, Micah, Habakkuk</details> |
+| **Shona** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Shoo-Minda-Nye** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Shwe Palaung** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Sicilian** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Siksiká** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Siwu** | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>59 books</summary>The Old Testament except Deuteronomy, 1 Samuel, 2 Samuel, Nehemiah, Proverbs, Isaiah, Ezekiel; All of the New Testament</details> |
+| **Siyin Chin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Slovak** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Slovenian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Soli** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Songlai Chin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Acts</details> |
+| **Songoora** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Sop** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>64 books</summary>The Old Testament except Jonah; The New Testament except Luke</details> |
+| **Southeast Ambrym** 🔒 | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>37 books</summary>The Old Testament except Ruth, Jonah</details> |
+| **Southeastern Kolami** | <img src="bars/old-19.svg" width="150" height="12" alt="19 of 39">&nbsp;19/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>20 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Southern Birifor** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>65 books</summary>The Old Testament except Joshua; All of the New Testament</details> |
+| **Southern Luri** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Southern Roglai** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Southwest Gbaya** | <img src="bars/old-4.svg" width="150" height="12" alt="4 of 39">&nbsp;4/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>62 books</summary>The Old Testament except Genesis, Joshua, Esther, Jonah; All of the New Testament</details> |
+| **Spanish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Subiya** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Sudanese Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Sudanese Creole Arabic** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except 1 Timothy, 2 Timothy, Titus, Philemon, James</details> |
+| **Sudest** 🔒 | <img src="bars/old-5.svg" width="150" height="12" alt="5 of 39">&nbsp;5/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>34 books</summary>The Old Testament except Genesis, Joshua, Ruth, Amos, Jonah</details> |
+| **Sumau** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-12.svg" width="150" height="12" alt="12 of 27">&nbsp;12/27 | <details><summary>54 books</summary>All of the Old Testament; The New Testament except Luke, Acts, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, Philemon, 1 John, 2 John, 3 John</details> |
+| **Swahili** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Swedish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Ta'izzi-Adeni Arabic** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Taabwa** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>54 books</summary>The Old Testament except Genesis, Exodus, Ruth, Ezra, Nehemiah, Esther, Proverbs, Hosea, Joel, Amos, Obadiah, Jonah; All of the New Testament</details> |
+| **Tabaru** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tagakaulo** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tagalog** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tagin** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tai** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Takuu** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Takwane** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Tamil** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tandroy** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tarok** | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39">&nbsp;12/39 | <img src="bars/new-20.svg" width="150" height="12" alt="20 of 27">&nbsp;20/27 | <details><summary>34 books</summary>The Old Testament except Exodus, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, Ezekiel, Hosea, Amos, Haggai, Zechariah; Matthew, Mark, Luke, John, 2 Peter, 3 John, Revelation</details> |
+| **Tase Naga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Taupota** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Mark</details> |
+| **Tavoyan** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Teke-Tyee** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Telugu** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tetum** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Tetun Dili** 🔒 | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>32 books</summary>The Old Testament except Genesis, Joshua, Ruth, Psalms, Proverbs, Joel, Jonah</details> |
+| **Thado Chin** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Thai** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Thaiphum Chin** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Thur** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-18.svg" width="150" height="12" alt="18 of 27">&nbsp;18/27 | <details><summary>46 books</summary>The Old Testament except Genesis, Deuteronomy; Acts, Hebrews, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation</details> |
+| **Tichurong** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-5.svg" width="150" height="12" alt="5 of 27">&nbsp;5/27 | <details><summary>61 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John, Acts, Philemon</details> |
+| **Tifal** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tigre** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Acts, 1 John, 2 John, 3 John</details> |
+| **Tii** 🔒 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
+| **Tonga (Zambia)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tongan** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Totela** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>62 books</summary>All of the Old Testament; The New Testament except Mark, John, 1 Corinthians, 2 Corinthians</details> |
+| **Toto** | <img src="bars/old-5.svg" width="150" height="12" alt="5 of 39">&nbsp;5/39 | <img src="bars/new-23.svg" width="150" height="12" alt="23 of 27">&nbsp;23/27 | <details><summary>38 books</summary>The Old Testament except Joshua, Judges, Ruth, Esther, Jonah; Romans, Ephesians, Colossians, Hebrews</details> |
+| **Tsaangi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Tsakhur** 🔒 | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>56 books</summary>The Old Testament except Genesis, Ruth, 1 Samuel, 2 Samuel, Ecclesiastes, Jonah, Malachi; The New Testament except Matthew, John, James</details> |
+| **Tsikimba** | <img src="bars/old-5.svg" width="150" height="12" alt="5 of 39">&nbsp;5/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>61 books</summary>The Old Testament except Leviticus, Ruth, Micah, Nahum, Habakkuk; All of the New Testament</details> |
+| **Tsishingini** | <img src="bars/old-38.svg" width="150" height="12" alt="38 of 39">&nbsp;38/39 | <img src="bars/new-0.svg" width="150" height="12" alt="0 of 27">&nbsp;0/27 | <details><summary>28 books</summary>Proverbs; All of the New Testament</details> |
+| **Tswana** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tuma-Irumu** 🔒 | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>36 books</summary>The Old Testament except Genesis, Ruth, Psalms</details> |
+| **Turkish** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Tutsa Naga** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Ukrainian** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Urat** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Urdu** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **ut-Ma'in** | <img src="bars/old-3.svg" width="150" height="12" alt="3 of 39">&nbsp;3/39 | <img src="bars/new-9.svg" width="150" height="12" alt="9 of 27">&nbsp;9/27 | <details><summary>54 books</summary>The Old Testament except Genesis, Esther, Jonah; The New Testament except Matthew, Acts, Romans, Galatians, Ephesians, Philippians, 1 Timothy, 2 Timothy, Revelation</details> |
+| **Uyghur** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Vaagri Booli** | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>32 books</summary>The Old Testament except Genesis, Exodus, Ruth, Esther, Obadiah, Jonah, Habakkuk</details> |
+| **Vaghri** | <img src="bars/old-19.svg" width="150" height="12" alt="19 of 39">&nbsp;19/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>20 books</summary>The Old Testament except Genesis, Exodus, Ezra, Nehemiah, Esther, Isaiah, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi</details> |
+| **Vidunda** | <img src="bars/old-35.svg" width="150" height="12" alt="35 of 39">&nbsp;35/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>4 books</summary>Jeremiah, Lamentations, Ezekiel, Daniel</details> |
+| **Vietnamese** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Vwanji** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27">&nbsp;26/27 | <details><summary>40 books</summary>All of the Old Testament; Jude</details> |
+| **Waddar** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-10.svg" width="150" height="12" alt="10 of 27">&nbsp;10/27 | <details><summary>56 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Corinthians, Galatians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus</details> |
+| **Waima** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Waja** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-11.svg" width="150" height="12" alt="11 of 27">&nbsp;11/27 | <details><summary>55 books</summary>All of the Old Testament; The New Testament except Matthew, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Philemon, James, 1 John, 2 John, 3 John</details> |
+| **Wala** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Wamesa** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-8.svg" width="150" height="12" alt="8 of 27">&nbsp;8/27 | <details><summary>58 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus</details> |
+| **Wannu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Matthew</details> |
+| **Waskia** 🔒 | <img src="bars/old-10.svg" width="150" height="12" alt="10 of 39">&nbsp;10/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>29 books</summary>The Old Testament except Genesis, Ruth, Psalms, Proverbs, Joel, Obadiah, Jonah, Nahum, Haggai, Malachi</details> |
+| **Western Apache** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Western Katu** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Western Parbate Kham** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Mark, Luke, John</details> |
+| **Western Punjabi** | <img src="bars/draft-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/draft-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✏️ AI draft |
+| **Wolio** | <img src="bars/old-7.svg" width="150" height="12" alt="7 of 39">&nbsp;7/39 | <img src="bars/new-24.svg" width="150" height="12" alt="24 of 27">&nbsp;24/27 | <details><summary>35 books</summary>The Old Testament except Genesis, Exodus, Ruth, 1 Samuel, Esther, Psalms, Jonah; 2 Corinthians, Hebrews, Jude</details> |
+| **Worrorra** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-2.svg" width="150" height="12" alt="2 of 27">&nbsp;2/27 | <details><summary>64 books</summary>All of the Old Testament; The New Testament except Mark, Luke</details> |
+| **Xhosa** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Yaka (Congo)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Yaka (Democratic Republic of Congo)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-22.svg" width="150" height="12" alt="22 of 27">&nbsp;22/27 | <details><summary>44 books</summary>All of the Old Testament; 2 Corinthians, 1 Peter, 2 Peter, Jude, Revelation</details> |
+| **Yale** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-6.svg" width="150" height="12" alt="6 of 27">&nbsp;6/27 | <details><summary>60 books</summary>All of the Old Testament; The New Testament except Mark, Luke, Acts, Philippians, 1 Thessalonians, James</details> |
+| **Yalunka** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Yamap** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27">&nbsp;3/27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke</details> |
+| **Yansi** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Yao** | <img src="bars/old-13.svg" width="150" height="12" alt="13 of 39">&nbsp;13/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>26 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles</details> |
+| **Yapese** 🔒 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Yau (Morobe Province)** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Yemsa** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Yiddish** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Yombe** | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39">&nbsp;1/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>38 books</summary>The Old Testament except Psalms</details> |
+| **Yoruba** | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39">&nbsp;39/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | ✅ |
+| **Zanaki** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Zande (individual language)** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27">&nbsp;1/27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
+| **Zaramo** | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39">&nbsp;2/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>37 books</summary>The Old Testament except Genesis, Exodus</details> |
+| **Zia** 🔒 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Zigula** | <img src="bars/old-36.svg" width="150" height="12" alt="36 of 39">&nbsp;36/39 | <img src="bars/new-4.svg" width="150" height="12" alt="4 of 27">&nbsp;4/27 | <details><summary>26 books</summary>Isaiah, Jeremiah, Ezekiel; The New Testament except Philemon, 2 John, 3 John, Jude</details> |
+| **Zinza** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27">&nbsp;27/27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Zul** | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39">&nbsp;0/39 | <img src="bars/new-13.svg" width="150" height="12" alt="13 of 27">&nbsp;13/27 | <details><summary>53 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, James, 1 John</details> |
 
 [`tracker.csv`](tracker.csv) has the same information book by book, one column for each of the 66 books, for sorting and filtering.
 <!-- TRACKER END -->
