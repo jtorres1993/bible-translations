@@ -1,4 +1,5 @@
-"""Write the tracker of what is missing: the part of README.md between the tracker marks, tracker.csv and BIBLES.md.
+"""Write the tracker of what is missing: the part of README.md between the tracker marks, tracker.csv, BIBLES.md and
+the progress bars in bars/.
 
 Everything comes from catalog.csv. A book counts as present when at least one Bible in the language has it.
 
@@ -52,49 +53,52 @@ def part(ids, have, title):
     return f"The {title} except " + ", ".join(NAME[i] for i in kept)
 
 
+def bar(kind, n, total):
+    """a progress bar as a picture, because a README on GitHub cannot draw one; the number stands under it"""
+    return f'<img src="bars/{kind}-{n}.svg" width="150" height="12" alt="{n} of {total}"><br>{n} of {total}'
+
+
+def svg(colour, n, total):
+    fill = f'<rect width="{max(12, round(150 * n / total))}" height="12" rx="6" fill="{colour}"/>' if n else ""
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="150" height="12" viewBox="0 0 150 12">'
+            f'<rect width="150" height="12" rx="6" fill="#8b949e" fill-opacity=".28"/>{fill}</svg>\n')
+
+
+def bars():
+    """every bar there can be: Old Testament, New Testament, and the two for AI drafts"""
+    out = {f"bars/old-{n}.svg": svg("#3b7dd8", n, 39) for n in range(40)}
+    out.update({f"bars/new-{n}.svg": svg("#2f8f83", n, 27) for n in range(28)})
+    out["bars/draft-39.svg"] = out["bars/draft-27.svg"] = svg("#d4a72c", 1, 1)
+    return out
+
+
 def table(langs):
-    out = ["| Language | Code | Old Testament | New Testament | Missing |", "|---|---|---|---|---|"]
+    out = ["| Language | Old Testament | New Testament | Missing |", "|:--|:--|:--|:--|"]
     for x in langs:
         o, n = (sum(i in x["have"] for i in ids) for ids in (OLD, NEW))
+        draft = x["kinds"] == {"AI-made"}
         missing = "; ".join(filter(None, (part(OLD, x["have"], "Old Testament"), part(NEW, x["have"], "New Testament"))))
+        gone = 66 - len(x["have"])
+        note = (f"<details><summary>{gone} book{'s' * (gone > 1)}</summary>{missing}</details>" if gone
+                else "✏️ AI draft" if draft else "✅")
         mark = " 🔒" if x["kinds"] == {"Unchanged"} else ""
-        out.append(f"| {x['name']}{mark} | `{x['code']}` | {o} of 39 | {n} of 27 | {missing} |")
+        out.append(f"| **{x['name']}**{mark} | {bar('draft' if draft else 'old', o, 39)} | {bar('draft' if draft else 'new', n, 27)} | {note} |")
     return "\n".join(out)
-
-
-def fold(title, body):
-    return f"<details>\n<summary>{title}</summary>\n\n{body}\n\n</details>"
 
 
 def tracker(rows):
     langs = languages(rows)
     whole = [x for x in langs if len(x["have"]) == 66]
     drafts = [x for x in whole if x["kinds"] == {"AI-made"}]
-    done = [x for x in whole if x not in drafts]
     rest = [x for x in langs if x not in whole]
     testament = [x for x in rest if set(NEW) <= x["have"]]
-    parts = [x for x in rest if x not in testament]
     books = sum(66 - len(x["have"]) for x in rest)
     return f"""{START}
-| Where a language stands | Languages |
-|---|---|
-| ✅ Whole Bible, published | {len(done)} |
-| ✏️ Whole Bible, but only as an AI draft that needs a native speaker | {len(drafts)} |
-| 📖 New Testament complete, Old Testament missing or incomplete | {len(testament)} |
-| 🧩 New Testament not complete | {len(parts)} |
-| **All languages here** | **{len(langs)}** |
+**{len(langs)} languages** · {len(whole) - len(drafts)} with a whole published Bible · {len(drafts)} with a whole Bible only as an AI draft · {len(testament)} more with the whole New Testament · **{books:,} books still missing**
 
-**{books:,} books are still missing** in the {len(rest)} languages without a whole Bible here. Open a list to see which.
+✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a native speaker &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
-{fold(f"📖 New Testament complete, Old Testament missing or incomplete: {len(testament)} languages", table(testament))}
-
-{fold(f"🧩 New Testament not complete: {len(parts)} languages", table(parts))}
-
-{fold(f"✏️ Only an AI draft: {len(drafts)} languages", ", ".join(f"{x['name']} (`{x['code']}`)" for x in drafts))}
-
-{fold(f"✅ Whole Bible: {len(done)} languages", ", ".join(f"{x['name']} (`{x['code']}`)" for x in done))}
-
-🔒 means that every Bible we have in that language has a licence that allows no changes, so it can be shared but not corrected or completed.
+{table(langs)}
 
 [`tracker.csv`](tracker.csv) has the same information book by book, one column for each of the 66 books, for sorting and filtering.
 {END}"""
@@ -140,7 +144,7 @@ def files():
     with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
         readme = f.read()
     a, b = readme.index(START), readme.index(END) + len(END)
-    return {"README.md": readme[:a] + tracker(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows)}
+    return {"README.md": readme[:a] + tracker(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars()}
 
 
 def stale():
@@ -157,7 +161,8 @@ if __name__ == "__main__":
         old = stale()
         print("out of date: " + ", ".join(old) if old else "up to date")
         sys.exit(bool(old))
+    os.makedirs(os.path.join(ROOT, "bars"), exist_ok=True)
     for name, text in files().items():
         with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="") as f:
             f.write(text)
-        print("wrote", name)
+    print("wrote README.md, tracker.csv, BIBLES.md and bars/")
