@@ -1,6 +1,10 @@
 # Bible translations
 
-Free Bibles in 514 languages, in one place, for anyone to use and build on, and a [tracker](#tracker-what-is-missing) of the books each language still lacks. Every Bible here is marked as made by AI or already published:
+A [tracker](#tracker-what-is-missing) of all the Bibles that are currently free to use and share, language by language, with the Bibles themselves. It covers 514 languages so far and shows which books each one still lacks.
+
+**Thank you to the [Free Use Bible API](https://bible.helloao.org) by [AO Lab](https://github.com/HelloAOLab/bible-api).** Most of the Bibles here came through their free, open collection. They have not reviewed or endorsed this project.
+
+Every Bible here is marked as made by AI or already published:
 
 | | Folder | What it is |
 |---|---|---|
@@ -624,6 +628,8 @@ The scripts in `sources/` are published as they were used. They expect a working
 ## Licence and credits
 
 **The existing Bibles** each have their own licence, shown in [`BIBLES.md`](BIBLES.md) and `catalog.csv`. The licence below does not apply to them.
+
+**Where they came from:** most of the existing Bibles were collected through the [Free Use Bible API](https://bible.helloao.org) by AO Lab ([source code](https://github.com/HelloAOLab/bible-api)) and through [eBible.org](https://ebible.org). The rights to each text stay with its publisher or translator.
 
 **Everything else**, including the AI-made drafts, word lists and scripts, is under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). You may use, change and share it, also commercially, if you credit the sources, say what you changed, and share your version under the same licence.
 
