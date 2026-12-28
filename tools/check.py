@@ -1,7 +1,9 @@
 """Check the Bibles.
 
 AI-made: 66 books and 31,102 verses, none empty, and the USFM files agree.
-Existing: 66 books, marked as existing, with a licence and a credit, and listed in catalog.csv with the right counts.
+Existing: marked as existing, with a licence and a credit, whole chapters, and listed in catalog.csv with the right books and counts.
+Unchanged: readable, a no-changes licence, and the books catalog.csv says.
+The tracker in README.md, tracker.csv and BIBLES.md agree with catalog.csv.
 
 usage: python3 tools/check.py
 """
@@ -10,6 +12,8 @@ import json
 import os
 import re
 import sys
+
+import tracker
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -58,11 +62,29 @@ def main():
             seen.add(path)
             total, joined, empty = count(data)
             row = listed.get(path, {})
-            ok = (len(data["books"]) == 66 and data["type"] == "existing" and data["license"] and data["credit"]
+            have = {tracker.NAME[b] for b in tracker.IDS if b not in row.get("missing_books", "").split()}
+            # a Bible in King James numbering has every chapter and verse place, filled or null
+            shaped = data["numbering"] != "King James" or all([len(c) for c in v] == shape[b] for b, v in data["books"].items())
+            ok = (set(data["books"]) == have and have and shaped and data["type"] == "existing" and data["license"] and data["credit"]
                   and row.get("type") == "Existing" and row.get("license") == data["license"]
+                  and row.get("missing_verses") == str(len(data.get("missing_verses", [])))
                   and row.get("verses") == str(total - joined - empty) and "ND" not in data["license"])
             bad += not ok
             print("existing", code, name[:-5], "ok" if ok else "PROBLEM", total - joined - empty, "verses with text")
+    for code in sorted(os.listdir(os.path.join(ROOT, "unchanged"))):
+        for name in sorted(os.listdir(os.path.join(ROOT, "unchanged", code))):
+            path = f"unchanged/{code}/{name}"
+            data = load(path)
+            seen.add(path)
+            row = listed.get(path, {})
+            have = {b for b in tracker.IDS if b not in row.get("missing_books", "").split()}
+            ok = (row.get("type") == "Unchanged" and "ND" in row.get("license", "") and row.get("credit")
+                  and data["translation"]["license"]["derivatives"] == "not-allowed" and have <= {b["id"] for b in data["books"]})
+            bad += not ok
+            print("unchanged", code, name[:-5], "ok" if ok else "PROBLEM", len(have), "books")
+    for name in tracker.stale():
+        bad += 1
+        print("PROBLEM out of date, run tools/tracker.py:", name)
     for path in sorted(set(listed) - seen):
         bad += 1
         print("PROBLEM listed in catalog.csv but missing:", path)

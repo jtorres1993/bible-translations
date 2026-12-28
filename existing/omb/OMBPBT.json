@@ -1,0 +1,93 @@
+{
+"id": "OMBPBT",
+"code": "omb",
+"language": "East Ambae",
+"name": "Waratau Siaga Tatuei mo Vilegi",
+"year": "2022",
+"type": "existing",
+"status": "Existing published Bible, not made by this project and not made with AI by this project",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"credit": "© 2022 Pioneer Bible Translators · eBible.org · CC BY-SA 4.0",
+"changes": "Put into King James verse numbering; headings and notes left out",
+"numbering": "King James",
+"source": "https://bible.helloao.org (Free Use Bible API), omb_pbt",
+"books_left_out": [
+"Genesis",
+"Deuteronomy",
+"Joshua",
+"Judges",
+"1 Samuel",
+"2 Samuel",
+"1 Kings",
+"2 Kings",
+"Ezra",
+"Psalms",
+"Proverbs",
+"Isaiah",
+"Jeremiah",
+"Daniel"
+],
+"missing_verses": [],
+"joined": [],
+"books": {
+"Jonah": [
+[
+"A leo noi Huqe mo veve lawe Jona netui Amitai mweragi.",
+"“Go vano siseri lo vanue renge lawua Niniva, go toretore lawera huri a nora doridori esi mo hamai lolo nagogu.”",
+"Maraga i Jona mo toa deni Huqe huri vena vano lo vanue Tasis. Mo hivo vine Soba mo haqe na anga mo vano huri na wawahao hi vage. Mo voli na turegine vunu mo kalo lo anga mo toa mo vano Tasis vagahao deni Huqe.",
+"Nge i Huqe mo hora na langi huire talolo tahi mo vai na tahi mo maragaraga mo asi lawuagi, ngere lo anga ram lado vena a anga vin mweduru.",
+"A bosiguru lo anga ram matagu lawuagi ngere gagategalegi ram tataro lawe na nora huqe ve na buluire, me ngere ram tuli na lakolako dena anga talolo tahi huri ve a anga na mamarae. I Jona lo taro hi u mesuri hivo lo buloi anga u meturu geluve.",
+"I toga lo vohe mo haqea move, “?Ei huri havai gom maturu mwere ngaha? Maraga, go tataro lawe na nom huqe bataha vin bului ginde dain mese dono.”",
+"Siu a bosiguru lo anga ram veve lawera gagategalegi vena, “Nen vumai, da tuli na taisi da higesie huri ve hine mo vuragi na vui tatuana leheno.” Ram tuli na taisi mo soi lui Jona.",
+"Siu ram huie, “?Go veve lawe gamai huri ve a gineu lehe mo vai dam romasi a bugui hine? ?Gu vei na havagi? ?Gom vomai logo me a tanomu logo? ?Gom vomai dena duvi hava tangaloi?”",
+"Jona mo duvi move, “Neu a Hibru me neu nam tataro lawe Huqe i Huqe lolo taetae, nge u vei na tahi mena tano mamaha.”",
+"Mo vaire ram matagu liu me i ngere ram huie, “?Gu vei na havagi?” Siu ram ilo huri ve nge mo toa dena Huqe, huri nge u veve sere lawera tomue beno.",
+"Navo ram lalawua vohogi me ngere ram huie, “?Gamai gai vei wuraha lawego hurivena a langi na hivo me a tahi na tamwata?”",
+"Me nge mo veve lawera vena, “Nen wali eu me nem tuli eu hivo lolo tahi. Mwerehi vin veie na tahi vin mesuri ba neu nau iloe huri vena neu nau veie tau navo ramo lawoa ram saugi gimiu.”",
+"Me ngere ram hue mo hage varea lo vanue, nge maraga hatie rai vei telai ba a tahi mo asi mo vagevage.",
+"Me ngere ram ware lawe Huqe ram veve vena, “Huqe go mese siregi gamai gam mate lo tanoi tangaloi lehe, nigo goin mese vai na daine mo vuragi na bugumei. Nge Huqe go vei hava gineu hi gu tarani.”",
+"Me ngere ram wali Jona sueulu ram tulie tahivo ta lolo tahi me a tahi mo taqao.",
+"Ngere ram matagu, ramo matagu liu garagara siu ngere ram lai bulara kankarue, ram hogohogo lawe na Huqe me ram vai na nora waratau sao huri ve rai tabana nona.",
+"Siserigi hi i Huqe mo vai na ige lawua mo dono Jona, siu i Jona u toga lolo taqangi ige a bongi gaitolu."
+],
+[
+"Lolo ige i Jona mo tataro lawe na Huqe nona Huqe Mauri.",
+"Me mo veve vena, “Neu nau ware mena nongu romasi lawua lawe na Huqe, me nge mo duvi na dilogu laweau tavohe nam toga lolo tanoi mateana. Neu nau ware huri na buluiana, me nge mo duvi na nongu ngarana.",
+"Me i nigo gu tuli eu ta lolo tahi bue, talolo buloi tehi, me a wai halehale mo dalieu doluegi siu a nomu navo ram tawogawoga ram gagaliu eu.",
+"Siu nam veve vena, ‘Neu rau tuli eu nau vano dena nagomu mena matamu, nge nain leo taligu ta lolo Sara Gogona.’",
+"Tahi buegi mo dali eu mo dadari lo mwagoro gu a tahi mo dali eu mena lumusi mo vauhi deli na qatungu.",
+"Lolo vui vusi neu nau hivo vuine, a ureure u wiribibi eu vagituei, nge nigo nogu Huqe Mauri gu ragasi eu nam hage aulu dena walu.",
+"Nogu mwasoana mo wiriwiri namo lado haqego Huqe, me a nongu tataro mo avu lawego lolo nomu Sara Gogona.",
+"Ngere hi ramo ladohogo lure tagaro vurogi rau tudori dena vaigarea noi Huqe.",
+"Nge i neu nain bugogogi na ahi vevegarea lawego, neu nain hure boniboni lawego. Mwere nau waratau, ve nain veie vin garea. Huqe, nge u vagamwasoi eu.”",
+"Me i Huqe mo hora na ige, mo luegi Jona talo ute mamaha."
+],
+[
+"Siu a leo noi Huqe mo vumai lawe Jona vaga tuegi, mo veve vena,",
+"“Go maraga go vano lo vanue renge lawoa Niniva. Siu goin toregi na nongu leo ngehinge neu nain vevea lawego.”",
+"Me i Jona mo maraga mo vano Niniva mwerehi i Huqe u horae. Niniva a vanue renge lawoa nge mo lai na rani gaitolu dam dige ginie.",
+"Me i Jona mo tavuigi mo dige mo vano lo togagi venue hinge mo lai na rani gategale. Ngeie mo toretore mo veve vena, “Niniva vin veiana vohogi lolo rani ngavulugaivesi.”",
+"Siu tangaloi ngere tau Niniva ramo ladohogo lui Huqe Mauri. Ngere ram toregi na valiveli. Me ram luqegi na luqe bagi, mo tavuigi lo tangaloi lalawoa mo dadari meire hinge rau biti.",
+"Me tavohe a leo mo bulusi na ratahigi lawoa tau Niniva, me ngeie mo labe aulu dena herena. Mo lai vohogi na luqana denie, me ngeie mo luqegi na luqe masuesue, me mo toga lolo qie.",
+"Me ngeie mo tau na nona leo mo vano turuturu na Niniva vena, “A leo lehe mo vumai dena ratahigi me a nona tangaloi lalawoa, Vena a tangaloi mena kankarue a bulugi mena sibsib ngere rain mese gagani. Ngere rain mese gagani, ngere rain mese gani duvu me ngere rain mese inu wai.",
+"Siu ngeie mena kankarue ramo luqegi na lumqe masuesue. Rain ware hage lawe Huqe Mauri mena huire, ngere tangaloi gagategalegi rain tudori dena turegire ngere hinge rau esi, mwere na gilugilu, me a vai gagarasigi tangaloi gena dorire rau siaga.",
+"?Hine mo ilo? Vena vin tudori vin hahagavi me vin lado dori dena nona lologagasi, siu huri ginde dain mese mate.”",
+"Huqe Mauri mo lehire vena rau lado mavagi nie me a doridorire u veie ramo tudori dena nora turegi rau esi me mo hagavire ngeie mo hahagavi huri na leo hinge u vevea lawera, siu ngeie he vaie tea."
+],
+[
+"Nge i Jona hateve u havuhevu me nge mo mero.",
+"Nge mo tataro lawe Huqe, “?O Huqe nge ngaha hi nau vevea tavohe namo tino tau lo tanongu? Giniehi neu nau veie tomue vena nain toa nain vano Tasis. Huri nau ilo huri vena nigo a Huqe Mauri gu vaigarea lawe na nomu tavului vuro, me gu hahagavi, gom mero rorongo, nge a nom vaigarea u lawua liu, siu nigo goi vei lei vena goi dori na domimu vena goi mese arahi na tangaloi.",
+"Siu Huqe, gon lai vohogi na nongu mwasoana deni eu, u garea huri vena nan mate denie hi ve nain toga mwaso.”",
+"Siu, i Huqe mo veve vena, “?U garea huri vena goin mero?”",
+"Jona mo mwalua me mo toga lo ute suvohi na matenaho mo kalo dena vanue renge. Ngeie mo vai na nona siusiu, me mo toga lolo vavagi me mo leo huri vena havagi vin veiana lawe na vanue renge.",
+"Me i Huqe Gogona mo veve vena, nain rivu na kasrael siu vin meuri vin hage lo ului Jona vin mamalu goro na qwatune, ngeie na mese romasi, nge na rongareagi na kasrael hi mena havusie.",
+"Nge i Huqe Mauri u hora na nuve lolo robongi a nuve hinge u geni na kasrael hi mo goru.",
+"Siu tavohe a matenaho mo kalo, i Huqe Mauri mo hora na langi mwamwavi mo vumai lo matenaho kalo, mo aho talo qatui Jona vava a nago dodo mo vaie. Me ngeie mo hui Huqe Mauri, huri na nona mwasoana vena ngeie na mate, “U garea denie hinge ve nan toga mwaso.”",
+"Siu i Huqe Mauri mo veve lawe Jona vena, “?U garea huri vena nigo goin mero huri na kasrael hi?” Me ngeie mo veve vena, “Io, u garea ve neu nan mate.”",
+"I Huqe mo veve, “Nigo gom romasi huri na kasrael hinge nigo hateve gu veie vena mauri na lawoa. Nge u meuri lolo bongi siu mo mate lolo bongi.",
+"?Siu neu nain mese romasi huri na vanue lawoa Niniva ngehi? A tangaloigi rau sao liue na teri vatugi vudolue avigi ngavulu geirue. I ngere rau haroe huri ve a limara matue ngehi logo, a mawiri ngehi logo. Siu a kankarue u sao vage.”"
+]
+]
+}
+}
