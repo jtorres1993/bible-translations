@@ -19,7 +19,7 @@ Every Bible here is marked as made by AI or already published:
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-**571 languages** · 123 with a whole published Bible · 29 with a whole Bible only thanks to an AI draft · 244 more with the whole New Testament · **19,086 books still missing**
+**571 languages** · 123 with a whole published Bible · 29 with a whole Bible only thanks to an AI draft · 244 more with the whole New Testament · **19,083 books still missing**
 
 ✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
@@ -27,7 +27,7 @@ Every Bible here is marked as made by AI or already published:
 
 | | Language | Speakers | Books missing |
 |--:|:--|--:|:--|
-| 1 | Kinyarwanda | 12 million | 32 of the Old Testament |
+| 1 | Kinyarwanda | 12 million | 29 of the Old Testament |
 | 2 | Tajik | 11 million | 39 of the Old Testament, 26 of the New Testament |
 | 3 | Santali | 7.8 million | 39 of the Old Testament, 25 of the New Testament |
 | 4 | Slovak | 6.8 million | 16 of the Old Testament |
@@ -299,7 +299,7 @@ Every Bible here is marked as made by AI or already published:
 | **Kim Mun** | 370,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27"><br>26 of 27 | <details><summary>40 books</summary>All of the Old Testament; Revelation</details> |
 | **Kimbu** | 63,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-3.svg" width="150" height="12" alt="3 of 27"><br>3 of 27 | <details><summary>63 books</summary>All of the Old Testament; The New Testament except Matthew, Mark, John</details> |
 | **Kinga** | 220,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27"><br>26 of 27 | <details><summary>40 books</summary>All of the Old Testament; Titus</details> |
-| **Kinyarwanda** | 12 million | <img src="bars/draft-old-7.svg" width="150" height="12" alt="7 of 39"><br>7 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>32 books</summary>The Old Testament except Obadiah, Jonah, Nahum, Habakkuk, Zephaniah, Haggai, Malachi</details>✏️ AI draft, 7 books, not reviewed yet |
+| **Kinyarwanda** | 12 million | <img src="bars/draft-old-10.svg" width="150" height="12" alt="10 of 39"><br>10 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>29 books</summary>The Old Testament except Ruth, Joel, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Malachi</details>✏️ AI draft, 10 books, not reviewed yet |
 | **Kirundi** | 8.6 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Kisi** | 11,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27"><br>26 of 27 | <details><summary>40 books</summary>All of the Old Testament; 2 Thessalonians</details> |
 | **Kituba** | 1.9 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
@@ -640,7 +640,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-The first 25 drafts have all 66 books (31,102 verses, King James numbering). The next five hold only the books that no free published Bible in the language has. The last two drafts cover 23 Old Testament books in Slovak and seven in Kinyarwanda.
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The next five hold only the books that no free published Bible in the language has. The last two drafts cover 23 Old Testament books in Slovak and 10 in Kinyarwanda.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -675,7 +675,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
 | [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
 | [Slovak](ai-made/sk/sk.json) | `sk` | Started: Genesis to Song of Solomon and Jonah, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
-| [Kinyarwanda](ai-made/rw/rw.json) | `rw` | Obadiah, Jonah, Nahum, Habakkuk, Zephaniah, Haggai and Malachi, translated verse by verse from the English Berean Standard Bible | Needs review by a Kinyarwanda speaker |
+| [Kinyarwanda](ai-made/rw/rw.json) | `rw` | Ruth, Joel, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai and Malachi, translated verse by verse from the English Berean Standard Bible | Needs review by a Kinyarwanda speaker |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
@@ -771,7 +771,7 @@ The drafts were converted from these texts:
 - **Alkitab Terjemahan Sederhana Indonesia**, 3rd edition (`zlm`, 20 books): © 2021 Yayasan Alkitab BahasaKita (Albata), eBible.org, CC BY-SA 4.0
 - **Malay Bible**, Klinkert 1879 (`zlm`, 19 books): public domain
 - **Berean Standard Bible** (`lt`, `sk`, translated from the English, with the King James Version for verses it leaves out and for comparison): public domain
-- **Berean Standard Bible** (`rw`, Obadiah, Jonah, Nahum, Habakkuk, Zephaniah, Haggai and Malachi translated from English): public domain
+- **Berean Standard Bible** (`rw`, Ruth, Joel, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai and Malachi translated from English): public domain
 - **Persian Old Version**, 1895 (`aiq`, `luz`): public domain
 
 The numbers in `speakers.csv` keep the terms of their sources: Unicode CLDR ([Unicode License](https://github.com/unicode-org/cldr-json/blob/main/LICENSE), © Unicode, Inc.), ASJP (CC BY 4.0, rounded by us), and a few figures from Joshua Project (data provided by [Joshua Project](https://joshuaproject.net)) and Wikipedia.
