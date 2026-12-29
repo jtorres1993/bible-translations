@@ -8,7 +8,7 @@ Every Bible here is marked as made by AI or already published:
 
 | | Folder | What it is |
 |---|---|---|
-| **AI-made** | [`ai-made/`](ai-made) | 25 new drafts that AI wrote or converted. **No native speaker has checked them.** |
+| **AI-made** | [`ai-made/`](ai-made) | 28 new drafts that AI wrote or converted. **No native speaker has checked them.** |
 | **Existing** | [`existing/`](existing) | 775 published Bibles, Testaments and single books in 470 languages that were already free to share. This project only collected them and put them in one format. |
 | **Existing, unchanged** | [`unchanged/`](unchanged) | 87 more in 85 languages whose licence allows no changes, kept exactly as they came. |
 
@@ -19,39 +19,39 @@ Every Bible here is marked as made by AI or already published:
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-**571 languages** · 123 with a whole published Bible · 25 with a whole Bible only as an AI draft · 247 more with the whole New Testament · **19,244 books still missing**
+**571 languages** · 123 with a whole published Bible · 28 with a whole Bible only thanks to an AI draft · 244 more with the whole New Testament · **19,151 books still missing**
 
-✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
+✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
 ### Most spoken languages with books missing
 
 | | Language | Speakers | Books missing |
 |--:|:--|--:|:--|
-| 1 | Malay (individual language) | 26 million | 39 of the Old Testament |
-| 2 | Maithili | 20 million | 27 of the Old Testament |
-| 3 | Magahi | 17 million | 27 of the Old Testament |
-| 4 | Kinyarwanda | 12 million | 39 of the Old Testament |
-| 5 | Tajik | 11 million | 39 of the Old Testament, 26 of the New Testament |
-| 6 | Santali | 7.8 million | 39 of the Old Testament, 25 of the New Testament |
-| 7 | Slovak | 6.8 million | 39 of the Old Testament |
-| 8 | Kashmiri | 6 million | 27 of the Old Testament |
-| 9 | Pular | 4.9 million | 39 of the Old Testament |
-| 10 | Yao | 3.9 million | 26 of the Old Testament |
-| 11 | Rakhine | 3.1 million | 39 of the Old Testament |
-| 12 | Beja | 2.7 million | 39 of the Old Testament |
-| 13 | Lithuanian | 2.4 million | 39 of the Old Testament, 7 of the New Testament |
-| 14 | Tonga (Zambia) | 2.3 million | 39 of the Old Testament |
-| 15 | Nyamwezi | 2.2 million | 35 of the Old Testament, 27 of the New Testament |
-| 16 | Bodo | 2 million | 39 of the Old Testament |
-| 17 | Ahirani | 1.9 million | 28 of the Old Testament |
-| 18 | Rohingya | 1.9 million | 36 of the Old Testament |
-| 19 | Mongo | 1.8 million | 39 of the Old Testament, 25 of the New Testament |
-| 20 | Makonde | 1.7 million | 38 of the Old Testament |
-| 21 | Ngombe (Democratic Republic of Congo) | 1.7 million | 37 of the Old Testament, 22 of the New Testament |
-| 22 | Nyakyusa-Ngonde | 1.7 million | 39 of the Old Testament, 25 of the New Testament |
-| 23 | Gilaki | 1.6 million | 39 of the Old Testament, 26 of the New Testament |
-| 24 | Kʼicheʼ | 1.6 million | 39 of the Old Testament |
-| 25 | Manipuri | 1.6 million | 39 of the Old Testament |
+| 1 | Kinyarwanda | 12 million | 39 of the Old Testament |
+| 2 | Tajik | 11 million | 39 of the Old Testament, 26 of the New Testament |
+| 3 | Santali | 7.8 million | 39 of the Old Testament, 25 of the New Testament |
+| 4 | Slovak | 6.8 million | 39 of the Old Testament |
+| 5 | Kashmiri | 6 million | 27 of the Old Testament |
+| 6 | Pular | 4.9 million | 39 of the Old Testament |
+| 7 | Yao | 3.9 million | 26 of the Old Testament |
+| 8 | Rakhine | 3.1 million | 39 of the Old Testament |
+| 9 | Beja | 2.7 million | 39 of the Old Testament |
+| 10 | Lithuanian | 2.4 million | 39 of the Old Testament, 7 of the New Testament |
+| 11 | Tonga (Zambia) | 2.3 million | 39 of the Old Testament |
+| 12 | Nyamwezi | 2.2 million | 35 of the Old Testament, 27 of the New Testament |
+| 13 | Bodo | 2 million | 39 of the Old Testament |
+| 14 | Ahirani | 1.9 million | 28 of the Old Testament |
+| 15 | Rohingya | 1.9 million | 36 of the Old Testament |
+| 16 | Mongo | 1.8 million | 39 of the Old Testament, 25 of the New Testament |
+| 17 | Makonde | 1.7 million | 38 of the Old Testament |
+| 18 | Ngombe (Democratic Republic of Congo) | 1.7 million | 37 of the Old Testament, 22 of the New Testament |
+| 19 | Nyakyusa-Ngonde | 1.7 million | 39 of the Old Testament, 25 of the New Testament |
+| 20 | Gilaki | 1.6 million | 39 of the Old Testament, 26 of the New Testament |
+| 21 | Kʼicheʼ | 1.6 million | 39 of the Old Testament |
+| 22 | Manipuri | 1.6 million | 39 of the Old Testament |
+| 23 | Zande (individual language) | 1.6 million | 39 of the Old Testament, 26 of the New Testament |
+| 24 | Gourmanchéma | 1.5 million | 39 of the Old Testament |
+| 25 | Makhuwa-Meetto | 1.5 million | 31 of the Old Testament |
 
 ### Every language
 
@@ -351,13 +351,13 @@ Every Bible here is marked as made by AI or already published:
 | **Luo** | 5.7 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Luyana** | 2,900 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Maale** | 95,000 | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
-| **Magahi** | 17 million | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39"><br>12 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah</details> |
+| **Magahi** | 17 million | <img src="bars/mix-old-12-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✏️ AI draft, 27 books, not reviewed yet |
 | **Mahasu Pahari** | 1 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
-| **Maithili** | 20 million | <img src="bars/old-12.svg" width="150" height="12" alt="12 of 39"><br>12 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>27 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, Ezra, Nehemiah, Esther, Jonah</details> |
+| **Maithili** | 20 million | <img src="bars/mix-old-12-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✏️ AI draft, 27 books, not reviewed yet |
 | **Makhuwa-Meetto** | 1.5 million | <img src="bars/old-8.svg" width="150" height="12" alt="8 of 39"><br>8 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>31 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, Ruth, Jonah</details> |
 | **Makonde** | 1.7 million | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39"><br>1 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
 | **Malagasy** | 27 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
-| **Malay (individual language)** 🔒 | 26 million | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
+| **Malay** | 26 million | <img src="bars/draft-old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✏️ AI draft, 39 books, not reviewed yet |
 | **Malayalam** | 46 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Malinaltepec Me'phaa** | 38,000 | <img src="bars/old-2.svg" width="150" height="12" alt="2 of 39"><br>2 of 39 | <img src="bars/new-26.svg" width="150" height="12" alt="26 of 27"><br>26 of 27 | <details><summary>38 books</summary>The Old Testament except Genesis, Jonah; Matthew</details> |
 | **Mamboru** | 10,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
@@ -640,7 +640,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-Each of these drafts has all 66 books (31,102 verses, King James numbering).
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The last three hold only the Old Testament books that no free published Bible in the language has.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -669,6 +669,9 @@ Each of these drafts has all 66 books (31,102 verses, King James numbering).
 | [Aimaq (Afghanistan)](ai-made/aiq/aiq.json) | `aiq` | Converted from the Persian Bible of 1895 | Weak: everyday grammar, but many bookish Persian words |
 | [Southern Luri (Iran)](ai-made/luz/luz.json) | `luz` | Converted from the Persian Bible of 1895 | Weak: many Persian words, and the spelling and verb forms need a speaker |
 | [Chittagonian](ai-made/ctg/ctg.json) | `ctg` | Converted from the Bengali IRV | Weakest: much of it is still standard Bengali |
+| [Maithili (India, Nepal)](ai-made/mai/mai.json) | `mai` | 27 Old Testament books, converted from the Hindi IRV with words learned from the published Maithili books | Good in the passages sampled, some Hindi wording and wrong verb endings remain |
+| [Magahi (India)](ai-made/mag/mag.json) | `mag` | 27 Old Testament books, converted from the Hindi IRV with words learned from the published Magahi books | Good in the passages sampled, some Hindi wording and wrong verb endings remain |
+| [Malay](ai-made/zlm/zlm.json) | `zlm` | 39 Old Testament books: 20 converted from a modern Indonesian Bible, 19 from the old Malay Bible | The 20 read well but freely, as their source does. The 19 (Numbers, Chronicles, Job, Psalms, Song of Solomon, Jeremiah to Haggai except Jonah) keep an old-fashioned style |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
@@ -753,13 +756,15 @@ The scripts in `sources/` are published as they were used. They expect a working
 
 The drafts were converted from these texts:
 
-- **Hindi IRV** (`bho`): © 2017-2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
+- **Hindi IRV** (`bho`, `mai`, `mag`): © 2017-2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Punjabi IRV** (`pnb`, `skr`): © 2017, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Bengali IRV** (`ctg`): © 2018, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Van Dyck Arabic Bible**, 1865 (`apd`, `apc`, `arq`, `aec`, `ayn`, `acq`, `acw`, `ayh`, `acx`, `abv`, `ars`): public domain
 - **Reina-Valera**, 1909 (`ext`): public domain
 - **La Riveduta**, 1927 (`nap`, `scn`): public domain
 - **Malay Bible**, Klinkert 1879 and Bode 1938 (`jax`, `kxd`, `bew`, `bjn`): public domain
+- **Alkitab Terjemahan Sederhana Indonesia**, 3rd edition (`zlm`, 20 books): © 2021 Yayasan Alkitab BahasaKita (Albata), eBible.org, CC BY-SA 4.0
+- **Malay Bible**, Klinkert 1879 (`zlm`, 19 books): public domain
 - **Persian Old Version**, 1895 (`aiq`, `luz`): public domain
 
 The numbers in `speakers.csv` keep the terms of their sources: Unicode CLDR ([Unicode License](https://github.com/unicode-org/cldr-json/blob/main/LICENSE), © Unicode, Inc.), ASJP (CC BY 4.0, rounded by us), and a few figures from Joshua Project (data provided by [Joshua Project](https://joshuaproject.net)) and Wikipedia.

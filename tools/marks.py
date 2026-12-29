@@ -263,7 +263,23 @@ def tidy(data):
             return (-1, 0, 0)
         m = re.fullmatch(r"(.+?)(?: (\d+)(?::(\d+))?)?", key)
         return (order[m[1]], int(m[2] or 0), int(m[3] or 0))
-    data["marks"] = dict(sorted(data["marks"].items(), key=lambda x: place(x[0])))
+    marks = dict(sorted(data["marks"].items(), key=lambda x: place(x[0])))
+    # when every verse of a book has the same mark, one line for the book says it; the same for the whole file
+    everything = []
+    for book, chapters in data["books"].items():
+        spots = [f"{book} {c}:{v}" for c, verses in enumerate(chapters, 1) for v, t in enumerate(verses, 1) if t]
+        own = [marks.get(k) for k in spots]
+        if spots and own[0] and own[0].get("reviewed") == "no" and all(m == own[0] for m in own):
+            for k in [k for k in marks if k.startswith(book + " ")]:
+                del marks[k]
+            marks[book] = own[0]
+        everything.append(marks.get(book))
+    if everything and everything[0] and all(m == everything[0] for m in everything) and len(marks) == len(everything) + 1 and set(marks["all"]) <= set(everything[0]):
+        marks = {"all": everything[0]}
+    # a mark that repeats what the file already says adds nothing
+    if len({k for k in marks if k != "all" and marks[k] != marks["all"]}) == 0:
+        marks = {"all": marks["all"]}
+    data["marks"] = dict(sorted(marks.items(), key=lambda x: place(x[0])))
 
 
 def main():

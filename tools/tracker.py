@@ -98,36 +98,59 @@ def bar(kind, n, total):
     return f'<img src="bars/{kind}-{n}.svg" width="150" height="12" alt="{n} of {total}"><br>{n} of {total}'
 
 
+def mixed(testament, x, ids):
+    """the bar for a Testament that is partly published and partly an AI draft: two colours"""
+    total, have, ai = len(ids), sum(i in x["have"] for i in ids), sum(i in x["ai"] for i in ids)
+    if not ai:
+        return bar(testament, have, total)
+    if ai == have:
+        return bar("draft-" + testament, have, total)
+    return bar(f"mix-{testament}-{have - ai}", have, total)
+
+
+def two(colour, published, n, total):
+    """published books in the Testament's colour, then those that are only an AI draft in yellow"""
+    a, b = round(150 * published / total), round(150 * n / total)
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="150" height="12" viewBox="0 0 150 12">'
+            '<clipPath id="c"><rect width="150" height="12" rx="6"/></clipPath><g clip-path="url(#c)">'
+            f'<rect width="150" height="12" fill="#8b949e" fill-opacity=".28"/><rect width="{b}" height="12" fill="#d4a72c"/>'
+            f'<rect width="{a}" height="12" fill="{colour}"/></g></svg>\n')
+
+
 def svg(colour, n, total):
     fill = f'<rect width="{max(12, round(150 * n / total))}" height="12" rx="6" fill="{colour}"/>' if n else ""
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="150" height="12" viewBox="0 0 150 12">'
             f'<rect width="150" height="12" rx="6" fill="#8b949e" fill-opacity=".28"/>{fill}</svg>\n')
 
 
-def bars():
-    """every bar there can be: Old Testament, New Testament, and the two for AI drafts"""
+def bars(langs):
+    """every bar there can be: Old Testament, New Testament, and the two for AI drafts; and the mixed ones in use"""
     out = {f"bars/old-{n}.svg": svg("#3b7dd8", n, 39) for n in range(40)}
     out.update({f"bars/new-{n}.svg": svg("#2f8f83", n, 27) for n in range(28)})
     out.update({f"bars/draft-old-{n}.svg": svg("#d4a72c", n, 39) for n in range(40)})
     out.update({f"bars/draft-new-{n}.svg": svg("#d4a72c", n, 27) for n in range(28)})
+    for x in langs:
+        for name, ids, colour in (("old", OLD, "#3b7dd8"), ("new", NEW, "#2f8f83")):
+            n, ai = sum(i in x["have"] for i in ids), sum(i in x["ai"] for i in ids)
+            if 0 < ai < n:
+                out[f"bars/mix-{name}-{n - ai}-{n}.svg"] = two(colour, n - ai, n, len(ids))
     return out
 
 
 def table(langs):
     out = ["| Language | Speakers | Old Testament | New Testament | Missing |", "|:--|--:|:--|:--|:--|"]
     for x in langs:
-        o, n = (sum(i in x["have"] for i in ids) for ids in (OLD, NEW))
         draft = x["kinds"] == {"AI-made"}
         missing = "; ".join(filter(None, (part(OLD, x["have"], "Old Testament"), part(NEW, x["have"], "New Testament"))))
         gone = 66 - len(x["have"])
         note = (f"<details><summary>{gone} book{'s' * (gone > 1)}</summary>{missing}</details>" if gone
-                else "" if draft else "✅")
+                else "" if x["ai"] else "✅")
         if x["ai"]:
             books = "" if draft else f", {len(x['ai'])} book{'s' * (len(x['ai']) > 1)}"
             seen = f"{x['reviewed']:,} of {x['verses']:,} verses reviewed" if x["reviewed"] else "not reviewed yet"
             note += f"✏️ AI draft{books}, {seen}"
         mark = " 🔒" if x["kinds"] == {"Unchanged"} else ""
-        out.append(f"| **{x['name']}**{mark} | {people(x)} | {bar('draft-old' if draft else 'old', o, 39)} | {bar('draft-new' if draft else 'new', n, 27)} | {note} |")
+        out.append(f"| **{x['name']}**{mark} | {people(x)} | {mixed('old', x, OLD)} | {mixed('new', x, NEW)} | {note} |")
     return "\n".join(out)
 
 
@@ -149,9 +172,9 @@ def tracker(rows):
     testament = [x for x in rest if set(NEW) <= x["have"]]
     books = sum(66 - len(x["have"]) for x in rest)
     return f"""{START}
-**{len(langs)} languages** · {len(whole) - len(drafts)} with a whole published Bible · {len(drafts)} with a whole Bible only as an AI draft · {len(testament)} more with the whole New Testament · **{books:,} books still missing**
+**{len(langs)} languages** · {len(whole) - len(drafts)} with a whole published Bible · {len(drafts)} with a whole Bible only thanks to an AI draft · {len(testament)} more with the whole New Testament · **{books:,} books still missing**
 
-✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
+✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
 ### Most spoken languages with books missing
 
@@ -246,7 +269,7 @@ def files():
     a, b = readme.index(START), readme.index(END) + len(END)
     readme = readme[:a] + tracker(rows) + readme[b:]
     a, b = readme.index(S_START), readme.index(S_END) + len(S_END)
-    return {"README.md": readme[:a] + sources(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars()}
+    return {"README.md": readme[:a] + sources(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars(languages(rows))}
 
 
 def write():
