@@ -7,6 +7,9 @@ import json
 import os
 import sys
 
+import marks
+import tracker
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDS = ("GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM "
        "EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP "
@@ -39,12 +42,14 @@ def convert(path, folder):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     if data["type"] == "ai-made":
-        label = f"{data['language']}, AI-made draft, not checked by a native speaker"
+        done, total = marks.reviewed(data), sum(bool(t) for chapters in data["books"].values() for c in chapters for t in c)
+        label = f"{data['language']}, AI-made draft, " + (f"{done} of {total} verses reviewed by a speaker" if done else "not checked by a native speaker")
     else:
         label = f"{data['language']}, {data['name']}, {data['license']}"
     joined = {(b, c, v) for b, c, v, _ in data["joined"]}
     os.makedirs(folder, exist_ok=True)
-    for i, (name, chapters) in enumerate(data["books"].items()):
+    for name, chapters in data["books"].items():
+        i = tracker.NAMES.index(name)
         with open(os.path.join(folder, f"{number(i):02d}-{IDS[i]}.usfm"), "w", encoding="utf-8") as f:
             f.write(book_usfm(IDS[i], name, chapters, label, joined))
     print(data["code"], len(data["books"]), "books")

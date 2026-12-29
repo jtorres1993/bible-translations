@@ -6,6 +6,15 @@
 "license": "CC BY-SA 4.0",
 "source": "Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John were written verse by verse.",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "ai", "model": "Claude", "how": "converted", "reviewed": "no"},
+"Genesis": {"how": "written"},
+"Exodus": {"how": "written"},
+"Matthew": {"how": "written"},
+"Mark": {"how": "written"},
+"Luke": {"how": "written"},
+"John": {"how": "written"}
+},
 "joined": [],
 "books": {
 "Genesis": [

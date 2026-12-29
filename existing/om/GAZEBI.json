@@ -11,6 +11,9 @@
 "credit": "West Central Oromo Bible, ebible.org/Scriptures/details.php?id=gaze · eBible.org · CC BY-SA 4.0 · Original work available for free at www.biblica.com and open.bible",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), gaz_ebi",
 "script": "Ethiopic",
 "books_left_out": [],

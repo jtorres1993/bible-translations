@@ -11,6 +11,9 @@
 "credit": "Public domain",
 "changes": "Notes and layout left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/BibleCorps/FRA-B-LSG1910-PD-UBS",
 "joined": [],
 "books": {

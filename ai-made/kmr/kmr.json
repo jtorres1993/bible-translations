@@ -6,6 +6,9 @@
 "license": "CC BY-SA 4.0",
 "source": "New AI-made text, written verse by verse.",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "ai", "model": "Claude", "how": "written", "reviewed": "no"}
+},
 "joined": [],
 "books": {
 "Genesis": [

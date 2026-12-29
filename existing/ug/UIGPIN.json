@@ -11,6 +11,9 @@
 "credit": "© 2010 Mukeddes Kalam - Uyghur Bible Translation Committee · eBible.org · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), uig_pin",
 "script": "Latin",
 "books_left_out": [],

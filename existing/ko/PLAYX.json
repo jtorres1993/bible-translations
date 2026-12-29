@@ -11,6 +11,9 @@
 "credit": "PLAY X 번역(플레이엑스) · 번역: 김무송 · CC BY 4.0",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "unknown", "reviewed": "publisher"}
+},
 "source": "https://github.com/PLAYX1/playx-bible",
 "note": "The publisher does not say whether AI helped with the translation",
 "books_left_out": [],

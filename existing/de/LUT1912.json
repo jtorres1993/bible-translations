@@ -11,6 +11,9 @@
 "credit": "Public domain",
 "changes": "Notes and layout left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/kesaranb/luther1912",
 "joined": [],
 "books": {

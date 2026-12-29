@@ -11,6 +11,9 @@
 "credit": "CrossWire Bible Society, module Aleppo · Public domain",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://crosswire.org, SWORD module Aleppo, taken from its open mirror",
 "books_left_out": [],
 "missing_verses": [],

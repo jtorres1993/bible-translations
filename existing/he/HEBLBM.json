@@ -11,6 +11,9 @@
 "credit": "© 2009 Biblica, Inc · eBible.org · CC BY-SA 4.0 · Original work available for free at www.biblica.com and open.bible",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), heb_lbm",
 "books_left_out": [],
 "missing_verses": [

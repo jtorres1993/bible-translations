@@ -11,6 +11,9 @@
 "credit": "Gofa: ጌሻ ማፃፋ Bible, ebible.org/Scriptures/details.php?id=gofe · eBible.org · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), gof_etw",
 "script": "Ethiopic",
 "books_left_out": [],

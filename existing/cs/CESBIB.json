@@ -11,6 +11,9 @@
 "credit": "© 1988, 2000, 2012 Biblica, Inc · eBible.org · CC BY-SA 4.0 · Original work available for free at www.biblica.com and open.bible",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), ces_bib",
 "books_left_out": [
 "2 John"

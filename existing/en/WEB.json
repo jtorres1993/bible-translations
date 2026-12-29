@@ -11,6 +11,9 @@
 "credit": "World English Bible, public domain · the name is a trademark of eBible.org",
 "changes": "Notes and layout left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/TehShrike/world-english-bible",
 "joined": [],
 "books": {

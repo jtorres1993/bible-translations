@@ -11,6 +11,9 @@
 "credit": "eBible.org · Public domain",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own (Septuagint)",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), grc_bre",
 "books_left_out": [],
 "missing_verses": [],

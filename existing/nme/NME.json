@@ -11,6 +11,9 @@
 "credit": "Northern Zeme Bible (Draft Version), 2023 by Benreu Baptist Church and Bridge Connectivity Solutions Pvt. Ltd. · open.bible · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/gracious-tech/fetch_collection",
 "joined": [],
 "books": {

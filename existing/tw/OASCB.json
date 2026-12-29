@@ -11,6 +11,9 @@
 "credit": "Copyright © 2020 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "Put together from https://github.com/BibleNLP/ebible and https://github.com/Beblia/Holy-Bible-XML-Format",
 "joined": [
 [

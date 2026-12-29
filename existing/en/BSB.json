@@ -11,6 +11,9 @@
 "credit": "Berean Standard Bible, dedicated to the public domain",
 "changes": "None",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/scrollmapper/bible_databases",
 "joined": [],
 "books": {

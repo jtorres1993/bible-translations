@@ -11,6 +11,9 @@
 "credit": "Copyright © 1999, 2001, 2007 by Biblica, Inc. · Original work available for free at www.biblica.com and open.bible · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering, with small typing fixes",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/gracious-tech/fetch_collection",
 "joined": [],
 "books": {

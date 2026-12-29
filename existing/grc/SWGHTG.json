@@ -11,6 +11,9 @@
 "credit": "CrossWire Bible Society, module GHTG · Public domain",
 "changes": "Headings and notes left out; put into King James verse places; a last verse the King James numbering does not have was joined to the one before it",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://crosswire.org, SWORD module GHTG, taken from its open mirror",
 "books_left_out": [],
 "missing_verses": [

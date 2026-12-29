@@ -1,11 +1,12 @@
 """Check the Bibles.
 
-AI-made: 66 books and 31,102 verses, none empty, and the USFM files agree.
+AI-made: whole chapters, marks that hold (a reviewed verse has not changed since), and the USFM files and catalog.csv agree.
 Existing: marked as existing, with a licence and a credit, whole chapters, and listed in catalog.csv with the right books and counts.
 Unchanged: readable, a no-changes licence, and the books catalog.csv says.
 The tracker in README.md, tracker.csv and BIBLES.md agree with catalog.csv.
 
-usage: python3 tools/check.py
+usage: python3 tools/check.py          everything
+       python3 tools/check.py CODE     one AI-made draft, for example in a clone that holds only that language
 """
 import csv
 import json
@@ -13,6 +14,7 @@ import os
 import re
 import sys
 
+import marks
 import tracker
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -33,27 +35,30 @@ def count(data):
 
 def main():
     bad = 0
+    only = sys.argv[1:]
     with open(os.path.join(ROOT, "catalog.csv"), encoding="utf-8", newline="") as f:
         listed = {row["file"]: row for row in csv.DictReader(f)}
-    shape = None
+    shape = marks.shape()
     seen = set()
-    for code in sorted(os.listdir(os.path.join(ROOT, "ai-made"))):
+    for code in only or sorted(os.listdir(os.path.join(ROOT, "ai-made"))):
         path = f"ai-made/{code}/{code}.json"
         data = load(path)
         seen.add(path)
         total, joined, empty = count(data)
-        mine = {b: [len(c) for c in chapters] for b, chapters in data["books"].items()}
-        shape = shape or mine
         folder = os.path.join(ROOT, "ai-made", code, "usfm")
         lines = 0
         for name in os.listdir(folder):
             with open(os.path.join(folder, name), encoding="utf-8") as f:
                 lines += len(re.findall(r"^\\v \d+(?:-\d+)? \S", f.read(), re.M))
-        ok = (mine == shape and len(mine) == 66 and total == 31102 and not empty and lines == total - joined
-              and data["type"] == "ai-made" and listed.get(path, {}).get("type") == "AI-made")
+        # joined verses may be null, or hold the same text as the verse they are joined to
+        shaped = all([len(c) for c in v] == shape[b] for b, v in data["books"].items())
+        row = listed.get(path, {})
+        wrong = marks.problems(data)
+        ok = (shaped and lines == total - joined - empty and data["type"] == "ai-made" and not wrong
+              and row == marks.row(data, row))
         bad += not ok
-        print("ai-made ", code, "ok" if ok else "PROBLEM", total, "verses", joined, "joined to the verse before")
-    for code in sorted(os.listdir(os.path.join(ROOT, "existing"))):
+        print("ai-made ", code, "ok" if ok else "PROBLEM", total - empty, "verses", joined, "joined to the verse before", marks.reviewed(data), "reviewed", *wrong[:5])
+    for code in [] if only else sorted(os.listdir(os.path.join(ROOT, "existing"))):
         for name in sorted(os.listdir(os.path.join(ROOT, "existing", code))):
             if not name.endswith(".json"):
                 continue
@@ -68,10 +73,11 @@ def main():
             ok = (set(data["books"]) == have and have and shaped and data["type"] == "existing" and data["license"] and data["credit"]
                   and row.get("type") == "Existing" and row.get("license") == data["license"]
                   and row.get("missing_verses") == str(len(data.get("missing_verses", [])))
-                  and row.get("verses") == str(total - joined - empty) and "ND" not in data["license"])
+                  and row.get("verses") == str(total - joined - empty) and "ND" not in data["license"]
+                  and not marks.problems(data) and row.get("made_by") == data["marks"]["all"]["made_by"])
             bad += not ok
             print("existing", code, name[:-5], "ok" if ok else "PROBLEM", total - joined - empty, "verses with text")
-    for code in sorted(os.listdir(os.path.join(ROOT, "unchanged"))):
+    for code in [] if only else sorted(os.listdir(os.path.join(ROOT, "unchanged"))):
         for name in sorted(os.listdir(os.path.join(ROOT, "unchanged", code))):
             path = f"unchanged/{code}/{name}"
             data = load(path)
@@ -85,7 +91,7 @@ def main():
     for name in tracker.stale():
         bad += 1
         print("PROBLEM out of date, run tools/tracker.py:", name)
-    for path in sorted(set(listed) - seen):
+    for path in [] if only else sorted(set(listed) - seen):
         bad += 1
         print("PROBLEM listed in catalog.csv but missing:", path)
     sys.exit(bad > 0)

@@ -11,6 +11,9 @@
 "credit": "© 2020 Door43 World Missions Community · eBible.org · CC BY-SA 4.0",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), hau_ulb",
 "books_left_out": [],
 "missing_verses": [],

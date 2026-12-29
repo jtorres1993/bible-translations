@@ -11,6 +11,9 @@
 "credit": "© 1975, 1983, 1990 Rev. Dr. Allen Harry Hall and Jollen Press · eBible.org · CC BY 4.0",
 "changes": "Put into King James verse numbering; headings and notes left out",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://bible.helloao.org (Free Use Bible API), thd_ahh",
 "books_left_out": [
 "Psalms",

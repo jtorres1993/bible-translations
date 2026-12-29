@@ -11,6 +11,9 @@
 "credit": "CrossWire Bible Society, module Calo · Public domain",
 "changes": "Headings and notes left out; put into King James verse places",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://crosswire.org, SWORD module Calo, taken from its open mirror",
 "books_left_out": [],
 "missing_verses": [],

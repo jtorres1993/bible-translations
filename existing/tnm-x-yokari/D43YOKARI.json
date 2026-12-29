@@ -11,6 +11,9 @@
 "credit": "Yayasan BahtraKu · Door43 · CC BY-SA 4.0 · Trial edition",
 "changes": "Headings and notes left out; put into King James verse places; a last verse the King James numbering does not have was joined to the one before it",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://git.door43.org/bahtraku/PB-Yokari-Edisi-Percobaan, release v1.1",
 "books_left_out": [],
 "missing_verses": [

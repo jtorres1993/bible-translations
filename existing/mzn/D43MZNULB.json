@@ -11,6 +11,9 @@
 "credit": "Door43 World Missions Community · Door43 · CC BY-SA 4.0",
 "changes": "Headings and notes left out; put into King James verse places",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://git.door43.org/Door43-Catalog/mzn_ulb, release v1.3",
 "books_left_out": [],
 "missing_verses": [],

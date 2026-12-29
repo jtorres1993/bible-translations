@@ -11,6 +11,9 @@
 "credit": "CrossWire Bible Society, module GerOffBiSt · CC BY-SA 4.0",
 "changes": "Headings and notes left out; put into King James verse places",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://crosswire.org, SWORD module GerOffBiSt, taken from its open mirror",
 "books_left_out": [
 "Genesis",

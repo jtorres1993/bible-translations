@@ -11,6 +11,9 @@
 "credit": "Public domain (in the United Kingdom, printing is reserved by the Crown)",
 "changes": "None",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/scrollmapper/bible_databases",
 "joined": [],
 "books": {

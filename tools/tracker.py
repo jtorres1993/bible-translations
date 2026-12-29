@@ -48,9 +48,17 @@ def languages(rows):
     """[{code, name, have, draft, locked}], by name"""
     found = {}
     for r in rows:
-        x = found.setdefault(r["code"], {"code": r["code"], "name": r["language"], "have": set(), "kinds": set()})
-        x["have"] |= set(IDS) - set(r["missing_books"].split())
+        x = found.setdefault(r["code"], {"code": r["code"], "name": r["language"], "have": set(), "ai": set(), "reviewed": 0, "verses": 0, "kinds": set()})
+        books = set(IDS) - set(r["missing_books"].split())
+        x["have"] |= books
+        if r["type"] == "AI-made":
+            x["ai"] |= books
+            x["reviewed"], x["verses"] = int(r["reviewed"]), int(r["verses"])
+        else:
+            x["published"] = x.get("published", set()) | books
         x["kinds"].add(r["type"])
+    for x in found.values():
+        x["ai"] -= x.get("published", set())  # the books this language has only as an AI draft
     return sorted(found.values(), key=lambda x: (x["name"].lower(), x["code"]))
 
 
@@ -82,7 +90,8 @@ def bars():
     """every bar there can be: Old Testament, New Testament, and the two for AI drafts"""
     out = {f"bars/old-{n}.svg": svg("#3b7dd8", n, 39) for n in range(40)}
     out.update({f"bars/new-{n}.svg": svg("#2f8f83", n, 27) for n in range(28)})
-    out["bars/draft-39.svg"] = out["bars/draft-27.svg"] = svg("#d4a72c", 1, 1)
+    out.update({f"bars/draft-old-{n}.svg": svg("#d4a72c", n, 39) for n in range(40)})
+    out.update({f"bars/draft-new-{n}.svg": svg("#d4a72c", n, 27) for n in range(28)})
     return out
 
 
@@ -94,27 +103,31 @@ def table(langs):
         missing = "; ".join(filter(None, (part(OLD, x["have"], "Old Testament"), part(NEW, x["have"], "New Testament"))))
         gone = 66 - len(x["have"])
         note = (f"<details><summary>{gone} book{'s' * (gone > 1)}</summary>{missing}</details>" if gone
-                else "✏️ AI draft" if draft else "✅")
+                else "" if draft else "✅")
+        if x["ai"]:
+            books = "" if draft else f", {len(x['ai'])} book{'s' * (len(x['ai']) > 1)}"
+            seen = f"{x['reviewed']:,} of {x['verses']:,} verses reviewed" if x["reviewed"] else "not reviewed yet"
+            note += f"✏️ AI draft{books}, {seen}"
         mark = " 🔒" if x["kinds"] == {"Unchanged"} else ""
-        out.append(f"| **{x['name']}**{mark} | {bar('draft' if draft else 'old', o, 39)} | {bar('draft' if draft else 'new', n, 27)} | {note} |")
+        out.append(f"| **{x['name']}**{mark} | {bar('draft-old' if draft else 'old', o, 39)} | {bar('draft-new' if draft else 'new', n, 27)} | {note} |")
     return "\n".join(out)
 
 
 def tracker(rows):
     langs = languages(rows)
     whole = [x for x in langs if len(x["have"]) == 66]
-    drafts = [x for x in whole if x["kinds"] == {"AI-made"}]
+    drafts = [x for x in whole if x["ai"]]
     rest = [x for x in langs if x not in whole]
     testament = [x for x in rest if set(NEW) <= x["have"]]
     books = sum(66 - len(x["have"]) for x in rest)
     return f"""{START}
 **{len(langs)} languages** · {len(whole) - len(drafts)} with a whole published Bible · {len(drafts)} with a whole Bible only as an AI draft · {len(testament)} more with the whole New Testament · **{books:,} books still missing**
 
-✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a native speaker &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
+✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
 {table(langs)}
 
-[`tracker.csv`](tracker.csv) has the same information book by book, one column for each of the 66 books, for sorting and filtering.
+[`tracker.csv`](tracker.csv) has the same information book by book, one column for each of the 66 books: `1` for a published text, `ai` for an AI draft only, `0` for missing.
 {END}"""
 
 
@@ -124,7 +137,7 @@ def grid(rows):
     w.writerow(["code", "language", "books", "old_testament", "new_testament", "only_ai_draft"] + NAMES)
     for x in languages(rows):
         w.writerow([x["code"], x["name"], len(x["have"]), sum(i in x["have"] for i in OLD), sum(i in x["have"] for i in NEW),
-                    "yes" if x["kinds"] == {"AI-made"} else "no"] + [int(i in x["have"]) for i in IDS])
+                    "yes" if x["kinds"] == {"AI-made"} else "no"] + ["ai" if i in x["ai"] else int(i in x["have"]) for i in IDS])
     return out.getvalue()
 
 
@@ -200,6 +213,13 @@ def files():
     return {"README.md": readme[:a] + sources(rows) + readme[b:], "tracker.csv": grid(rows), "BIBLES.md": bibles(rows), **bars()}
 
 
+def write():
+    os.makedirs(os.path.join(ROOT, "bars"), exist_ok=True)
+    for name, text in files().items():
+        with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="") as f:
+            f.write(text)
+
+
 def stale():
     old = []
     for name, text in files().items():
@@ -214,8 +234,5 @@ if __name__ == "__main__":
         old = stale()
         print("out of date: " + ", ".join(old) if old else "up to date")
         sys.exit(bool(old))
-    os.makedirs(os.path.join(ROOT, "bars"), exist_ok=True)
-    for name, text in files().items():
-        with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+    write()
     print("wrote README.md, tracker.csv, BIBLES.md and bars/")

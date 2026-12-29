@@ -11,6 +11,9 @@
 "credit": "BSA · Door43 · CC BY-SA 4.0",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://git.door43.org/BSA/ru_rsb, release v1.0.0",
 "books_left_out": [],
 "missing_verses": [],

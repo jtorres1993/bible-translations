@@ -6,6 +6,9 @@
 "license": "CC BY-SA 4.0",
 "source": "Adapted from the Van Dyck Arabic Bible of 1865 (public domain). Genesis, Exodus, Matthew, Mark, Luke and John come from the Sudanese Arabic text in this repo.",
 "numbering": "King James",
+"marks": {
+"all": {"made_by": "ai", "model": "Claude", "how": "converted", "reviewed": "no"}
+},
 "joined": [],
 "books": {
 "Genesis": [

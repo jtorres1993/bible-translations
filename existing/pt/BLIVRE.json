@@ -11,6 +11,9 @@
 "credit": "Bíblia Livre · Diego Santos, Mario Sérgio, Marco Teles · CC BY 3.0 BR",
 "changes": "None",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/scrollmapper/bible_databases",
 "joined": [],
 "books": {

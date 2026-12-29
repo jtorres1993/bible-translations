@@ -11,6 +11,9 @@
 "credit": "Door43 World Missions Community · Door43 · CC BY-SA 4.0",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://git.door43.org/Door43-Catalog/id_ulb, release v9.1",
 "books_left_out": [
 "Luke"

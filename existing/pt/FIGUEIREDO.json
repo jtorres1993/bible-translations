@@ -11,6 +11,9 @@
 "credit": "Bíblia Figueiredo, edição Toma e Lê (tomaele.com.br) · CC BY 4.0",
 "changes": "Headings and notes left out",
 "numbering": "The edition's own",
+"marks": {
+"all": {"made_by": "human", "reviewed": "publisher"}
+},
 "source": "https://github.com/revinsoftware/biblia-figueiredo, version 0.9.0",
 "books_left_out": [],
 "missing_verses": [],
