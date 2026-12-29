@@ -8,7 +8,7 @@ Every Bible here is marked as made by AI or already published:
 
 | | Folder | What it is |
 |---|---|---|
-| **AI-made** | [`ai-made/`](ai-made) | 29 new drafts that AI wrote or converted. **No native speaker has checked them.** |
+| **AI-made** | [`ai-made/`](ai-made) | 30 new drafts that AI wrote or converted. **No native speaker has checked them.** |
 | **Existing** | [`existing/`](existing) | 775 published Bibles, Testaments and single books in 470 languages that were already free to share. This project only collected them and put them in one format. |
 | **Existing, unchanged** | [`unchanged/`](unchanged) | 87 more in 85 languages whose licence allows no changes, kept exactly as they came. |
 
@@ -19,7 +19,7 @@ Every Bible here is marked as made by AI or already published:
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-**571 languages** · 123 with a whole published Bible · 29 with a whole Bible only thanks to an AI draft · 243 more with the whole New Testament · **19,123 books still missing**
+**571 languages** · 123 with a whole published Bible · 29 with a whole Bible only thanks to an AI draft · 244 more with the whole New Testament · **19,116 books still missing**
 
 ✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
@@ -36,7 +36,7 @@ Every Bible here is marked as made by AI or already published:
 | 7 | Yao | 3.9 million | 26 of the Old Testament |
 | 8 | Rakhine | 3.1 million | 39 of the Old Testament |
 | 9 | Beja | 2.7 million | 39 of the Old Testament |
-| 10 | Lithuanian | 2.4 million | 39 of the Old Testament, 7 of the New Testament |
+| 10 | Lithuanian | 2.4 million | 39 of the Old Testament |
 | 11 | Tonga (Zambia) | 2.3 million | 39 of the Old Testament |
 | 12 | Nyamwezi | 2.2 million | 35 of the Old Testament, 27 of the New Testament |
 | 13 | Bodo | 2 million | 39 of the Old Testament |
@@ -338,7 +338,7 @@ Every Bible here is marked as made by AI or already published:
 | **Liki** |  | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Lingala** | 4 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Literary Chinese** | none today | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
-| **Lithuanian** | 2.4 million | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-20.svg" width="150" height="12" alt="20 of 27"><br>20 of 27 | <details><summary>46 books</summary>All of the Old Testament; Matthew, Mark, 1 Corinthians, 2 Corinthians, Galatians, Hebrews, Revelation</details> |
+| **Lithuanian** | 2.4 million | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/mix-new-20-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details>✏️ AI draft, 7 books, not reviewed yet |
 | **Lodhi** | 140,000 | <img src="bars/old-11.svg" width="150" height="12" alt="11 of 39"><br>11 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>28 books</summary>The Old Testament except Genesis, Exodus, Leviticus, Joshua, Esther, Ecclesiastes, Ezekiel, Daniel, Amos, Jonah, Micah</details> |
 | **Lole** 🔒 | 20,000 | <img src="bars/old-1.svg" width="150" height="12" alt="1 of 39"><br>1 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>38 books</summary>The Old Testament except Genesis</details> |
 | **Lopit** | 120,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27"><br>1 of 27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
@@ -640,7 +640,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-The first 25 drafts have all 66 books (31,102 verses, King James numbering). The last four hold only the Old Testament books that no free published Bible in the language has.
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The last five hold only the books that no free published Bible in the language has.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -673,6 +673,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Magahi (India)](ai-made/mag/mag.json) | `mag` | 27 Old Testament books, converted from the Hindi IRV with words learned from the published Magahi books | Good in the passages sampled, some Hindi wording and wrong verb endings remain |
 | [Malay](ai-made/zlm/zlm.json) | `zlm` | 39 Old Testament books: 20 converted from a modern Indonesian Bible, 19 from the old Malay Bible | The 20 read well but freely, as their source does. The 19 (Numbers, Chronicles, Job, Psalms, Song of Solomon, Jeremiah to Haggai except Jonah) keep an old-fashioned style |
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
+| [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
@@ -767,6 +768,7 @@ The drafts were converted from these texts:
 - **Malay Bible**, Klinkert 1879 and Bode 1938 (`jax`, `kxd`, `bew`, `bjn`): public domain
 - **Alkitab Terjemahan Sederhana Indonesia**, 3rd edition (`zlm`, 20 books): © 2021 Yayasan Alkitab BahasaKita (Albata), eBible.org, CC BY-SA 4.0
 - **Malay Bible**, Klinkert 1879 (`zlm`, 19 books): public domain
+- **Berean Standard Bible** (`lt`, translated from the English; the few verses it leaves out from the King James Version): public domain
 - **Persian Old Version**, 1895 (`aiq`, `luz`): public domain
 
 The numbers in `speakers.csv` keep the terms of their sources: Unicode CLDR ([Unicode License](https://github.com/unicode-org/cldr-json/blob/main/LICENSE), © Unicode, Inc.), ASJP (CC BY 4.0, rounded by us), and a few figures from Joshua Project (data provided by [Joshua Project](https://joshuaproject.net)) and Wikipedia.
