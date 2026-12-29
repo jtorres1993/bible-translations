@@ -1,7 +1,7 @@
 """Write the tracker of what is missing: the parts of README.md between the tracker marks and the sources marks,
 tracker.csv, BIBLES.md and the progress bars in bars/.
 
-Everything comes from catalog.csv. A book counts as present when at least one Bible in the language has it.
+Everything comes from catalog.csv, and the number of speakers from speakers.csv. A book counts as present when at least one Bible in the language has it.
 
 usage: python3 tools/tracker.py          write the files
        python3 tools/tracker.py check    say whether they are up to date
@@ -44,9 +44,26 @@ def catalog():
         return list(csv.DictReader(f))
 
 
+def speakers():
+    """{code: (number or None, source)}; a language without a line, or with an empty one, is shown without a number"""
+    with open(os.path.join(ROOT, "speakers.csv"), encoding="utf-8", newline="") as f:
+        return {r["code"]: (int(r["speakers"]) if r["speakers"] else None, r["source"]) for r in csv.DictReader(f)}
+
+
+def people(x):
+    """1300000 as '1.3 million'"""
+    n = x["speakers"]
+    if n is None:
+        return "none today" if x["speakers_source"] == "none today" else ""
+    for size, word in ((10**9, " billion"), (10**6, " million")):
+        if n >= size:
+            return f"{n / size:.1f}".removesuffix(".0") + word
+    return f"{n:,}"
+
+
 def languages(rows):
-    """[{code, name, have, draft, locked}], by name"""
-    found = {}
+    """[{code, name, speakers, have, ai, kinds}], by name"""
+    found, count = {}, speakers()
     for r in rows:
         x = found.setdefault(r["code"], {"code": r["code"], "name": r["language"], "have": set(), "ai": set(), "reviewed": 0, "verses": 0, "kinds": set()})
         books = set(IDS) - set(r["missing_books"].split())
@@ -58,6 +75,7 @@ def languages(rows):
             x["published"] = x.get("published", set()) | books
         x["kinds"].add(r["type"])
     for x in found.values():
+        x["speakers"], x["speakers_source"] = count.get(x["code"], (None, ""))
         x["ai"] -= x.get("published", set())  # the books this language has only as an AI draft
     return sorted(found.values(), key=lambda x: (x["name"].lower(), x["code"]))
 
@@ -96,7 +114,7 @@ def bars():
 
 
 def table(langs):
-    out = ["| Language | Old Testament | New Testament | Missing |", "|:--|:--|:--|:--|"]
+    out = ["| Language | Speakers | Old Testament | New Testament | Missing |", "|:--|--:|:--|:--|:--|"]
     for x in langs:
         o, n = (sum(i in x["have"] for i in ids) for ids in (OLD, NEW))
         draft = x["kinds"] == {"AI-made"}
@@ -109,7 +127,17 @@ def table(langs):
             seen = f"{x['reviewed']:,} of {x['verses']:,} verses reviewed" if x["reviewed"] else "not reviewed yet"
             note += f"✏️ AI draft{books}, {seen}"
         mark = " 🔒" if x["kinds"] == {"Unchanged"} else ""
-        out.append(f"| **{x['name']}**{mark} | {bar('draft-old' if draft else 'old', o, 39)} | {bar('draft-new' if draft else 'new', n, 27)} | {note} |")
+        out.append(f"| **{x['name']}**{mark} | {people(x)} | {bar('draft-old' if draft else 'old', o, 39)} | {bar('draft-new' if draft else 'new', n, 27)} | {note} |")
+    return "\n".join(out)
+
+
+def wanted(langs, most=25):
+    """the most spoken languages that still lack books"""
+    out = ["| | Language | Speakers | Books missing |", "|--:|:--|--:|:--|"]
+    rest = sorted((x for x in langs if len(x["have"]) < 66 and x["speakers"]), key=lambda x: (-x["speakers"], x["name"]))
+    for i, x in enumerate(rest[:most], 1):
+        o, n = (sum(b not in x["have"] for b in ids) for ids in (OLD, NEW))
+        out.append(f"| {i} | {x['name']} | {people(x)} | " + ", ".join(filter(None, (f"{o} of the Old Testament" if o else "", f"{n} of the New Testament" if n else ""))) + " |")
     return "\n".join(out)
 
 
@@ -125,7 +153,15 @@ def tracker(rows):
 
 ✅ whole Bible &nbsp; ✏️ AI draft, yellow bars, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
+### Most spoken languages with books missing
+
+{wanted(langs)}
+
+### Every language
+
 {table(langs)}
+
+**Speakers** are rounded estimates and some are years old. They come from [Unicode CLDR](https://github.com/unicode-org/cldr-json), which counts everyone who uses the language, and from the [ASJP Database](https://asjp.clld.org) (Wichmann, Holman and Brown, CC BY 4.0), which mostly counts first-language speakers. A few come from [Joshua Project](https://joshuaproject.net) and Wikipedia. [`speakers.csv`](speakers.csv) names the source of each number. An empty cell means we have none.
 
 [`tracker.csv`](tracker.csv) has the same information book by book, one column for each of the 66 books: `1` for a published text, `ai` for an AI draft only, `0` for missing.
 {END}"""
@@ -134,9 +170,9 @@ def tracker(rows):
 def grid(rows):
     out = io.StringIO()
     w = csv.writer(out, lineterminator="\n")
-    w.writerow(["code", "language", "books", "old_testament", "new_testament", "only_ai_draft"] + NAMES)
+    w.writerow(["code", "language", "speakers", "books", "old_testament", "new_testament", "only_ai_draft"] + NAMES)
     for x in languages(rows):
-        w.writerow([x["code"], x["name"], len(x["have"]), sum(i in x["have"] for i in OLD), sum(i in x["have"] for i in NEW),
+        w.writerow([x["code"], x["name"], "" if x["speakers"] is None else x["speakers"], len(x["have"]), sum(i in x["have"] for i in OLD), sum(i in x["have"] for i in NEW),
                     "yes" if x["kinds"] == {"AI-made"} else "no"] + ["ai" if i in x["ai"] else int(i in x["have"]) for i in IDS])
     return out.getvalue()
 

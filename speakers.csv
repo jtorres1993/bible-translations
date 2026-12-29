@@ -1,0 +1,572 @@
+code,language,speakers,source
+mgj,Abureni,,
+acr,Achi,200000,CLDR
+ach,Acholi,1800000,CLDR
+adn,Adang,3000,ASJP
+ada,Adangme,1000000,CLDR
+kad,Adara,420000,ASJP
+ade,Adele,37000,ASJP
+ahr,Ahirani,1900000,Wikipedia
+aiq,Aimaq,1800000,Joshua Project
+keu,Akebu,70000,ASJP
+zlm-x-akit,Akit,,
+ak,Akuapem Twi,13000000,CLDR
+spm,Akukem,800,ASJP
+alw,Alaba-K’abeena,280000,ASJP
+ala,Alago,100000,ASJP
+arq,Algerian Arabic,39000000,CLDR
+aab,Alumu-Tesu,10000,ASJP
+aaz,Amarasi,70000,ASJP
+amk,Ambai,10000,ASJP
+abc,Ambala Ayta,1700,ASJP
+am,Amharic,39000000,CLDR
+amo,Amo,21000,CLDR
+grc,Ancient Greek,,none today
+aqk,Aninka,,
+and,Ansus,4600,ASJP
+anl,Anu-Hkongso Chin,2700,ASJP
+ena,Apali,980,ASJP
+ar,Arabic,380000000,CLDR
+arp,Arapaho,1100,ASJP
+hy,Armenian,5400000,CLDR
+rup,Aromanian,200000,ASJP
+aia,Arosi,12000,ASJP
+msy,Aruamu,12000,ASJP
+tw,Asante Twi,3800000,Wikipedia
+as,Assamese,18000000,CLDR
+aqm,Atohwaim,1000,ASJP
+auh,Aushi,100000,ASJP
+awk,Awabakal,,none today
+bvd,Baeggu,12000,ASJP
+bsp,Baga Sitemu,40000,ASJP
+abv,Baharna Arabic,780000,ASJP
+bkx,Baikeno,69000,ASJP
+bsw,Baiso,4600,ASJP
+lra,Bakati Rara,16000,ASJP
+rmn,Balkan Romani,560000,ASJP
+rml,Baltic Romani (Russka Roma),27000,ASJP
+ptu,Bambam,42000,ASJP
+bvm,Bamunka,,
+liy,Banda-Bambari,180000,ASJP
+bnx,Bangubangu,600000,ASJP
+bsj,Bangwinji,6000,ASJP
+bjn,Banjar,4200000,CLDR
+buj,Basa-Gurmana,,
+eu,Basque,1000000,CLDR
+btm,Batak Mandailing,700000,ASJP
+bea,Beaver,160,ASJP
+beo,Bedamuni,5000,ASJP
+bej,Beja,2700000,CLDR
+bkw,Bekwel,20000,ASJP
+egm,Benamanga,,
+bn,Bengali,280000000,CLDR
+mhy-x-benualima,Benua Lima,,
+bew,Betawi,5900000,CLDR
+bhd,Bhadrawahi,120000,ASJP
+bht,Bhattiyali,24000,ASJP
+bhi,Bhilali,1300000,CLDR
+bho,Bhojpuri,35000000,CLDR
+bhu,Bhunjia,,
+bhw,Biak,70000,ASJP
+bhl,Bimin,2200,ASJP
+bi,Bislama,290000,CLDR
+beu,Blagar,10000,ASJP
+brx,Bodo,2000000,CLDR
+bdv,Bodo Parja,,
+bvw,Boga,10000,ASJP
+bou,Bondei,120000,ASJP
+gai,Borei,2100,ASJP
+bwo,Boro (Ethiopia),36000,ASJP
+br,Breton,570000,CLDR
+kxd,Brunei Malay,300000,ASJP
+zbu,Bu (Bauchi State),3000,ASJP
+jid,Bu (Kaduna State),20000,ASJP
+bgt,Bughotu,5900,ASJP
+bgg,Bugun,900,ASJP
+bzq,Buli (Indonesia),2500,ASJP
+my,Burmese,37000000,CLDR
+byi,Buyu,80000,ASJP
+bwc,Bwile,32000,ASJP
+rmq,Caló,490000,ASJP
+rmc,Carpathian Romani,180000,ASJP
+cbr,Cashibo-Cacataibo,2800,ASJP
+nat,Ca̱hungwa̱rya̱,20000,ASJP
+ceb,Cebuano,28000000,CLDR
+cen,Cen,50000,ASJP
+sml,Central Sama,100000,ASJP
+set-x-csentani,Central Sentani (Nolobhu),,
+cll,Chala,3000,ASJP
+ch,Chamorro,46000,CLDR
+chr,Cherokee,2200,ASJP
+hne,Chhattisgarhi,16000000,CLDR
+ny,Chichewa,19000000,CLDR
+zh,Chinese (Simplified),1300000000,CLDR
+zh-hant,Chinese (Traditional),39000000,CLDR
+ctg,Chittagonian,13000000,Wikipedia
+crw,Chrau,30000,ASJP
+cnq,Chung,,
+cug,Chungmboko,2000,ASJP
+cu,Church Slavonic,,none today
+chk,Chuukese,82000,ASJP
+asg,Cishingini,100000,ASJP
+syc,Classical Syriac,,none today
+cop,Coptic,,none today
+hr,Croatian,6800000,CLDR
+mfn,Cross River Mbembe,260000,ASJP
+cua,Cua,12000,ASJP
+cs,Czech,13000000,CLDR
+dao,Daai Chin,37000,ASJP
+mps,Dadibi,13000,ASJP
+thl,Dangaura Tharu,620000,CLDR
+da,Danish,7200000,CLDR
+aso,Dano,30000,ASJP
+dnv,Danu,110000,Joshua Project
+dwr,Dawuro,600000,ASJP
+xem-x-hibun,Dayak Hibun,,
+iba-x-salako,Dayak Salako,,
+xdy-x-tamuan,Dayak Tamuan,,
+row,Dela-Oenale,7000,ASJP
+ntr,Delo,,
+dso,Desiya,,
+dhn,Dhanki,200000,ASJP
+nfa,Dhao,3000,ASJP
+dif,Dieri,34,ASJP
+tbz,Ditammari,290000,ASJP
+dji,Djinang,150,ASJP
+doe,Doe,10000,ASJP
+dov,Dombe,,
+sce,Dongxiang,300000,ASJP
+dde,Doondo,120000,Joshua Project
+kqc,Doromu-Koki,2000,ASJP
+dun,Dusun Deyah,20000,ASJP
+bkr-x-kalahien,Dusun Kalahien,,
+duq,Dusun Malang,4500,ASJP
+nl,Dutch,33000000,CLDR
+ldb,Dũya,78000,ASJP
+omb,East Ambae,5000,ASJP
+mng,Eastern Mnong,30000,ASJP
+efi,Efik,760000,ASJP
+eka,Ekajuk,63000,ASJP
+afo,Eloyi,100000,ASJP
+en,English,1700000000,CLDR
+eo,Esperanto,300,CLDR
+et,Estonian,850000,CLDR
+utr,Etulo,10000,ASJP
+ee,Ewe,5300000,CLDR
+ext,Extremaduran,230000,CLDR
+cfm,Falam Chin,110000,ASJP
+far,Fataleka,11000,ASJP
+fi,Finnish,5800000,CLDR
+ppo,Folopa,3200,ASJP
+fr,French,330000000,CLDR
+gqa,Ga'anda,43000,ASJP
+tbi,Gaam,110000,ASJP
+gbi,Galela,79000,ASJP
+gbl,Gamit,450000,Joshua Project
+gmv,Gamo,1800000,ASJP
+pwg,Gapapaiwa,3000,ASJP
+gaq,Gata',3100,ASJP
+gyl,Gayil,56000,ASJP
+gbr,Gbagyi,1400000,ASJP
+drs,Gedeo,1600000,ASJP
+gyz,Geji,5000,ASJP
+de,German,140000000,CLDR
+ghn,Ghanongga,3800,ASJP
+glk,Gilaki,1600000,ASJP
+glw,Glavda,42000,ASJP
+gof,Gofa,360000,ASJP
+got,Gothic,,none today
+gux,Gourmanchéma,1500000,ASJP
+goj,Gowlan,,
+gok,Gowli,,
+el,Greek,12000000,CLDR
+gdf,Guduf-Gava,56000,ASJP
+gu,Gujarati,66000000,CLDR
+gax,Guji Oromo,9600000,ASJP
+dah,Gwahatike,1600,ASJP
+gwn,Gwandara,27000,ASJP
+ayh,Hadrami Arabic,5100000,ASJP
+ht,Haitian Creole,9500000,CLDR
+hlb,Halbi,770000,ASJP
+bgc,Haryanvi,17000000,CLDR
+ha,Hausa,42000000,CLDR
+hav,Havu,510000,ASJP
+haw,Hawaiian,30000,CLDR
+he,Hebrew,9400000,CLDR
+heg,Helong,14000,ASJP
+acw,Hijazi Arabic,12000000,ASJP
+hil,Hiligaynon,9900000,CLDR
+hi,Hindi,580000000,CLDR
+hoy,Holiya,,
+hoo,Holoholo,16000,ASJP
+hre,Hre,140000,Joshua Project
+hru,Hruso,3000,ASJP
+hke,Hunde,910000,ASJP
+hu,Hungarian,12000000,CLDR
+hwo,Hwana,32000,ASJP
+ibb,Ibibio,3300000,CLDR
+is,Icelandic,360000,CLDR
+idc,Idon,,
+ig,Igbo,31000000,CLDR
+ikz,Ikizu,72000,ASJP
+kpo,Ikposo,230000,ASJP
+ilo,Ilocano,11000000,CLDR
+id,Indonesian,180000000,CLDR
+ga,Irish,1300000,CLDR
+isn,Isanzu,26000,ASJP
+it,Italian,70000000,CLDR
+jax,Jambi Malay,1600000,ASJP
+jni,Janji,1200,ASJP
+ja,Japanese,120000000,CLDR
+jum,Jumjum,85000,ASJP
+juy,Juray,25000,ASJP
+kbp,Kabiyè,1000000,ASJP
+kps-x-kaigar,Kaigar,,
+kzq,Kaike,1200,ASJP
+kck,Kalanga,910000,CLDR
+kbq,Kamano-Kafe,80000,ASJP
+kcu,Kami (Tanzania),5500,ASJP
+kn,Kannada,52000000,CLDR
+tbx,Kapin,3500,ASJP
+kpg,Kapingamarangi,3000,ASJP
+reg,Kara (Tanzania),120000,ASJP
+krx,Karon,92000,ASJP
+ks,Kashmiri,6000000,CLDR
+kdy,Keijar,370,ASJP
+keb,Kele (Gabon),1000,ASJP
+kcv,Kete,300000,ASJP
+kfw,Kharam Naga,1400,ASJP
+cek,Khumi Chin,12000,ASJP
+ki,Kikuyu,9900000,CLDR
+mji,Kim Mun,370000,ASJP
+kiv,Kimbu,63000,ASJP
+zga,Kinga,220000,ASJP
+rw,Kinyarwanda,12000000,CLDR
+rn,Kirundi,8600000,CLDR
+kiz,Kisi,11000,ASJP
+mkw,Kituba,1900000,Joshua Project
+cdz,Koda,49000,ASJP
+kod,Kodi,20000,ASJP
+kpm,Koho,200000,ASJP
+kfc,Konda-Dora,61000,ASJP
+ko,Korean,79000000,CLDR
+kos,Kosraean,8000,CLDR
+kff,Koya,460000,ASJP
+kvb,Kubu,1800,ASJP
+kfx,Kulvi (Outer Seraji),200000,ASJP
+mkn,Kupang Malay,200000,ASJP
+krh,Kurama,40000,ASJP
+ckb,Kurdish (Sorani),5600000,CLDR
+kmr,Kurmanji Kurdish,17000000,ASJP
+ktm,Kurti,,
+kdc,Kutu,28000,ASJP
+khj,Kuturmi,,
+thd,Kuuk Thaayorre,170,ASJP
+kxv,Kuvi,180000,ASJP
+kwf,Kwara'ae,50000,ASJP
+cwe,Kwere,150000,ASJP
+quc,Kʼicheʼ,1600000,CLDR
+las,Lama (Togo),260000,ASJP
+lmy,Lamboya,25000,ASJP
+bma,Lame,10000,ASJP
+lag,Langi,590000,CLDR
+lo,Lao,5500000,CLDR
+la,Latin,,none today
+lv,Latvian,1100000,CLDR
+lur,Laura,,
+lbx,Lawangan,100000,ASJP
+ldk,Leelau,5000,ASJP
+apc,Levantine Arabic,44000000,CLDR
+lio,Liki,,
+ln,Lingala,4000000,CLDR
+lzh,Literary Chinese,,none today
+lt,Lithuanian,2400000,CLDR
+lbm,Lodhi,140000,ASJP
+llg,Lole,20000,ASJP
+lpx,Lopit,120000,ASJP
+ztp,Loxicha Zapotec,75000,ASJP
+kcc,Lubila,2000,ASJP
+lg,Luganda,6400000,CLDR
+ruf,Luguru,400000,ASJP
+luj,Luna,,
+lga,Lungga,3100,ASJP
+luo,Luo,5700000,CLDR
+lyn,Luyana,2900,ASJP
+mdy,Maale,95000,ASJP
+mag,Magahi,17000000,CLDR
+bfz,Mahasu Pahari,1000000,ASJP
+mai,Maithili,20000000,CLDR
+mgh,Makhuwa-Meetto,1500000,CLDR
+kde,Makonde,1700000,CLDR
+mg,Malagasy,27000000,CLDR
+zlm,Malay (individual language),26000000,ASJP
+ml,Malayalam,46000000,CLDR
+tcf,Malinaltepec Me'phaa,38000,ASJP
+mvd,Mamboru,10000,ASJP
+mni,Manipuri,1600000,CLDR
+gv,Manx,1700,CLDR
+mr,Marathi,99000000,CLDR
+mfm,Marghi South,140000,ASJP
+mzr,Marúbo,2000,ASJP
+shr,Mashi,850000,ASJP
+mho,Mashi (Zambia),21000,ASJP
+mgv,Matengo,270000,ASJP
+mgw,Matumbi,230000,ASJP
+hlt,Matupi Chin,40000,ASJP
+mzn,Mazanderani,1400000,ASJP
+lnb,Mbalanhu,300,ASJP
+mfo,Mbe,65000,ASJP
+mhd,Mbugu,7000,ASJP
+mbu,Mbula-Bwazza,100000,ASJP
+mgy,Mbunga,12000,ASJP
+mfx,Melo,20000,ASJP
+mvz,Mesqan,200000,ASJP
+enm,Middle English,,none today
+hna,Mina (Cameroon),11000,ASJP
+mqo,Modole,2000,ASJP
+ver,Mom Jango,110000,ASJP
+lol,Mongo,1800000,ASJP
+mzq,Mori Atas,14000,ASJP
+mgc,Morokodo,50000,ASJP
+mlv,Motlav,2100,ASJP
+mpa,Mpoto,73000,ASJP
+mro,Mru,30000,CLDR
+kqa,Mum,2500,ASJP
+unx,Munda,680000,CLDR
+mtq,Muong,1400000,ASJP
+mwf,Murrinh-Patha,2100,ASJP
+tuc,Mutu,4000,ASJP
+sur,Mwaghavul,150000,ASJP
+mwe,Mwera (Chimwera),380000,ASJP
+nme,Mzieme Naga,29000,ASJP
+mty,Nabi,620,ASJP
+nag,Naga Pidgin,30000,ASJP
+nlx,Nahali,15000,ASJP
+ars,Najdi Arabic,21000000,ASJP
+nss,Nali,2900,ASJP
+nmq,Nambya,130000,Joshua Project
+ntu,Natügu,5600,ASJP
+ncr,Ncane,13000,ASJP
+ndj,Ndamba,200000,ASJP
+nd,Ndebele,2100000,CLDR
+dne,Ndendeule,140000,ASJP
+ndg,Ndengereko,72000,ASJP
+njd,Ndonde Hamba,,
+nww,Ndwewe,,
+nap,Neapolitan,5700000,ASJP
+anh,Nend,2000,ASJP
+ne,Nepali,22000000,CLDR
+nnq,Ngindo,170000,ASJP
+ngc,Ngombe (Democratic Republic of Congo),1700000,ASJP
+xnj,Ngoni (Tanzania),260000,ASJP
+ngp,Ngulu,220000,ASJP
+ngz,Ngungwel,45000,ASJP
+nii,Nii,12000,ASJP
+nmw,Nimoa,1100,ASJP
+nkn,Nkangala,,
+noi,Noiri,,
+nb,Norwegian,5500000,CLDR
+nn,Norwegian Nynorsk,1400000,CLDR
+nto,Ntomba,100000,ASJP
+klt,Nukna,1000,ASJP
+nbr,Numana,50000,ASJP
+nut,Nung (Viet Nam),1100000,ASJP
+nyy,Nyakyusa-Ngonde,1700000,ASJP
+nym,Nyamwezi,2200000,CLDR
+nyj,Nyanga,500000,ASJP
+nyb,Nyangbo,11000,ASJP
+tog,Nyasa Tonga,210000,CLDR
+neh,Nyenkha,,
+nzi,Nzima,350000,CLDR
+or,Odia,45000000,CLDR
+eri,Ogea,2200,ASJP
+acx,Omani Arabic,3200000,ASJP
+oml,Ombo,10000,ASJP
+om,Oromo,38000000,CLDR
+oyd,Oyda,37000,ASJP
+pma,Paama,6000,ASJP
+pac,Pacoh,39000,ASJP
+pdo,Padoe,3100,ASJP
+bkr-x-pajuepat,Paju Epat,,
+pku,Paku,50,ASJP
+bpx,Palya Bareli,10000,ASJP
+ptp,Patep,1700,ASJP
+ums,Pendau,1800,ASJP
+peg,Pengo,65000,ASJP
+fa,Persian,89000000,CLDR
+poy,Pogolo,200000,ASJP
+pon,Pohnpeian,23000,CLDR
+plj,Polci,22000,ASJP
+pl,Polish,42000000,CLDR
+pt,Portuguese,250000000,CLDR
+pot,Potawatomi,10,ASJP
+pwr,Powari,,
+fuf,Pular,4900000,ASJP
+pa,Punjabi,43000000,CLDR
+puu,Punu,220000,CLDR
+pub,Purum,500,ASJP
+byx,Qaqet,15000,ASJP
+rki,Rakhine,3100000,Joshua Project
+thr,Rana Tharu,370000,CLDR
+rwo,Rawa,12000,ASJP
+rei,Reli,13000,ASJP
+ret,Reta,800,ASJP
+rgu,Ringgou,12000,ASJP
+rhg,Rohingya,1900000,CLDR
+ro,Romanian,20000000,CLDR
+rmy,Romany,610000,ASJP
+roo,Rotokas,12000,ASJP
+rug,Roviana,10000,CLDR
+nyn,Runyankore-Rukiga,3100000,CLDR
+ru,Russian,210000000,CLDR
+ksw,S'gaw Karen,2300000,ASJP
+sax,Sa,4000,ASJP
+apb,Sa'a,17000,ASJP
+aec,Sa'idi Arabic,27000000,ASJP
+sav,Saafi-Saafi,280000,CLDR
+hvn,Sabu,110000,ASJP
+sbk,Safwa,320000,ASJP
+sbm,Sagala,110000,ASJP
+saj,Sahu,7500,ASJP
+sch,Sakachep,,
+shq,Sala,24000,ASJP
+sbe,Saliba,3000,ASJP
+ayn,Sanaani Arabic,13000000,ASJP
+xsn,Sanga (Nigeria),18000,ASJP
+msc,Sankaran Maninka,100000,ASJP
+sa,Sanskrit,17000,CLDR
+sat,Santali,7800000,CLDR
+xsu,Sanumá,3500,ASJP
+skr,Saraiki,30000000,CLDR
+asj,Sari,7600,ASJP
+stw,Satawalese,500,ASJP
+szw,Sawai,12000,ASJP
+swr,Saweru,300,ASJP
+saw,Sawi,3500,ASJP
+gd,Scottish Gaelic,75000,CLDR
+snw,Selee,11000,ASJP
+seh,Sena,1500000,CLDR
+sr,Serbian,7200000,CLDR
+sqa,Shama-Sambuga,5000,ASJP
+ksb,Shambala,1100000,CLDR
+shj,Shatt,30000,ASJP
+kip,Sheshi Kham,,
+sle,Sholaga,24000,ASJP
+sn,Shona,14000000,CLDR
+bcv,Shoo-Minda-Nye,,
+pll,Shwe Palaung,230000,ASJP
+scn,Sicilian,4700000,ASJP
+bla,Siksiká,6600,CLDR
+akp,Siwu,72000,ASJP
+csy,Siyin Chin,11000,ASJP
+skv,Skou,700,ASJP
+sk,Slovak,6800000,CLDR
+sl,Slovenian,2000000,CLDR
+sob,Sobei,1000,ASJP
+sby,Soli,34000,ASJP
+csj,Songlai Chin,,
+sod,Songoora,85000,ASJP
+urw,Sop,2200,ASJP
+tvk,Southeast Ambrym,2000,ASJP
+nit,Southeastern Kolami,10000,ASJP
+biv,Southern Birifor,190000,ASJP
+luz,Southern Luri,1100000,CLDR
+rgs,Southern Roglai,,
+gso,Southwest Gbaya,220000,ASJP
+es,Spanish,510000000,CLDR
+sbs,Subiya,41000,ASJP
+apd,Sudanese Arabic,31000000,CLDR
+pga,Sudanese Creole Arabic,250000,ASJP
+tgo,Sudest,2400,ASJP
+six,Sumau,2600,ASJP
+sw,Swahili,190000000,CLDR
+sv,Swedish,13000000,CLDR
+acq,Ta'izzi-Adeni Arabic,12000000,ASJP
+tap,Taabwa,470000,ASJP
+tby,Tabaru,15000,ASJP
+tnm,Tabla,3800,ASJP
+klg,Tagakaulo,70000,ASJP
+tl,Tagalog,33000000,ASJP
+tgj,Tagin,63000,ASJP
+taw,Tai,,
+tg,Tajik,11000000,CLDR
+nho,Takuu,1800,ASJP
+tke,Takwane,370000,ASJP
+ta,Tamil,91000000,CLDR
+tdx,Tandroy,1300000,ASJP
+yer,Tarok,560000,ASJP
+tpf,Tarpia,630,ASJP
+nst,Tase Naga,99000,ASJP
+tpa,Taupota,1300,ASJP
+tsg,Tausug,1300000,CLDR
+tvn,Tavoyan,450000,Joshua Project
+tyx,Teke-Tyee,,
+te,Telugu,100000000,CLDR
+tet,Tetum,890000,CLDR
+tdt,Tetun Dili,370000,ASJP
+tcz,Thado Chin,350000,ASJP
+th,Thai,56000000,CLDR
+cth,Thaiphum Chin,,
+lth,Thur,120000,Joshua Project
+tcn,Tichurong,,
+tif,Tifal,3600,ASJP
+tig,Tigre,1100000,CLDR
+txq,Tii,,
+toi,Tonga (Zambia),2300000,CLDR
+to,Tongan,100000,CLDR
+ttl,Totela,1100,ASJP
+txo,Toto,1400,ASJP
+tsa,Tsaangi,32000,ASJP
+tkr,Tsakhur,17000,CLDR
+kdl,Tsikimba,160000,Joshua Project
+tsw,Tsishingini,100000,ASJP
+tn,Tswana,6500000,CLDR
+iou,Tuma-Irumu,1100,ASJP
+tr,Turkish,82000000,CLDR
+tvt,Tutsa Naga,25000,ASJP
+uk,Ukrainian,25000000,CLDR
+urt,Urat,7000,ASJP
+ur,Urdu,310000000,CLDR
+gel,ut-Ma'in,36000,ASJP
+ug,Uyghur,7800000,CLDR
+vaa,Vaagri Booli,9300,ASJP
+vgr,Vaghri,,
+vid,Vidunda,12000,ASJP
+vi,Vietnamese,92000000,CLDR
+wbi,Vwanji,42000,ASJP
+wbq,Waddar,200000,ASJP
+rro,Waima,12000,ASJP
+wja,Waja,60000,ASJP
+lgl,Wala,9800,ASJP
+wad,Wamesa,5000,ASJP
+jub,Wannu,,
+wnk,Wanukaka,10000,ASJP
+wsk,Waskia,20000,ASJP
+apw,Western Apache,14000,ASJP
+kuf,Western Katu,,
+kjl,Western Parbate Kham,44000,ASJP
+pnb,Western Punjabi,90000000,ASJP
+wlo,Wolio,65000,ASJP
+wro,Worrorra,8,ASJP
+xh,Xhosa,11000000,CLDR
+iyx,Yaka (Congo),36000,ASJP
+yaf,Yaka (Democratic Republic of Congo),900000,ASJP
+nce,Yale,600,ASJP
+yal,Yalunka,190000,ASJP
+ymp,Yamap,1900,ASJP
+yns,Yansi,100000,ASJP
+yao,Yao,3900000,ASJP
+yap,Yapese,6600,CLDR
+yuw,Yau (Morobe Province),2400,ASJP
+jnj,Yemsa,92000,ASJP
+yi,Yiddish,920000,CLDR
+tnm-x-yokari,Yokari,,
+yom,Yombe,940000,ASJP
+yo,Yoruba,32000000,CLDR
+zak,Zanaki,97000,ASJP
+zne,Zande (individual language),1600000,ASJP
+zaj,Zaramo,290000,ASJP
+zia,Zia,6600,ASJP
+ziw,Zigula,440000,ASJP
+zin,Zinza,200000,ASJP
+zlu,Zul,7000,ASJP

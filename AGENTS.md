@@ -22,8 +22,8 @@ git sparse-checkout set tools bars existing/en ai-made/<code>
 
 ## Steps
 
-1. Look in [`tracker.csv`](tracker.csv) for the language: `1` is a published text, `ai` is an AI draft only, `0` is missing.
-2. New language: `python3 tools/marks.py new CODE "Language" --from "which text it is based on"`. Use the ISO 639-3 code.
+1. Look in [`tracker.csv`](tracker.csv) for the language: `1` is a published text, `ai` is an AI draft only, `0` is missing. The `speakers` column shows which languages are used most.
+2. New language: `python3 tools/marks.py new CODE "Language" --from "which text it is based on"`. Use the ISO 639-3 code. Add a line for it to `speakers.csv` if you can name a source for the number.
 3. See what is left: `python3 tools/marks.py todo CODE`.
 4. Read the passage in an open Bible: `python3 tools/marks.py show existing/en/BSB.json "Ruth 1"`.
 5. Translate one chapter into a file such as `ruth-1.json`, kept outside the repo: `{"Ruth 1:1": "…", "Ruth 1:2": "…"}`. Use the English book names and King James verse numbers.
