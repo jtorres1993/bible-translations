@@ -640,7 +640,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-The first 25 drafts have all 66 books (31,102 verses, King James numbering). The next five hold only the books that no free published Bible in the language has. Slovak, the last, is started: 39 of its 39 missing Old Testament books are there.
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The other six hold only the books that no free published Bible in the language has.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -674,7 +674,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Malay](ai-made/zlm/zlm.json) | `zlm` | 39 Old Testament books: 20 converted from a modern Indonesian Bible, 19 from the old Malay Bible | The 20 read well but freely, as their source does. The 19 (Numbers, Chronicles, Job, Psalms, Song of Solomon, Jeremiah to Haggai except Jonah) keep an old-fashioned style |
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
 | [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
-| [Slovak](ai-made/sk/sk.json) | `sk` | Started: Genesis to Malachi, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
+| [Slovak](ai-made/sk/sk.json) | `sk` | The whole Old Testament, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
