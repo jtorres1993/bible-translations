@@ -16,6 +16,7 @@ usage:
   python3 tools/marks.py put CODE verses.json --made-by ai --model "Claude" [--how written]   add or change verses
   python3 tools/marks.py put CODE verses.json --made-by human --by NAME
   python3 tools/marks.py review CODE "John 3" --reviewer NAME                 a speaker has read these and they are right
+  python3 tools/marks.py refresh CODE                                         write the USFM, catalog.csv and the tracker again, for example after a merge
 
 verses.json is {"John 3:16": "text", ...}. CODE is a folder in ai-made/. Only a person who speaks the language may use
 `review`. AI must not, even when it has checked its own work.
@@ -254,6 +255,11 @@ def review(args):
     print(done, "verses marked as reviewed by", args.reviewer)
 
 
+def refresh(args):
+    save(load(f"ai-made/{args.code}/{args.code}.json"))
+    print("wrote everything that is made from", args.code)
+
+
 def tidy(data):
     """marks in the order of the Bible"""
     order = {b: i for i, b in enumerate(shape())}
@@ -292,8 +298,9 @@ def main():
     a.add_argument("--made-by", choices=["ai", "ai+human", "human"], required=True); a.add_argument("--model"); a.add_argument("--by")
     a.add_argument("--how", choices=["written", "converted", "corrected"], default="written"); a.add_argument("--replace", action="store_true")
     a = s.add_parser("review"); a.add_argument("code"); a.add_argument("ref"); a.add_argument("--reviewer", required=True)
+    a = s.add_parser("refresh"); a.add_argument("code")
     args = p.parse_args()
-    {"show": show, "todo": todo, "new": new, "put": put, "review": review}[args.command](args)
+    {"show": show, "todo": todo, "new": new, "put": put, "review": review, "refresh": refresh}[args.command](args)
 
 
 if __name__ == "__main__":

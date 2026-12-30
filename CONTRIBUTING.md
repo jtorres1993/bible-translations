@@ -18,7 +18,7 @@ It is best when the reviewer is not the person who made the correction, but it i
 
 ## Draft missing books with Claude or another AI
 
-Open the repo in Claude Code, or another AI tool that can run commands, and ask for what you want, for example:
+**[AI-GUIDE.md](AI-GUIDE.md) takes you through it step by step**, with text to paste into your AI, also if it can only chat. In short: open the repo in Claude Code, or another AI tool that can run commands, and ask for what you want, for example:
 
 > Translate the book of Ruth into Betawi and open a pull request.
 

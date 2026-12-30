@@ -4,6 +4,8 @@ A [tracker](#tracker-what-is-missing) of all the Bibles that are currently free 
 
 **Thank you to the [Free Use Bible API](https://bible.helloao.org) by [AO Lab](https://github.com/HelloAOLab/bible-api).** Most of the Bibles here came through their free, open collection. They have not reviewed or endorsed this project. **[See every source](#where-the-bibles-came-from).**
 
+**Do you use Claude, ChatGPT or another AI?** You can help fill the gaps. **[Follow the step-by-step guide](AI-GUIDE.md).**
+
 Every Bible here is marked as made by AI or already published:
 
 | | Folder | What it is |
@@ -741,7 +743,7 @@ If you speak one of the languages with an AI-made draft, the most useful thing y
 
 - **Report a mistake:** open an issue with the language, the verse, and what it should say.
 - **Correct or review verses:** [CONTRIBUTING.md](CONTRIBUTING.md) shows how to fix a verse and record that you have checked it.
-- **Draft missing books with your own AI:** open this repo in Claude Code or a similar tool and ask for a book and a language. [AGENTS.md](AGENTS.md) gives it the rules.
+- **Draft missing books with your own AI:** [AI-GUIDE.md](AI-GUIDE.md) shows how, from choosing a language to sending it in, with text to paste into your AI.
 - **Fix a word everywhere:** the lists in `sources/` are plain text. Say in your issue or pull request which word is wrong and what it should be.
 - **Fill a gap:** if you know a freely licensed text of a book the tracker shows as missing, open an issue with a link to it and to its licence.
 

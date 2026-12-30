@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-People use Claude and other AI assistants to add translations here. If you are one, follow this guide. For people, [CONTRIBUTING.md](CONTRIBUTING.md) says the same in fewer words.
+People use Claude and other AI assistants to add translations here. If you are one, follow this guide. It holds the rules and the short version of the steps. **Read [AI-GUIDE.md](AI-GUIDE.md) before you draft anything:** it explains each step, the language test, how to check your work and what to do about conflicts. For people, [CONTRIBUTING.md](CONTRIBUTING.md) says the same in fewer words.
 
 ## What you may change
 
@@ -23,13 +23,13 @@ git sparse-checkout set tools bars existing/en ai-made/<code>
 ## Steps
 
 1. Look in [`tracker.csv`](tracker.csv) for the language: `1` is a published text, `ai` is an AI draft only, `0` is missing. The `speakers` column shows which languages are used most.
-2. New language: `python3 tools/marks.py new CODE "Language" --from "which text it is based on"`. Use the ISO 639-3 code. Add a line for it to `speakers.csv` if you can name a source for the number.
+2. New language: `python3 tools/marks.py new CODE "Language" --from "which text it is based on"`. If the language is in `tracker.csv`, use the code from there, and otherwise its ISO 639-3 code. Add a line for it to `speakers.csv` if you can name a source for the number.
 3. See what is left: `python3 tools/marks.py todo CODE`.
 4. Read the passage in an open Bible: `python3 tools/marks.py show existing/en/BSB.json "Ruth 1"`.
 5. Translate one chapter into a file such as `ruth-1.json`, kept outside the repo: `{"Ruth 1:1": "…", "Ruth 1:2": "…"}`. Use the English book names and King James verse numbers.
 6. Add it: `python3 tools/marks.py put CODE ruth-1.json --made-by ai --model "your model's name"`.
 7. Read it again beside the English and correct it: `python3 tools/marks.py show CODE "Ruth 1" --beside existing/en/BSB.json`.
-8. Run `python3 tools/check.py CODE`, then open a pull request for that language alone.
+8. Run `python3 tools/check.py CODE`, then open a pull request for that language alone. If it conflicts with `main`, [don't merge the lists by hand](AI-GUIDE.md#when-something-goes-wrong).
 
 ## Rules
 
