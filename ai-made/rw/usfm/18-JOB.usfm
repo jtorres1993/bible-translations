@@ -750,27 +750,409 @@
 \v 25 Nabahitiraga inzira banyuramo nkabayobora ndi umutware wabo. Nuko nkabana na bo nk’umwami mu ngabo ze, nk’umuntu uhumuriza abapfushije.
 \c 30
 \p
+\v 1 “Ariko ubu abato kuri jye baranshinyagurira, bo nari kwanga kuragiza ba se n’imbwa zirinda intama zanjye.
+\v 2 Amaboko yabo yari kumarira iki ko bari barashizemo imbaraga?
+\v 3 Ubukene n’inzara byarabahuhuye, bahekenya ubutaka bwumye, nijoro bahekenya ubutaka bwo mu kidaturwa cyabaye amatongo.
+\v 4 Basoromaga imboga za maluva mu gihuru, bakarya imizi y’igiti cy’umurotemu.
+\v 5 Birukanywe mu bandi bantu, babavugiriza induru nk’abajura,
+\v 6 bituma batura ku mikingo y’imigezi ikama, mu bitare no mu myobo yo mu butaka.
+\v 7 Batakiraga mu bihuru, bakihina hamwe munsi y’ibisura.
+\v 8 Bari urubyaro rutagira ubwenge rutagira n’izina, birukanwa mu gihugu.
+\v 9 None baranshinyagurira mu ndirimbo zabo, nabaye iciro ry’imigani muri bo.
+\v 10 Baranzinukwa bakangira kure, ntibatinya kuncira mu maso.
+\v 11 Kubera ko Imana yadohoye injishi y’umuheto wanjye ikambabaza, na bo ntibacyifata imbere yanjye.
+\v 12 Agatsiko k’abanyarugomo karahaguruka iburyo bwanjye, bagatega ibirenge byanjye imitego, bakarunda igitaka ngo bangote bantere.
+\v 13 Basenya inzira yanjye, bakungukira ku kurimbuka kwanjye nta wubakumira.
+\v 14 Binjira nk’abaca mu cyuho kinini cy’inkike, bagakomeza kwisukiranya banyuze mu matongo.
+\v 15 Ibiteye ubwoba byangabijwe, binyaga icyubahiro cyanjye nk’umuyaga ukijyanye, kugubwa neza kwanjye guhita nk’igicu.
+\v 16 None ubugingo bwanjye bushirira muri jye, iminsi y’umubabaro yaramfashe irankomeza.
+\v 17 Ijoro rintobora amagufwa, ububabare bumpekenya ntibujya butuza.
+\v 18 Afata umwambaro wanjye n’ingufu nyinshi, akamfatira ku ijosi ry’ikanzu yanjye.
+\v 19 Anjugunya mu byondo, mpinduka nk’umukungugu n’ivu.
+\v 20 Ndagutakira ngo untabare ntunsubize, nahaguruka ukanyitegereza gusa.
+\v 21 Warampindutse ungirira nabi nta mpuhwe, undwanya ukoresheje ukuboko kwawe gukomeye.
+\v 22 Unshikura hasi unjugunya mu muyaga, ukanshorera imbere yawo, unterera hirya no hino mu nkubi y’umuyaga.
+\v 23 Ni koko nzi ko uzanshora mu rupfu, aho ibinyabuzima byose byagenewe kujya.
+\v 24 Nyamara nta wutega ukuboko umuntu washenywe n’ibyago iyo atabaza mu makuba ye.
+\v 25 Sinigeze ndirira abari mu byago se? Umutima wanjye ntiwagiriraga abatindi agahinda?
+\v 26 Ariko ubwo nari niringiye icyiza haje ikibi, ntegereje umucyo hagwa umwijima.
+\v 27 Mu nda harivumbagatanya sinshobora kuruhuka, mpanganye n’iminsi y’umubabaro.
+\v 28 Ngenda narirabuye, nyamara si izuba ryanyirabuje. Mpagarara mu iteraniro ngatabaza.
+\v 29 Nabaye umuvandimwe w’ingunzu, mbana n’imbuni.
+\v 30 Uruhu rwanjye rurirabura rugashishuka, umuriro ugatwika amagufwa yanjye.
+\v 31 Inanga yanjye isigaye ivuga indirimbo z’icyunamo, umwironge wanjye ukavuga ijwi ry’abarira.
 \c 31
 \p
+\v 1 “Nagiranye isezerano n’amaso yanjye. None se nashoboraga nte gutumbira umukobwa w’isugi mwifuza?
+\v 2 Mbese umugabane utangwa n’Imana iri hejuru ni uwuhe? Umurage uturuka ku Mana Ishoborabyose iri mu ijuru ni uwuhe?
+\v 3 Mbese abarenganya abandi ntibagerwaho n’ibyago, inkozi z’ibibi zikagerwaho n’amakuba?
+\v 4 Ntibona inzira zanjye se, ikabara buri ntambwe ntera?
+\v 5 Niba naragendeye mu binyoma cyangwa ikirenge cyanjye kikihutira uburiganya,
+\v 6 Imana impime ku munzani utabeshya kugira ngo imenye ubunyangamugayo bwanjye.
+\v 7 Niba intambwe zanjye zarateshutse ku nzira, umutima wanjye ugakurikira amaso yanjye, cyangwa ibiganza byanjye bikandura,
+\v 8 undi muntu arakarya ibyo nabibye, imyaka yanjye irakarandurwa!
+\v 9 Niba umutima wanjye wararehejwe n’umugore w’umuturanyi wanjye, cyangwa niba narubikiriye ku muryango we,
+\v 10 umugore wanjye na we arasye impeke z’undi, abandi bagabo baryamane na we.
+\v 11 Kuko icyo cyaba ari icyaha giteye ishozi, ikibi gikwiriye gucirwa urubanza.
+\v 12 Ni umuriro ugurumana ukagera ikuzimu muri Abadoni, warandurana n’imizi imyaka yanjye yose.
+\v 13 Niba naranze kumva ikirego cy’umugaragu wanjye cyangwa icy’umuja wanjye igihe banganyiraga ibyo nabakoreye,
+\v 14 nzakora iki Imana nihaguruka ngo ice urubanza? Nzayisubiza iki nimbazwa ibyo nakoze?
+\v 15 Uwandemeye mu nda ya mama si we na bo wabaremye? Si umwe watubumbiye mu nda za ba mama?
+\v 16 Niba narimye abakene ibyo bifuzaga, cyangwa nkareka amaso y’umupfakazi agahera mu kirere ategereje,
+\v 17 niba naririye agace kanjye k’umutsima jyenyine ntagasangire n’imfubyi,
+\v 18 kandi kuva mu busore bwanjye narayireraga nka se, nkayobora umupfakazi kuva nkiva mu nda ya mama,
+\v 19 niba narabonye umuntu yicwa no kubura imyambaro cyangwa umutindi utagira igishura,
+\v 20 umutima we ntumpere umugisha kubera ko namususurukije ubwoya bw’intama zanjye,
+\v 21 niba narabanguriye imfubyi ukuboko kuko nabonaga mfite abanshyigikira ku irembo ry’umugi,
+\v 22 ukuboko kwanjye kurakava ku rutugu, gushikuke mu ngingo yako!
+\v 23 Kuko ntinya ibyago bituruka ku Mana, kandi sinabasha kunesha icyubahiro cyayo gihebuje.
+\v 24 Niba nariringiye zahabu cyangwa nkabwira zahabu itavangiye nti ‘Ni wowe nishingikirijeho,’
+\v 25 niba narishimiye ubutunzi bwanjye bwinshi kubera ko ukuboko kwanjye kwari kwararonse byinshi,
+\v 26 niba naritegereje izuba rirabagirana cyangwa ukwezi kugenda gufite ubwiza buhebuje,
+\v 27 umutima wanjye ukareheka rwihishwa, ngasoma ikiganza cyanjye nkacyerekeza kuri byo,
+\v 28 na byo byaba ari ikibi gikwiriye gucirwa urubanza, kuko naba narihakanye Imana iri hejuru.
+\v 29 Niba narishimiye kurimbuka k’umwanzi wanjye, cyangwa nkanezerwa igihe ikibi cyamugwiririye,
+\v 30 kandi sinaretse akanwa kanjye ngo gakore icyaha cyo kumuvuma musabira gupfa,
+\v 31 niba abo mu rugo rwanjye bataravuze bati ‘Ni nde utariye ngo ahage?’
+\v 32 kandi nta munyamahanga byabaye ngombwa ko arara mu nzira, kuko umuryango wanjye wahoraga ukinguriwe umugenzi,
+\v 33 niba naratwikiriye ibicumuro byanjye nka Adamu, mpisha icyaha cyanjye mu mutima,
+\v 34 kubera ko natinyaga cyane imbaga y’abantu, agasuzuguro k’imiryango kakankura umutima, bigatuma nceceka sinkandagire hanze,
+\v 35 (iyaba hari unyumva! Dore umukono wanjye. Ishoborabyose ninsubize, undega yandike ikirego.
+\v 36 Koko icyo kirego nagishyira ku rutugu rwanjye, nkacyambara nk’ikamba.
+\v 37 Natanga ibisobanuro bya buri ntambwe nateye, nkegera Imana nk’igikomangoma.)
+\v 38 Niba ubutaka bwanjye buntakira bunshinja, imirongo yabwo nahinze ikaririra hamwe,
+\v 39 niba narariye umusaruro wabwo ntishyuye cyangwa nkavuna umutima w’ababukodeshaga,
+\v 40 amahwa arakamera mu mwanya w’ingano, n’ibyatsi binuka bimere mu mwanya wa sayiri.” Aho ni ho amagambo ya Yobu arangiriye.
 \c 32
 \p
+\v 1 Nuko abo bagabo batatu bareka gusubiza Yobu kuko yibonagaho gukiranuka.
+\v 2 Ibyo byarakaje Elihu mwene Barakeli w’Umubuzi, wo mu muryango wa Ramu. Yarakariye Yobu cyane kuko yihaga ukuri aho kuguha Imana.
+\v 3 Yarakariye cyane n’incuti eshatu za Yobu kuko zananiwe kugaragaza ko Yobu yari mu makosa, nyamara zikamuciraho iteka.
+\v 4 Elihu yari yarategereje ngo abone kuvugisha Yobu, kuko abo bandi bamurutaga ubukuru.
+\v 5 Ariko abonye ko abo bagabo batatu batagifite icyo basubiza, ararakara cyane.
+\v 6 Nuko Elihu mwene Barakeli w’Umubuzi aravuga ati “Jye ndi muto, mwe muri bakuru. Ni cyo cyatumye ngira amasonisoni, ntinya kubabwira ibyo nzi.
+\v 7 Nibwiraga ko abakuze ari bo bakwiriye kuvuga, ko imyaka myinshi ari yo ikwiriye kwigisha ubwenge.
+\v 8 Ariko mu muntu harimo umwuka, ari wo mwuka w’Ishoborabyose umuha gusobanukirwa.
+\v 9 Abakuze si bo bonyine bafite ubwenge, n’abasheshe akanguhe si bo bonyine basobanukiwe ubutabera.
+\v 10 Ni cyo gituma mvuga nti ‘Nimuntege amatwi, nanjye mbabwire ibyo nzi.’
+\v 11 Koko narategereje igihe mwavugaga, ntega amatwi uko mwungurana ibitekerezo. Igihe mwashakishaga amagambo,
+\v 12 nabateze amatwi nitonze rwose. Ariko nta wagaragaje ko Yobu yari mu makosa, nta n’umwe muri mwe wanyomoje ibyo yaburanaga.
+\v 13 Ntimuvuge rero muti ‘Twabonye ubwenge. Imana abe ari yo imuvuguruza, ntibibe umuntu.’
+\v 14 Nyamara Yobu si jye yerekejeho amagambo ye, kandi sinzamusubiza nkoresheje impamvu mwatanze.
+\v 15 Incuti za Yobu zaguye mu kantu, nta cyo zigifite cyo kuvuga, amagambo yazishiranye.
+\v 16 None se nkwiriye gukomeza gutegereza ko bacecetse, bahagaze aho batagisubiza?
+\v 17 Nanjye ngiye gusubiza, ni koko ngiye kuvuga ibyo nzi.
+\v 18 Kuko nuzuye amagambo, umwuka uri muri jye ukaba umpatira kuvuga.
+\v 19 Dore mu nda yanjye hameze nka divayi yabuze aho ihumekera, hagiye guturika nk’uruhago rushya rw’uruhu rurimo divayi.
+\v 20 Nkwiriye kuvuga ngo nduhuke, mbumbure iminwa nsubize.
+\v 21 Nta we nzabogamiraho, nta muntu nzashyeshyenga.
+\v 22 Kuko ntazi gushyeshyenga, naho ubundi Umuremyi wanjye yahita ankura ku isi.
 \c 33
 \p
+\v 1 “Ariko noneho Yobu we, umva ibyo mvuga, utege amatwi amagambo yanjye yose.
+\v 2 Dore ngiye kubumbura akanwa, ibyo ngiye kuvuga biri ku isonga y’ururimi rwanjye.
+\v 3 Amagambo yanjye ava mu mutima ugororotse, iminwa yanjye ivuga ibyo nzi nta buryarya.
+\v 4 Umwuka w’Imana ni wo wandemye, umwuka w’Ishoborabyose ni wo umpa ubugingo.
+\v 5 Niba ubishoboye nyomoza, tegura ibyo uburana uhagarare imbere yanjye.
+\v 6 Imbere y’Imana turareshya, nanjye nabumbwe mu ibumba.
+\v 7 Koko ntukwiye gukuka umutima untinya, kandi ukuboko kwanjye ntikuzakuremerera.
+\v 8 Wavuze numva, kandi dore amagambo numvise wavuze,
+\v 9 ‘Nta kizinga mfite, nta gicumuro nakoze. Ndaboneye, nta kibi kindimo.
+\v 10 Nyamara Imana ishaka impamvu zo kundega, ikamfata nk’umwanzi wayo.
+\v 11 Ifungira ibirenge byanjye mu mbago, igenzura inzira zanjye zose.’
+\v 12 Dore muri ibyo nta kuri ufite. Ndagusubiza ko Imana iruta umuntu.
+\v 13 Kuki uyitotombera uvuga ko nta cyo isubiza ku byo umuntu ayibaza?
+\v 14 Kuko Imana ivuga mu buryo bumwe cyangwa ubundi, nyamara ntihagire ubimenya.
+\v 15 Mu nzozi, mu byo abantu berekwa nijoro, igihe ibitotsi byinshi bibafashe basinziriye ku buriri bwabo,
+\v 16 ibazibura amatwi, ikabatera ubwoba ibaburira,
+\v 17 kugira ngo ihindure umuntu areke gukora ikibi, imurinde ubwibone,
+\v 18 irinde ubugingo bwe kumanuka mu rwobo, ikize ubuzima bwe ngo aticishwa inkota.
+\v 19 Umuntu kandi ahanishwa ububabare ari ku buriri bwe, amagufwa ye agahora amurya,
+\v 20 bigatuma yanga umutsima we, umutima we ukazinukwa ibyokurya yakundaga cyane.
+\v 21 Inyama ze zirashira ntizongere kugaragara, amagufwa ye yari ahishe agasongoka.
+\v 22 Yegera urwobo, ubugingo bwe bukegera intumwa z’urupfu.
+\v 23 Ariko iyo afite intumwa imurengera, umuhuza umwe mu gihumbi, wo kumwereka ibimukwiriye,
+\v 24 akamugirira ubuntu akavuga ati ‘Murinde kumanuka mu rwobo, nabonye incungu ye,’
+\v 25 umubiri we ugarura itoto ukamera nk’uw’umwana, akongera kumera nk’uko yari ameze mu busore bwe.
+\v 26 Asenga Imana ikamugirira ubutoni, akayibona mu maso akavuza impundu, Imana ikamusubiza gukiranuka kwayo.
+\v 27 Ni bwo aririmbira imbere y’abantu ati ‘Naracumuye, ngoreka ibitunganye, nyamara sinahawe igihano nari nkwiriye.
+\v 28 Yacunguye ubugingo bwanjye ngo ntamanuka mu rwobo, nzabaho mbone umucyo.’
+\v 29 Dore ibyo byose Imana ibikorera umuntu kabiri ndetse no gatatu,
+\v 30 kugira ngo igarure ubugingo bwe ibukure mu rwobo, amurikirwe n’umucyo w’ubugingo.
+\v 31 Yobu, ita ku byo mvuga untege amatwi, ceceka mvuge.
+\v 32 Ariko niba ufite icyo uvuga, nsubiza. Vuga kuko nifuza kugaragaza ko uri umwere.
+\v 33 Niba nta cyo ufite, untege amatwi. Ceceka nkwigishe ubwenge.”
 \c 34
 \p
+\v 1 Elihu akomeza avuga ati
+\v 2 “Mwa banyabwenge mwe, nimwumve amagambo yanjye, mwa bajijutse mwe, nimuntege amatwi.
+\v 3 Kuko ugutwi gusuzuma amagambo nk’uko akanwa gasogongera ibyokurya.
+\v 4 Nimureke twihitiremo igitunganye, twigire hamwe kumenya icyiza.
+\v 5 Kuko Yobu yavuze ati ‘Ndi umukiranutsi, nyamara Imana yanyimye ubutabera.
+\v 6 Mbese nabeshya ku rubanza rwanjye? Igikomere cyanjye ntigikira nubwo nta gicumuro nakoze.’
+\v 7 Ni nde umeze nka Yobu, unywa agasuzuguro nk’unywa amazi?
+\v 8 Yifatanya n’inkozi z’ibibi, akagendana n’abagome.
+\v 9 Kuko yavuze ati ‘Kuba umuntu yishimira Imana nta cyo bimwungura.’
+\v 10 Nuko mwa bantu b’abanyabushishozi mwe, nimuntege amatwi. Ntibikabeho ko Imana ikora ikibi, cyangwa ko Ishoborabyose irenganya!
+\v 11 Kuko yitura umuntu ikurikije ibikorwa bye, igatuma agerwaho n’ingaruka z’imigenzereze ye.
+\v 12 Ni ukuri rwose, Imana ntikora ibibi, Ishoborabyose ntigoreka ubutabera.
+\v 13 Ni nde wayishinze isi? Ni nde wayihaye gutegeka isi yose?
+\v 14 Iramutse ibyiyemeje mu mutima wayo, ikisubiriza Umwuka wayo n’umwuka itanga wo guhumeka,
+\v 15 ibifite umubiri byose byapfira rimwe, abantu bagasubira mu mukungugu.
+\v 16 Niba ufite ubushishozi, umva ibi, utege amatwi amagambo yanjye.
+\v 17 Mbese uwanga ubutabera yashobora gutegeka? Uzaciraho iteka Umukiranutsi w’inyambaraga,
+\v 18 ubwira abami ati ‘Nta cyo mumaze!’ akabwira abanyacyubahiro ati ‘Muri abagome,’
+\v 19 we utabogamira ku bikomangoma, ntarutishe umukire umukene? Kuko bose ari umurimo w’amaboko ye.
+\v 20 Bapfa mu kanya gato, mu gicuku. Abantu barajugumira bagashiramo umwuka, abanyambaraga bagakurwaho nta kuboko k’umuntu kubigizemo uruhare.
+\v 21 Kuko amaso ye ari ku nzira z’umuntu, akabona intambwe yose atera.
+\v 22 Nta mwijima cyangwa igicucu cy’icuraburindi inkozi z’ibibi zakwihishamo.
+\v 23 Kuko bitari ngombwa ko Imana yongera gusuzuma umuntu cyangwa ngo imuhamagare ayegere imucire urubanza.
+\v 24 Imenagura abanyambaraga itabanje kubaririza, igashyira abandi mu myanya yabo.
+\v 25 Izi rero ibikorwa byabo, ikabahirika nijoro bakajanjagurika.
+\v 26 Ibahanira ubugome bwabo ibakubitira ku karubanda,
+\v 27 kuko bayiteye umugongo, ntibagire n’imwe mu nzira zayo bitaho.
+\v 28 Batumye gutaka kw’abakene kugera imbere yayo, yumva gutabaza kw’abababaye.
+\v 29 Ariko iyo icecetse, ni nde wayiciraho iteka? Iyo ihishe mu maso hayo, ni nde wayibona? Nyamara ikomeza kugenzura umuntu ku giti cye n’ishyanga ryose,
+\v 30 kugira ngo abatita ku Mana be gutegeka cyangwa ngo batege abantu imitego.
+\v 31 Tuvuge ko umuntu abwiye Imana ati ‘Nihanganiye igihano cyanjye, sinzongera gucumura.
+\v 32 Nyigisha ibyo ntabona. Niba narakoze ikibi, sinzongera kugikora.’
+\v 33 Mbese Imana ikwiye kukwitura uko wowe ubishaka kuko wanze uko yo ibishaka? Ni wowe ugomba guhitamo, si jye. None mbwira icyo uzi.
+\v 34 Abanyabushishozi bazambwira, n’abanyabwenge banyumva bazavuga bati
+\v 35 ‘Yobu avuga ibyo atazi, amagambo ye nta bushishozi burimo.’
+\v 36 Iyaba Yobu yageragezwaga mu buryo bwose bushoboka kuko asubiza nk’umugome!
+\v 37 Kuko ku cyaha cye yongeraho kwigomeka, agakomera amashyi hagati yacu, akarushaho kuvuga amagambo arwanya Imana.”
 \c 35
 \p
+\v 1 Elihu yongera kuvuga ati
+\v 2 “Mbese urabona ko ibyo bitunganye? Uravuga uti ‘Ndi umukiranutsi kurusha Imana.’
+\v 3 Kuko ubaza uti ‘Bimariye iki? Kwirinda icyaha binyungura iki?’
+\v 4 Ngiye kugusubiza, nsubize n’incuti zawe.
+\v 5 Uburira amaso mu ijuru urebe, witegereze ibicu biri hejuru yawe cyane.
+\v 6 Nucumura hari icyo uzaba utwaye Imana? Nugwiza ibicumuro byawe uzaba uyikoze iki?
+\v 7 Nukiranuka se hari icyo uzayiha? Ni iki izahabwa n’ukuboko kwawe?
+\v 8 Ubugome bwawe bugira icyo butwara umuntu nkawe gusa, no gukiranuka kwawe kugira icyo kumarira mwene muntu gusa.
+\v 9 Abantu barataka kubera gukandamizwa bikabije, bakinginga ngo bakizwe ukuboko kw’abanyambaraga.
+\v 10 Ariko nta wubaza ati ‘Imana yandemye iri he, yo iduha indirimbo nijoro,
+\v 11 ikatwigisha byinshi kurusha inyamaswa zo ku isi, ikaduha ubwenge buruta ubw’inyoni zo mu kirere?’
+\v 12 Aho ni ho batakira, ariko nta gisubizo Imana ibaha kubera ubwibone bw’inkozi z’ibibi.
+\v 13 Ni ukuri Imana ntiyumva gutakamba kw’ubusa, Ishoborabyose ntikwitaho.
+\v 14 None se yakumva ite uvuga ko utayibona, ko urubanza rwawe ruri imbere yayo kandi ko ugomba kuyitegereza,
+\v 15 ukongeraho ko mu burakari bwayo itigeze ihana cyangwa ngo yite cyane ku bupfapfa?
+\v 16 Nuko Yobu abumburira ubusa akanwa ke, akagwiza amagambo avuga ibyo atazi.”
 \c 36
 \p
+\v 1 Elihu akomeza avuga ati
+\v 2 “Nyihanganira akandi kanya, nkwereke ko hakiri ibindi byo kuvuga mvuganira Imana.
+\v 3 Ubumenyi bwanjye mbuvana kure, kandi nzahamya ko Umuremyi wanjye ari intabera.
+\v 4 Kuko koko nta binyoma biri mu magambo yanjye, uri kumwe n’ufite ubumenyi butunganye.
+\v 5 Ni ukuri Imana irakomeye ariko nta wo isuzugura, irakomeye mu bushobozi bwo gusobanukirwa.
+\v 6 Ntireka umugome ngo akomeze kubaho, ahubwo irenganura abababaye.
+\v 7 Ntikura amaso ku bakiranutsi, ahubwo ibicarana n’abami ku ntebe z’ubwami, ikabashyira hejuru iteka ryose.
+\v 8 Iyo abantu baboheshejwe iminyururu, bakagwa mu migozi y’umubabaro,
+\v 9 ibagaragariza ibyo bakoze n’ukuntu bacumuye babitewe n’ubwibone.
+\v 10 Ibazibura amatwi ngo bemere gukosorwa, ikabategeka kuzibukira ibibi.
+\v 11 Nibayumvira bakayikorera, bazarangiza iminsi yabo baguwe neza, barangize imyaka yabo bishimye.
+\v 12 Ariko nibatumvira bazicishwa inkota, bapfe badafite ubumenyi.
+\v 13 Abatita ku Mana mu mitima yabo babika inzika, n’iyo ibaboshye ntibatabaza.
+\v 14 Bapfa bakiri abasore, bapfira mu bagabo bakora uburaya mu ngoro z’ibigirwamana.
+\v 15 Imana ikiza abababaye ikoresheje imibabaro yabo, ikabazibura amatwi igihe bakandamizwa.
+\v 16 Koko yagukuye mu menyo y’amakuba ikujyana ahantu hagari hisanzuye, ku meza yuzuye ibyokurya byiza.
+\v 17 Ariko ubu uremerewe n’urubanza rukwiriye abagome, urubanza n’ubutabera byagufashe bikugundira.
+\v 18 Uramenye ntihakagire ugushukisha ubutunzi, ntureke ngo ruswa nyinshi ikuyobye.
+\v 19 Mbese ubutunzi bwawe cyangwa imbaraga zawe zose ukoresha byakurinda amakuba?
+\v 20 Ntukifuze ijoro abantu baburirwamo irengero bavuye mu ngo zabo.
+\v 21 Witondere kudahindukirira ibibi, kuko ari byo wahisemo aho kwemera kubabazwa.
+\v 22 Dore Imana ishyizwe hejuru n’ububasha bwayo. Ni nde wigisha nka yo?
+\v 23 Ni nde wayigeneye inzira inyuramo, cyangwa ngo ayibwire ati ‘Wakoze nabi’?
+\v 24 Ujye wibuka gusingiza umurimo wayo abantu baririmbye bashima.
+\v 25 Abantu bose barawubonye, bawitegereza bari kure.
+\v 26 Ni koko Imana irakomeye ku buryo burenze ibyo twamenya, umubare w’imyaka yayo nturondoreka.
+\v 27 Kuko izamura udutonyanga tw’amazi, tukavamo imvura itonyanga ivuye mu gihu.
+\v 28 Ibicu biyisuka ku bantu, ikabagwaho ari nyinshi.
+\v 29 Byongeye kandi, ni nde wasobanukirwa uko ibicu bisanzara, cyangwa uko inkuba ihinda iturutse mu ihema ryayo?
+\v 30 Reba uko inyanyagiza imirabyo yayo impande zose ziyikikije, igatwikira imuhengeri mu nyanja.
+\v 31 Kuko ari byo ikoresha icira amahanga imanza kandi igatanga ibyokurya byinshi.
+\v 32 Yuzuza imirabyo mu biganza byayo, ikayitegeka gukubita aho yayitumye.
+\v 33 Guhinda kw’inkuba gutangaza ko ihari, ndetse n’inka zumva ko inkubi y’umuyaga ibyutse.
 \c 37
 \p
+\v 1 “Ibyo bituma n’umutima wanjye utera cyane, ugasimbuka ukava mu mwanya wawo.
+\v 2 Nimutege amatwi mwumve neza ijwi rye rihinda nk’inkuba n’umuriri uva mu kanwa ke.
+\v 3 Arekurira umurabyo we munsi y’ijuru ryose, akawohereza ku mpera z’isi.
+\v 4 Hakurikira urusaku ruhinda cyane, agahindisha inkuba ijwi rye ry’icyubahiro. Iyo ijwi rye ryumvikanye ntakumira umurabyo.
+\v 5 Imana ihindisha inkuba ijwi ryayo mu buryo butangaje, ikora ibikomeye tudashobora gusobanukirwa.
+\v 6 Kuko ibwira urubura iti ‘Gwa ku isi,’ ikabwira imvura y’urujojo iti ‘Isuke uri imvura y’amahindu!’
+\v 7 Ifunga ikiganza cya buri muntu kugira ngo abantu bose bamenye umurimo wayo.
+\v 8 Inyamaswa zo mu gasozi zinjira mu bwihisho bwazo, zikituriza mu masenga yazo.
+\v 9 Inkubi y’umuyaga isohoka mu cyumba cyayo, imbeho ikazanwa n’imiyaga ikaze y’amajyaruguru.
+\v 10 Umwuka w’Imana utuma amazi avamo urubura, amazi agari agakonja agahinduka urubura.
+\v 11 Yuzuza ibicu ubuhehere, ikabinyuzamo imirabyo yayo ikayisakaza hirya no hino.
+\v 12 Birazenguruka bikizunguriza aho ibiyoboye, bigasohoza ibyo ibitegeka byose ku isi yose.
+\v 13 Byaba ari ibyo guhana cyangwa ibyo kugirira igihugu cyayo, ibisohoza ku bw’urukundo rwayo rudahinduka.
+\v 14 Yobu we, umva ibi, hagarara witegereze ibitangaza by’Imana.
+\v 15 Uzi uko Imana yohereza ibicu cyangwa igatuma umurabyo urabya?
+\v 16 Usobanukiwe uko ibicu bireremba mu kirere, ibyo bitangaza by’Ufite ubumenyi butunganye?
+\v 17 Wowe imyambaro yawe ishyuha igihe igihugu gituje munsi y’umuyaga uturuka mu majyepfo,
+\v 18 wabasha se kurambura ijuru nka yo, rigasubiza ubushyuhe nk’indorerwamo y’umuringa w’umushongi?
+\v 19 Twereke icyo twabwira Imana, kuko tudashobora gutegura ibyo tuburana mu maso hacu hatwikiriwe n’umwijima.
+\v 20 Mbese hari ukwiye kuyibwira ko nshaka kuvuga? Ese umuntu yasaba kumirwa?
+\v 21 Ubu nta wushobora gutumbira izuba rirabagirana mu kirere iyo umuyaga umaze kuhakubura hagacya.
+\v 22 Ituruka mu majyaruguru irabagirana nka zahabu, ikikijwe n’icyubahiro giteye ubwoba.
+\v 23 Ishoborabyose ntitwayishyikira, isumba byose mu bubasha! Mu butabera bwayo no gukiranuka kwayo kwinshi, nta we ikandamiza.
+\v 24 Ni cyo gituma abantu bayitinya, kuko itabogamira ku bafite ubwenge mu mutima.”
 \c 38
 \p
+\v 1 Uhoraho asubiriza Yobu mu nkubi y’umuyaga ati
+\v 2 “Uyu ni nde upfukirana imigambi yanjye amagambo adafite ubumenyi?
+\v 3 None kenyera kigabo, ngiye kukubaza nawe umbwire.
+\v 4 Wari he igihe nashingaga imfatiro z’isi? Mbwira niba ubisobanukiwe.
+\v 5 Ni nde wagenye ibipimo byayo? Nta gushidikanya ko ubizi! Cyangwa ni nde wayirambuyeho umugozi wo gupima?
+\v 6 Imfatiro zayo zashinzwe ku ki? Ni nde washyizeho ibuye rikomeza imfuruka yayo,
+\v 7 igihe inyenyeri zo mu ruturuturu zaririmbiraga hamwe, abana b’Imana bose bakavuza impundu?
+\v 8 Ni nde wakingiraniye inyanja inyuma y’inzugi igihe yisukaga isohoka mu nda ya nyina,
+\v 9 igihe nayambikaga ibicu nk’umwambaro, nkayorosa umwijima w’icuraburindi,
+\v 10 igihe nayishingiraga imbibi, ngashyiraho ibihindizo byayo n’inzugi zayo,
+\v 11 nkavuga nti ‘Ushobora kugeza aha, ariko ntuharenge. Aha ni ho imiraba yawe yishyira hejuru igomba guhagarara’?
+\v 12 Mu gihe cyose umaze ubaho, wigeze utegeka igitondo cyangwa ugenera umuseke umwanya wawo,
+\v 13 kugira ngo ukwire kugeza ku mpera z’isi, uyinyeganyeze uyikureho abagome?
+\v 14 Isi igaragaza ishusho yayo nk’ibumba bateyeho ikimenyetso, imisozi yayo ikagaragara nk’imikunjo y’umwambaro.
+\v 15 Abagome bimwa umucyo, ukuboko kwabo kubanguriye abandi kukavunwa.
+\v 16 Wigeze ugenda ukagera ku masoko yo hasi mu nyanja cyangwa ukanyura mu mikoki y’imuhengeri?
+\v 17 Wigeze werekwa amarembo y’urupfu? Wabonye amarembo y’igicucu cy’urupfu?
+\v 18 Waba waragenzuye aho ubwaguke bw’isi bugarukira? Mbwira niba uzi ibyo byose.
+\v 19 Inzira ijya aho umucyo utuye iri he? Uzi aho umwijima uba,
+\v 20 ku buryo wawusubiza ku rubibi rwawo? Uzi utuyira tugana iwawo?
+\v 21 Nta gushidikanya ko ubizi, kuko icyo gihe wari waravutse! Erega umaze iminsi myinshi cyane!
+\v 22 Wigeze winjira mu bigega by’urubura rwera nk’ubwoya cyangwa ngo urebe ibigega by’amahindu,
+\v 23 ibyo mbikiye ibihe by’amakuba, umunsi w’intambara n’urugamba?
+\v 24 Umurabyo ukwirakwira werekeza he? Umuyaga w’iburasirazuba se unyura he ukwira isi?
+\v 25 Ni nde ucira umwuzure umuyoboro, agaharurira umurabyo w’inkuba inzira,
+\v 26 kugira ngo imvura igwe mu gihugu kitera, mu butayu butabamo umuntu,
+\v 27 ivomerere ubutaka bwumagaye bw’icyo kidaturwa, ibumezeho ubwatsi butoshye?
+\v 28 Imvura igira se? Ni nde wabyaye ibitonyanga by’ikime?
+\v 29 Amazi yakonje agahinduka urubura ava mu nda ya nde? Ni nde ubyara ikime gikonje kigafatana kiva mu ijuru,
+\v 30 igihe amazi akomera nk’ibuye, hejuru y’imuhengeri hagafatana hagahinduka urubura?
+\v 31 Wabasha guhambira iminyururu ya Pileyade cyangwa ugadohora umukandara wa Oriyoni?
+\v 32 Wabasha gusohora amatsinda y’inyenyeri mu bihe byayo cyangwa ukayobora Idubu n’ibyana byaryo?
+\v 33 Uzi amategeko agenga ijuru? Washobora gushyiraho ubutegetsi bwaryo ku isi?
+\v 34 Wategeka ibicu umwuzure w’amazi ukakurengera?
+\v 35 Washobora kohereza imirabyo ikagenda? Mbese ikwitaba iti ‘Turi hano’?
+\v 36 Ni nde washyize ubwenge mu mutima cyangwa agaha umuntu ubushobozi bwo gusobanukirwa mu bitekerezo bye?
+\v 37 Ni nde ufite ubwenge bwo kubara ibicu? Ni nde wabasha kuberamisha ibibindi by’amazi byo mu ijuru
+\v 38 igihe umukungugu ufatana ugakomera, n’ibibumbe by’igitaka bikomatana?
+\v 39 Wabasha guhigira intare y’ingore umuhigo cyangwa ugahaza ibyana by’intare bishonje,
+\v 40 igihe byubamye mu masenga yabyo, byubikiriye mu gihuru?
+\v 41 Ni nde ushakira igikona ibyokurya igihe ibyana byacyo bitakira Imana bizerera byabuze ibyo kurya?
 \c 39
 \p
+\v 1 “Uzi igihe ihene zo mu misozi zibyarira? Wigeze witegereza impongokazi ibyara icyana cyayo?
+\v 2 Wabasha kubara amezi zimara zihaka? Uzi igihe zibyarira?
+\v 3 Zirunama zikabyara ibyana byazo, zigatandukana n’ibyo zari zihetse mu nda.
+\v 4 Ibyana byazo bikurana itoto mu gasozi, bikagenda ntibigaruke.
+\v 5 Ni nde wahaye indogobe yo mu gasozi umudendezo? Ni nde wahambuye imigozi yari iboshye iyo ndogobe yihuta?
+\v 6 Nayituje mu butayu, nyigenera kuba mu bibaya birimo umunyu.
+\v 7 Isuzugura urusaku rwo mu mugi, ntiyigera yumva induru y’uyishorera.
+\v 8 Izerera mu misozi ishaka urwuri, igashakisha ikintu cyose gitoshye.
+\v 9 Mbese imbogo yakwemera kugukorera? Yararira iruhande rw’ikiraro ugaburiramo amatungo yawe?
+\v 10 Wayifungisha imigozi igakomeza gukurikira umurongo w’isuka? Yagukurikira ihinga mu bibaya?
+\v 11 Wakwiringira imbaraga zayo nyinshi? Wayirekera imirimo yawe iruhije?
+\v 12 Wayizera ngo izane imyaka yawe iyirundire ku mbuga yawe uhuriraho?
+\v 13 Imbuni ikubita amababa yayo yishimye, ariko ntangana ubwiza n’amababa manini n’amato y’igishondabagabo.
+\v 14 Isiga amagi yayo hasi, ikayareka agashyuha mu mucanga.
+\v 15 Yibagirwa ko ikirenge gishobora kuyamena cyangwa inyamaswa yo mu gasozi ikayaribatira hasi.
+\v 16 Igirira nabi ibyana byayo nk’aho atari ibyayo, ntiyite ku kuba yararuhiye ubusa.
+\v 17 Kuko Imana yayimye ubwenge, ntiyayiha ubushishozi.
+\v 18 Nyamara iyo irambuye amababa yayo yirata, iseka ifarashi n’uyigenderaho.
+\v 19 Ni wowe uha ifarashi imbaraga cyangwa ugataka ijosi ryayo umugara?
+\v 20 Ni wowe uyisimbukisha nk’uruzige, igatera ubwoba iyo ifuhira mu mazuru yirata?
+\v 21 Itimba ikinono mu kibaya, ikishimira imbaraga zayo, ikiroha mu rugamba.
+\v 22 Iseka ubwoba, nta cyo yikanga, ntisubizwa inyuma n’inkota.
+\v 23 Igikoresho babikamo imyambi gikomangana ku rubavu rwayo, hamwe n’icumu rirabagirana n’icumu rirerire.
+\v 24 Ihindishwa umushyitsi n’ishyaka, igasiga intera ndende inyuma mu kanya gato. Iyo ihembe ry’intama rivuze, ntishobora guhagarara hamwe.
+\v 25 Iyo yumvise ijwi ry’ihembe, ifuhira mu mazuru ifite ishyaka ryinshi. Ihumurirwa n’urugamba rukiri kure, ikumva induru y’abagaba b’ingabo n’urusaku rw’intambara.
+\v 26 Mbese ubushishozi bwawe ni bwo butuma agaca kaguruka kakarambura amababa kerekeza mu majyepfo?
+\v 27 Ni wowe utegeka kagoma kuguruka ikajya hejuru cyane, ikubaka icyari cyayo ahirengeye?
+\v 28 Ituye ku manga y’urutare, ni ho irara. Igihome cyayo kiri ku gitare gihanamye.
+\v 29 Aho ni ho itegerereza amaso ishaka ibyokurya, ikabibona biri kure.
+\v 30 Ibyana byayo bihaga amaraso, kandi aho abishwe bari ni ho iba iri.”
 \c 40
 \p
+\v 1 Uhoraho abwira Yobu ati
+\v 2 “Mbese unenga Ishoborabyose azakomeza kuburana na yo? Ujya impaka n’Imana nasubize.”
+\v 3 Yobu asubiza Uhoraho ati
+\v 4 “Dore nta cyo ndi cyo. Nagusubiza iki? Nipfutse ku munwa n’ikiganza.
+\v 5 Navuze rimwe ariko nta gisubizo mfite, ndetse navuze kabiri ariko nta cyo nakongeraho.”
+\v 6 Uhoraho asubiriza Yobu mu nkubi y’umuyaga ati
+\v 7 “None kenyera kigabo, ngiye kukubaza nawe umbwire.
+\v 8 Ni ukuri wahindura ubusa ubutabera bwanjye? Wanciraho iteka kugira ngo wowe ugaragare nk’umukiranutsi?
+\v 9 Ufite ukuboko kumeze nk’ukw’Imana? Wabasha guhindisha inkuba ijwi rimeze nk’iryayo?
+\v 10 Noneho itake ikuzo n’ubwiza buhebuje, wambare icyubahiro n’ubwiza burabagirana.
+\v 11 Rekura ubukana bw’umujinya wawe, urebe umwibone wese umucishe bugufi.
+\v 12 Urebe umwibone wese umucishe bugufi, ukandagire abagome aho bahagaze.
+\v 13 Bahambire hamwe mu mukungugu, ubakingiranire mu mva.
+\v 14 Ni bwo nanjye nzakwemerera ko ukuboko kwawe kw’iburyo gushobora kugukiza.
+\v 15 Itegereze Behemoti naremye hamwe nawe. Irya ubwatsi nk’ikimasa.
+\v 16 Reba imbaraga z’amayunguyungu yayo n’ububasha buri mu mikaya y’inda yayo.
+\v 17 Umurizo wayo uzungazunga nk’igiti cy’umwerezi, imitsi y’ibibero byayo irafatanye cyane.
+\v 18 Amagufwa yayo ni nk’imiyoboro y’umuringa w’umushongi, ingingo zayo ni nk’inkoni z’icyuma.
+\v 19 Ni yo iza ku isonga mu byo Imana yaremye, Umuremyi wayo wenyine ni we ushobora kuyisokorera inkota.
+\v 20 Imisozi iyiha ibiyeraho, inyamaswa zose zo mu gasozi zigakinira hafi yayo.
+\v 21 Iryama munsi y’ibimera bya lotusi, yihishe mu mbingo zo mu gishanga.
+\v 22 Ibimera bya lotusi biyihisha mu gicucu cyabyo, ibiti by’imisagavu yo ku nkengero z’umugezi ikayikikiza.
+\v 23 Nubwo uruzi rwasuma cyane, Behemoti ntitinya. Iguma ituje n’iyo Yorodani yuzuye ikagera ku munwa wayo.
+\v 24 Hari uwabasha kuyifata imureba, cyangwa akayitobora izuru akoresheje umutego?
 \c 41
 \p
+\v 1 “Wabasha kurobesha Lewiyatani indobo cyangwa ugahambirira ururimi rwayo umugozi?
+\v 2 Wayinyuza umugozi mu zuru cyangwa ukayitoboza indobo mu rwasaya?
+\v 3 Yakwinginga ngo uyigirire impuhwe cyangwa ikakubwira amagambo yoroheje?
+\v 4 Yagirana nawe isezerano ryo kukubera umugaragu ubuzima bwayo bwose?
+\v 5 Wayikuyakuya nk’inyoni, cyangwa ukayizirika ku mugozi ngo uyihere abakobwa bawe?
+\v 6 Abacuruzi bayigurana ibindi bicuruzwa se, cyangwa bakayigabanya hagati yabo?
+\v 7 Washobora kuzuza uruhu rwayo amacumu y’uburobyi afite ubugi busongoye busubira inyuma, cyangwa umutwe wayo amacumu yo gutera amafi?
+\v 8 Nuyitungaho ikiganza uzibuka urwo rugamba, ntuzigera wongera kubikora!
+\v 9 Koko kwiringira kuyinesha ni ukwibeshya. Kuyikubita amaso byonyine ntibica intege se?
+\v 10 Nta munyamahane utinyuka gukangura Lewiyatani. None se ni nde ushobora kundwanya?
+\v 11 Ni nde wabanje kugira icyo ampa ngo mbe nkwiriye kumwitura? Ibiri munsi y’ijuru byose ni ibyanjye.
+\v 12 Sinshobora guceceka ngo ndeke kuvuga ingingo zayo, imbaraga zayo n’uko iteye neza.
+\v 13 Ni nde wayambura umwambaro wayo w’inyuma? Ni nde wayegera afite umukandarizo wo kuyifata ku munwa?
+\v 14 Ni nde wabasha gutandukanya inzasaya zayo zikikijwe n’amenyo yayo ateye ubwoba?
+\v 15 Yirata imirongo y’ibigaragamba byayo bifatanye ubutanyeganyega.
+\v 16 Ikigaragamba kimwe cyegereye ikindi ku buryo nta mwuka wacamo.
+\v 17 Birafatanye, birakomezanya ku buryo bidashobora gutandukanywa.
+\v 18 Iyo ifuhiye mu mazuru harabya, amaso yayo ameze nk’imirasire y’umuseke.
+\v 19 Mu kanwa kayo hasohoka ibishirira byaka umuriro, ibishashi by’umuriro bigatumuka!
+\v 20 Mu mazuru yayo hazamuka umwotsi mwinshi nk’uw’inkono ibira iteretse ku mbingo zaka.
+\v 21 Umwuka wayo ukongeza amakara, ibirimi by’umuriro bigasohoka mu kanwa kayo.
+\v 22 Imbaraga zituye mu ijosi ryayo, igihunga gisimbuka kiyibanjirije.
+\v 23 Imikunjo y’inyama zayo irafatanye cyane, irakomeye ntinyeganyega.
+\v 24 Igituza cyayo gikomeye nk’urutare, gikomeye nk’urusyo rwo hasi!
+\v 25 Iyo Lewiyatani ihagurutse, abanyambaraga bakuka umutima, igakubita hirya no hino bagasubira inyuma.
+\v 26 Inkota iyigezeho nta cyo iyitwara, n’icumu cyangwa agacumu gaterwa kure cyangwa umwambi nta cyo biyitwara.
+\v 27 Icyuma ikibona nk’icyatsi cyumye, umuringa w’umushongi nk’igiti cyaboze.
+\v 28 Nta mwambi wayihungisha, amabuye atewe n’umuhumetso ayibera nk’umurama.
+\v 29 Inkoni y’ubuhiri iyibona nk’icyatsi cyumye, igaseka iyo yumvise urusaku rw’icumu rirerire.
+\v 30 Ku nda yayo hameze nk’injyo zifite impembe zisongoye, ikarambura ibyondo nk’igikoresho gihurisha imyaka gikururwa hasi.
+\v 31 Ituma amazi y’imuhengeri abira nk’amazi yo mu nkono nini, inyanja ikayigira nk’ikibindi cy’amavuta ahumura.
+\v 32 Aho inyuze isiga umukondo w’amazi urabagirana, wagira ngo imuhengeri hameze imvi!
+\v 33 Ku isi nta gihwanye na yo, ni ikiremwa kitagira ubwoba!
+\v 34 Isuzugura abishyira hejuru bose, ni umwami w’abibone bose.”
 \c 42
 \p
+\v 1 Yobu asubiza Uhoraho ati
+\v 2 “Nzi ko ushobora byose kandi ko nta mugambi wawe ushobora kuburizwamo.
+\v 3 Warabajije uti ‘Uyu ni nde upfukirana imigambi yanjye adafite ubumenyi?’ Ni koko navuze ibyo ntasobanukiwe, ibitangaza birenze ibyo nashoboraga kumenya.
+\v 4 Waravuze uti ‘Noneho tega amatwi mvuge. Ngiye kukubaza nawe umbwire.’
+\v 5 Amatwi yanjye yari yarumvise bakuvuga, ariko noneho amaso yanjye arakubonye.
+\v 6 Ni cyo gituma nisubiraho ku byo navuze, nkihana ndi mu mukungugu no mu ivu.”
+\v 7 Uhoraho amaze kubwira Yobu ayo magambo, abwira Elifazi w’i Temani ati “Wowe n’incuti zawe zombi mwanteye uburakari bwinshi, kuko mutamvuzeho iby’ukuri nk’uko umugaragu wanjye Yobu yabigenje.
+\v 8 None rero mufate amapfizi y’inka arindwi n’amapfizi y’intama arindwi, mujye ku mugaragu wanjye Yobu, mwitambirire igitambo gitwikwa. Umugaragu wanjye Yobu azabasengera, kuko nzemera isengesho rye, sinzabagenza uko ubupfapfa bwanyu bukwiriye. Kuko mutamvuzeho iby’ukuri nk’uko umugaragu wanjye Yobu yabigenje.”
+\v 9 Nuko Elifazi w’i Temani, Biludadi wo mu Bashuhi na Zofari w’i Nama baragenda bakora nk’uko Uhoraho yababwiye, Uhoraho yemera ibyo Yobu yasabye.
+\v 10 Yobu amaze gusengera incuti ze, Uhoraho yongera kumugwizaho ibyiza, amuha ibikubye kabiri ibyo yari atunze mbere.
+\v 11 Abavandimwe be bose, bashiki be bose n’abo bari baziranye kera baza gusangira na we mu nzu ye. Bamufata mu mugongo, bamuhumuriza ku bw’amakuba yose Uhoraho yari yaramuteje. Buri wese amuha igiceri cy’ifeza n’impeta ya zahabu.
+\v 12 Uko ni ko Uhoraho yahaye Yobu umugisha mu minsi ye ya nyuma kuruta iya mbere. Yari atunze intama ibihumbi cumi na bine, ingamiya ibihumbi bitandatu, amapfizi ahinga agabanyijemo amatsinda igihumbi y’abiri abiri, n’indogobe z’ingore igihumbi.
+\v 13 Yari afite kandi abahungu barindwi n’abakobwa batatu.
+\v 14 Umukobwa we wa mbere yamwise Yemima, uwa kabiri amwita Keziya, uwa gatatu amwita Kereni-Hapuki.
+\v 15 Mu gihugu cyose nta bagore beza nk’abakobwa ba Yobu babonekaga, kandi se yabahaye umurage hamwe na basaza babo.
+\v 16 Nyuma y’ibyo Yobu yamaze indi myaka ijana na mirongo ine, abona abana be n’ababakomotseho kugeza ku gisekuru cya kane.
+\v 17 Nuko Yobu apfa ashaje, ageze mu zabukuru amaze imyaka myinshi.
