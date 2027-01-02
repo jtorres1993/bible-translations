@@ -4,7 +4,7 @@ A [tracker](#tracker-what-is-missing) of all the Bibles that are currently free 
 
 **Thank you to the [Free Use Bible API](https://bible.helloao.org) by [AO Lab](https://github.com/HelloAOLab/bible-api).** Most of the Bibles here came through their free, open collection. They have not reviewed or endorsed this project. **[See every source](#where-the-bibles-came-from).**
 
-**Do you use Claude, ChatGPT or another AI?** You can help fill the gaps. **[Follow the step-by-step guide](AI-GUIDE.md).**
+**Do you use Claude, ChatGPT or another AI?** You can help fill the gaps. **[Follow the step-by-step guide](AI-GUIDE.md).** New drafts are translated from the **[original Hebrew and Greek](originals/README.md)**, which are here too.
 
 Every Bible here is marked as made by AI or already published:
 
@@ -13,6 +13,7 @@ Every Bible here is marked as made by AI or already published:
 | **AI-made** | [`ai-made/`](ai-made) | 31 new drafts that AI wrote or converted. **No native speaker has checked them.** |
 | **Existing** | [`existing/`](existing) | 775 published Bibles, Testaments and single books in 470 languages that were already free to share. This project only collected them and put them in one format. |
 | **Existing, unchanged** | [`unchanged/`](unchanged) | 87 more in 85 languages whose licence allows no changes, kept exactly as they came. |
+| **Original texts** | [`originals/`](originals/README.md) | The Hebrew and Aramaic Old Testament and the Greek New Testament for reading, with English under each verse. More editions of both are in [`existing/he/`](existing/he) and [`existing/grc/`](existing/grc). |
 
 [`catalog.csv`](catalog.csv) lists every Bible with its kind, licence and credit, and [`BIBLES.md`](BIBLES.md) is the same list of existing Bibles for reading.
 
@@ -753,7 +754,7 @@ The scripts in `sources/` are published as they were used. They expect a working
 
 ## Licence and credits
 
-**The existing Bibles** each have their own licence, shown in [`BIBLES.md`](BIBLES.md) and `catalog.csv`. The licence below does not apply to them.
+**The existing Bibles** each have their own licence, shown in [`BIBLES.md`](BIBLES.md) and `catalog.csv`. The licence below does not apply to them, nor to the texts in `originals/`, whose licences stand at the top of each page.
 
 **Where they came from:** see [the list of sources](#where-the-bibles-came-from).
 

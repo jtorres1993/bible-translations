@@ -10,7 +10,8 @@ Every file in ai-made/ and existing/ has a `marks` field. "all" is the answer fo
   }
 
 usage:
-  python3 tools/marks.py show CODE "John 3" [--beside existing/en/BSB.json]   read verses with their marks
+  python3 tools/marks.py source "John 3"                                      read the Hebrew or Greek, with an English Bible under it
+  python3 tools/marks.py show CODE "John 3" [--beside existing/en/BSB.json]   read verses with their marks; --beside source for the original
   python3 tools/marks.py todo CODE                                            what is missing and what is not reviewed
   python3 tools/marks.py new CODE "Language" --from "which text it is based on"          start an AI-made draft
   python3 tools/marks.py put CODE verses.json --made-by ai --model "Claude" [--how written]   add or change verses
@@ -34,6 +35,9 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MADE = {"ai": "AI", "ai+human": "AI, then edited by a person", "human": "a person", "unknown": "not known"}
 REVIEWED = {"no": "not reviewed", "yes": "reviewed by a speaker", "publisher": "left to its publisher, not reviewed here"}
+# the texts to translate from: the first one that has the verse
+SOURCES = (("Hebrew", "existing/he/HEBWLC.json"), ("Hebrew, Solid Rock text", "existing/he/HBOSR.json"),
+           ("Greek", "existing/grc/GRCSBL.json"), ("Greek, Textus Receptus", "existing/grc/GRCGTR.json"))
 ENOUGH = 0.9  # a book counts as present from nine tenths of its verses
 
 
@@ -162,13 +166,42 @@ def select(data, ref):
             if not a or a <= v <= b]
 
 
+def original(book, c, v, files={}):
+    """the verse in Hebrew, Aramaic or Greek, with the name of the text when it is not the main one"""
+    for name, path in SOURCES:
+        if path not in files:
+            files[path] = load(path)
+        data = files[path]
+        if book in data["books"]:
+            text = data["books"][book][c - 1][v - 1]
+            into = next((j[3] for j in data["joined"] if j[:3] == [book, c, v]), None)
+            if text:
+                text = re.sub(r"[⸀⸁⸂⸃⸄⸅⸆⸉⸊⸋⸌{}0-9]", "", text).strip()  # the signs that point to an edition's notes
+                return text if "," not in name else f"[{name}] {text}"
+            if into:
+                return f"(in verse {into})"
+    return "(no text)"
+
+
+def source(args):
+    english = load("existing/en/BSB.json")
+    if args.ref.split(":")[0].rstrip("0123456789 ") not in english["books"] and args.ref not in english["books"]:
+        sys.exit(f"{args.ref} is not in the Bible. Write it like 'Ruth 1', with the English name of the book")
+    for book, c, v in select(english, args.ref):
+        print(f"{book} {c}:{v} {original(book, c, v)}")
+        if not args.only:
+            print("     " + (english["books"][book][c - 1][v - 1] or "(not in the English)"))
+
+
 def show(args):
     data = load(args.code if args.code.endswith(".json") else f"ai-made/{args.code}/{args.code}.json")
-    beside = load(args.beside)["books"] if args.beside else None
+    beside = load(args.beside)["books"] if args.beside and args.beside != "source" else None
     for book, c, v in select(data, args.ref):
         mark = of(data, book, c, v)
         print(f"{book} {c}:{v} [{MADE[mark['made_by']]}; {REVIEWED[mark['reviewed']]}] {data['books'][book][c - 1][v - 1] or '(no text)'}")
-        if beside:
+        if args.beside == "source":
+            print("     " + original(book, c, v))
+        elif beside:
             try:
                 print("    ", beside[book][c - 1][v - 1])
             except (KeyError, IndexError):
@@ -292,6 +325,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest="command", required=True)
     a = s.add_parser("show"); a.add_argument("code"); a.add_argument("ref"); a.add_argument("--beside")
+    a = s.add_parser("source"); a.add_argument("ref"); a.add_argument("--only", action="store_true", help="without the English")
     a = s.add_parser("todo"); a.add_argument("code")
     a = s.add_parser("new"); a.add_argument("code"); a.add_argument("language"); a.add_argument("--from", required=True)
     a = s.add_parser("put"); a.add_argument("code"); a.add_argument("verses")
@@ -300,7 +334,7 @@ def main():
     a = s.add_parser("review"); a.add_argument("code"); a.add_argument("ref"); a.add_argument("--reviewer", required=True)
     a = s.add_parser("refresh"); a.add_argument("code")
     args = p.parse_args()
-    {"show": show, "todo": todo, "new": new, "put": put, "review": review, "refresh": refresh}[args.command](args)
+    {"source": source, "show": show, "todo": todo, "new": new, "put": put, "review": review, "refresh": refresh}[args.command](args)
 
 
 if __name__ == "__main__":

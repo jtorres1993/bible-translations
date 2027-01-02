@@ -6,7 +6,7 @@ You can help in two ways: check what AI has drafted, or draft what is missing. Y
 
 Only do this for a language you speak well.
 
-1. Read a chapter: `python3 tools/marks.py show CODE "John 3" --beside existing/en/BSB.json`
+1. Read a chapter: `python3 tools/marks.py show CODE "John 3" --beside existing/en/BSB.json`. With `--beside source` you see the Hebrew or Greek instead of the English.
 2. Put your corrections in a file such as `fixes.json`: `{"John 3:16": "the right text"}`
 3. Add them: `python3 tools/marks.py put CODE fixes.json --made-by ai+human --by YOURNAME --how corrected`
 4. When every verse is right, say so: `python3 tools/marks.py review CODE "John 3" --reviewer YOURNAME`
@@ -20,7 +20,9 @@ It is best when the reviewer is not the person who made the correction, but it i
 
 **[AI-GUIDE.md](AI-GUIDE.md) takes you through it step by step**, with text to paste into your AI, also if it can only chat. In short: open the repo in Claude Code, or another AI tool that can run commands, and ask for what you want, for example:
 
-> Translate the book of Ruth into Betawi and open a pull request.
+> Translate the book of Ruth from the Hebrew into Tajik and open a pull request.
+
+New drafts are made from the original Hebrew, Aramaic and Greek, which you can read in [originals](originals/README.md).
 
 The rules for it are in [AGENTS.md](AGENTS.md), which most such tools read by themselves. If yours doesn't, tell it to read that file first. Your part is to choose a language it can really write, and to find a speaker to review it.
 
