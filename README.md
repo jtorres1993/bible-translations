@@ -22,7 +22,7 @@ Every Bible here is marked as made by AI or already published:
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-**571 languages** · 123 with a whole published Bible · 30 with a whole Bible only thanks to an AI draft · 243 more with the whole New Testament · **19,071 books still missing**
+**571 languages** · 123 with a whole published Bible · 30 with a whole Bible only thanks to an AI draft · 243 more with the whole New Testament · **19,070 books still missing**
 
 ✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
@@ -31,7 +31,7 @@ Every Bible here is marked as made by AI or already published:
 | | Language | Speakers | Books missing |
 |--:|:--|--:|:--|
 | 1 | Kinyarwanda | 12 million | 39 of the Old Testament |
-| 2 | Tajik | 11 million | 37 of the Old Testament, 22 of the New Testament |
+| 2 | Tajik | 11 million | 37 of the Old Testament, 21 of the New Testament |
 | 3 | Santali | 7.8 million | 39 of the Old Testament, 25 of the New Testament |
 | 4 | Kashmiri | 6 million | 27 of the Old Testament |
 | 5 | Pular | 4.9 million | 39 of the Old Testament |
@@ -550,7 +550,7 @@ Every Bible here is marked as made by AI or already published:
 | **Tagalog** | 33 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Tagin** | 63,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Tai** |  | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
-| **Tajik** | 11 million | <img src="bars/draft-old-2.svg" width="150" height="12" alt="2 of 39"><br>2 of 39 | <img src="bars/mix-new-1-5.svg" width="150" height="12" alt="5 of 27"><br>5 of 27 | <details><summary>59 books</summary>The Old Testament except Ruth, Jonah; The New Testament except Matthew, Mark, Luke, John, 3 John</details>✏️ AI draft, 6 books, not reviewed yet |
+| **Tajik** | 11 million | <img src="bars/draft-old-2.svg" width="150" height="12" alt="2 of 39"><br>2 of 39 | <img src="bars/mix-new-1-6.svg" width="150" height="12" alt="6 of 27"><br>6 of 27 | <details><summary>58 books</summary>The Old Testament except Ruth, Jonah; The New Testament except Matthew, Mark, Luke, John, Acts, 3 John</details>✏️ AI draft, 7 books, not reviewed yet |
 | **Takuu** 🔒 | 1,800 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Takwane** 🔒 | 370,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27"><br>1 of 27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
 | **Tamil** | 91 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
@@ -678,7 +678,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
 | [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
 | [Slovak](ai-made/sk/sk.json) | `sk` | The whole Old Testament, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
-| [Tajik](ai-made/tg/tg.json) | `tg` | Ruth, Jonah and the four Gospels so far, new text written verse by verse by AI from the Hebrew and Greek | Reads as modern literary Tajik in the passages sampled |
+| [Tajik](ai-made/tg/tg.json) | `tg` | Ruth, Jonah, the four Gospels and Acts so far, new text written verse by verse by AI from the Hebrew and Greek | Reads as modern literary Tajik in the passages sampled |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
