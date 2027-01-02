@@ -640,7 +640,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-The first 25 drafts have all 66 books (31,102 verses, King James numbering). The next five hold only the books that no free published Bible in the language has. The last two drafts cover 23 Old Testament books in Slovak and 35 complete Old Testament books plus Isaiah 1–12 in Kinyarwanda.
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The next five hold only the books that no free published Bible in the language has. The last two drafts cover 23 Old Testament books in Slovak and 35 complete Old Testament books plus Isaiah 1–20 in Kinyarwanda.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -675,7 +675,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
 | [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
 | [Slovak](ai-made/sk/sk.json) | `sk` | Started: Genesis to Song of Solomon and Jonah, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
-| [Kinyarwanda](ai-made/rw/rw.json) | `rw` | Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Proverbs, Ecclesiastes, Song of Solomon, Isaiah 1–12 (partial), Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi, translated verse by verse from the English Berean Standard Bible | Needs review by a Kinyarwanda speaker |
+| [Kinyarwanda](ai-made/rw/rw.json) | `rw` | Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Proverbs, Ecclesiastes, Song of Solomon, Isaiah 1–20 (partial), Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi, translated verse by verse from the English Berean Standard Bible | Needs review by a Kinyarwanda speaker |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
