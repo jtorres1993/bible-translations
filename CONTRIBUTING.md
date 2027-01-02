@@ -20,7 +20,7 @@ It is best when the reviewer is not the person who made the correction, but it i
 
 **[AI-GUIDE.md](AI-GUIDE.md) takes you through it step by step**, with text to paste into your AI, also if it can only chat. In short: open the repo in Claude Code, or another AI tool that can run commands, and ask for what you want, for example:
 
-> Translate the book of Ruth from the Hebrew into Tajik and open a pull request.
+> Translate the book of Obadiah from the Hebrew into Tajik and open a pull request.
 
 New drafts are made from the original Hebrew, Aramaic and Greek, which you can read in [originals](originals/README.md).
 
