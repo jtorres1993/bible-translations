@@ -10,7 +10,7 @@ Every Bible here is marked as made by AI or already published:
 
 | | Folder | What it is |
 |---|---|---|
-| **AI-made** | [`ai-made/`](ai-made) | 31 new drafts that AI wrote or converted. **No native speaker has checked them.** |
+| **AI-made** | [`ai-made/`](ai-made) | 32 new drafts that AI wrote or converted. **No native speaker has checked them.** |
 | **Existing** | [`existing/`](existing) | 775 published Bibles, Testaments and single books in 470 languages that were already free to share. This project only collected them and put them in one format. |
 | **Existing, unchanged** | [`unchanged/`](unchanged) | 87 more in 85 languages whose licence allows no changes, kept exactly as they came. |
 | **Original texts** | [`originals/`](originals/README.md) | The Hebrew and Aramaic Old Testament and the Greek New Testament for reading, with English under each verse. More editions of both are in [`existing/he/`](existing/he) and [`existing/grc/`](existing/grc). |
@@ -22,7 +22,7 @@ Every Bible here is marked as made by AI or already published:
 ## Tracker: what is missing
 
 <!-- TRACKER START: written by tools/tracker.py -->
-**571 languages** · 123 with a whole published Bible · 30 with a whole Bible only thanks to an AI draft · 243 more with the whole New Testament · **19,077 books still missing**
+**571 languages** · 123 with a whole published Bible · 30 with a whole Bible only thanks to an AI draft · 243 more with the whole New Testament · **19,074 books still missing**
 
 ✅ whole Bible &nbsp; ✏️ AI draft, the yellow part of a bar, needs a speaker to review it &nbsp; 🔒 may be shared but not changed &nbsp; Click a number under "Missing" to see which books.
 
@@ -31,7 +31,7 @@ Every Bible here is marked as made by AI or already published:
 | | Language | Speakers | Books missing |
 |--:|:--|--:|:--|
 | 1 | Kinyarwanda | 12 million | 39 of the Old Testament |
-| 2 | Tajik | 11 million | 39 of the Old Testament, 26 of the New Testament |
+| 2 | Tajik | 11 million | 37 of the Old Testament, 25 of the New Testament |
 | 3 | Santali | 7.8 million | 39 of the Old Testament, 25 of the New Testament |
 | 4 | Kashmiri | 6 million | 27 of the Old Testament |
 | 5 | Pular | 4.9 million | 39 of the Old Testament |
@@ -550,7 +550,7 @@ Every Bible here is marked as made by AI or already published:
 | **Tagalog** | 33 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
 | **Tagin** | 63,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Tai** |  | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
-| **Tajik** | 11 million | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27"><br>1 of 27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except 3 John</details> |
+| **Tajik** | 11 million | <img src="bars/draft-old-2.svg" width="150" height="12" alt="2 of 39"><br>2 of 39 | <img src="bars/mix-new-1-2.svg" width="150" height="12" alt="2 of 27"><br>2 of 27 | <details><summary>62 books</summary>The Old Testament except Ruth, Jonah; The New Testament except Mark, 3 John</details>✏️ AI draft, 3 books, not reviewed yet |
 | **Takuu** 🔒 | 1,800 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | <details><summary>39 books</summary>All of the Old Testament</details> |
 | **Takwane** 🔒 | 370,000 | <img src="bars/old-0.svg" width="150" height="12" alt="0 of 39"><br>0 of 39 | <img src="bars/new-1.svg" width="150" height="12" alt="1 of 27"><br>1 of 27 | <details><summary>65 books</summary>All of the Old Testament; The New Testament except Luke</details> |
 | **Tamil** | 91 million | <img src="bars/old-39.svg" width="150" height="12" alt="39 of 39"><br>39 of 39 | <img src="bars/new-27.svg" width="150" height="12" alt="27 of 27"><br>27 of 27 | ✅ |
@@ -643,7 +643,7 @@ The tracker covers what is in this repo. A book missing here may exist elsewhere
 
 These are for native speakers and translators to correct and build on. They contain mistakes, some of which change the meaning. Please don't print them, teach from them or present them as finished translations until people who speak the language have reviewed them.
 
-The first 25 drafts have all 66 books (31,102 verses, King James numbering). The other six hold only the books that no free published Bible in the language has.
+The first 25 drafts have all 66 books (31,102 verses, King James numbering). The other seven hold only books that no free published Bible in the language has. Tajik is just begun.
 
 | Language | Code | How it was made | How it reads so far |
 |---|---|---|---|
@@ -678,6 +678,7 @@ The first 25 drafts have all 66 books (31,102 verses, King James numbering). The
 | [Ahirani (India)](ai-made/ahr/ahr.json) | `ahr` | 28 Old Testament books, converted from the Marathi IRV with words learned from the published Ahirani books | Good in the passages sampled, some Marathi wording and wrong genders remain |
 | [Lithuanian](ai-made/lt/lt.json) | `lt` | 7 New Testament books (Matthew, Mark, 1 and 2 Corinthians, Galatians, Hebrews, Revelation), new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Lithuanian in the passages sampled. Some names and terms may differ from the published books it stands beside |
 | [Slovak](ai-made/sk/sk.json) | `sk` | The whole Old Testament, new text written verse by verse by AI from the English Berean Standard Bible | Reads as natural modern Slovak in the passages sampled |
+| [Tajik](ai-made/tg/tg.json) | `tg` | Ruth, Jonah and Mark so far, new text written verse by verse by AI from the Hebrew and Greek | Reads as modern literary Tajik in the passages sampled |
 
 The six books are Genesis, Exodus, Matthew, Mark, Luke and John. The ratings come from the AI's own reading of samples, not from a speaker.
 
@@ -760,7 +761,7 @@ The scripts in `sources/` are published as they were used. They expect a working
 
 **Everything else**, including the AI-made drafts, word lists and scripts, is under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). You may use, change and share it, also commercially, if you credit the sources, say what you changed, and share your version under the same licence.
 
-The drafts were converted from these texts:
+The drafts were converted or translated from these texts:
 
 - **Hindi IRV** (`bho`, `mai`, `mag`): © 2017-2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0
 - **Marathi IRV** (`ahr`): © 2017, 2019 Bridge Connectivity Solutions, eBible.org, CC BY-SA 4.0. Its words were matched with the published Ahirani books, © 2023 The Word for the World International, eBible.org, CC BY-SA 4.0
@@ -773,6 +774,8 @@ The drafts were converted from these texts:
 - **Alkitab Terjemahan Sederhana Indonesia**, 3rd edition (`zlm`, 20 books): © 2021 Yayasan Alkitab BahasaKita (Albata), eBible.org, CC BY-SA 4.0
 - **Malay Bible**, Klinkert 1879 (`zlm`, 19 books): public domain
 - **Berean Standard Bible** (`lt`, `sk`, translated from the English, with the King James Version for verses it leaves out and for comparison): public domain
+- **Westminster Leningrad Codex** (`tg`, Old Testament): public domain
+- **SBL Greek New Testament** (`tg`, New Testament): © 2010 Logos Bible Software and the Society of Biblical Literature, CC BY 4.0. Mark 1:1, 1:41 and the verses it lacks follow the Textus Receptus, public domain
 - **Persian Old Version**, 1895 (`aiq`, `luz`): public domain
 
 The numbers in `speakers.csv` keep the terms of their sources: Unicode CLDR ([Unicode License](https://github.com/unicode-org/cldr-json/blob/main/LICENSE), © Unicode, Inc.), ASJP (CC BY 4.0, rounded by us), and a few figures from Joshua Project (data provided by [Joshua Project](https://joshuaproject.net)) and Wikipedia.

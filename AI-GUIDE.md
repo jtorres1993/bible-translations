@@ -132,6 +132,7 @@ It gives the Westminster Leningrad Codex for the Old Testament and the SBL Greek
 - **Use the English as a check.** If your understanding differs from it, look at the original again, and at a second translation such as `existing/en/ENGULB.json`, `WEB.json` or `YLT.json`. Keep your reading only if the grammar supports it. An unusual reading that no translation shares is almost always a mistake.
 - **Keep what the original keeps.** If it repeats a word, plays on a name or leaves something open, do the same where your language can. Use one word for one key term.
 - **Don't correct the original.** Where the Hebrew is hard or damaged, choose the reading that most translations follow and list the verse in the pull request. Don't smooth it over silently.
+- **Hebrew words without vowel points** are the written form (ketiv), which the scribes read differently (qere). The text here shows only the written form. Most translations follow the reading, as in Ruth 3:3 to 3:5, so let the English guide you there.
 - **Some of it is Aramaic:** Daniel 2:4 to 7:28, Ezra 4:8 to 6:18 and 7:12 to 7:26, and Jeremiah 10:11.
 - **`[Greek, Textus Receptus]`** stands before verses that the SBL edition lacks, such as Matthew 17:21 and Acts 8:37. King James numbering has a place for them, so translate them, and add "the Textus Receptus (public domain)" to the credit. `[Hebrew, Solid Rock text]` does the same for Nehemiah 7:68.
 - **`(in verse 40)`** means that the original has the text in the verse before. Divide it where the English does.
